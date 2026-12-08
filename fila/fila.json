@@ -13,6 +13,20 @@
       "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-07-5-prompts-claude/slide7.png"
     ],
     "publicar_em": "2026-12-08T12:30:00-03:00",
+    "status": "publicado"
+  },
+  {
+    "id": "2026-12-08-apresentacao-fraco-x-bom",
+    "tipo": "CARROSSEL",
+    "legenda": "O pedido que estraga a sua apresentação na IA ↓\n\nPedir \"faça uma apresentação sobre energia\" dá um resultado genérico. A IA não sabe para quem é, quanto tempo dura, nem o que você quer.\n\nVeja o pedido bom (copie e troque o que está entre colchetes):\n\"Monte uma apresentação de 5 minutos sobre [tema] para [público]. Quero: uma abertura que prenda a atenção, 3 pontos principais com um exemplo cada, e um final com o que a pessoa deve fazer depois. Use frases curtas.\"\n\nPor que funciona:\n1. Diz o tema e o público\n2. Pede a estrutura pronta\n3. Pede exemplo e frase curta\n\nServe para qualquer IA de chat: ChatGPT, Gemini, Claude, Meta AI.\n\nEm qual reunião você vai usar? Conta nos comentários. 👇\nSalve para não perder.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #claude #gemini #prompts #dicasdeia #produtividade #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-08-apresentacao-fraco-x-bom/slide1.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-08-apresentacao-fraco-x-bom/slide2.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-08-apresentacao-fraco-x-bom/slide3.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-08-apresentacao-fraco-x-bom/slide4.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-08-apresentacao-fraco-x-bom/slide5.png"
+    ],
+    "publicar_em": "2026-12-08T19:30:00-03:00",
     "status": "aguardando"
   }
 ]
