@@ -27,7 +27,7 @@
       "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-08-apresentacao-fraco-x-bom/slide5.png"
     ],
     "publicar_em": "2026-12-08T12:30:00-03:00",
-    "status": "aprovado"
+    "status": "cancelado"
   },
   {
     "id": "2026-12-08-apresentacao-fraco-x-bom-reels",
@@ -38,5 +38,15 @@
     ],
     "publicar_em": "2026-12-07T22:30:00-03:00",
     "status": "publicado"
+  },
+  {
+    "id": "2026-12-08-muse-compara-preco-reels",
+    "tipo": "REELS",
+    "legenda": "Pedi pro Muse achar o preço mais barato. Olha o que aconteceu ↓\n\nO pedido (copie e troque o que está entre colchetes):\n\"Compare o preço do [produto] nas lojas e me diga a opção mais barata.\"\n\nO que ele fez:\n1. Perguntou qual versão do produto eu queria\n2. Abriu o navegador e olhou as lojas\n3. Loja A: R$ 179,90 no Pix. Loja B: R$ 239,99.\n\nCuidados:\n• Ele pediu login numa loja. Eu pulei e ele continuou.\n• Eu disse \"não compre nada\" e ele não comprou.\n• Confira o preço na loja antes de comprar (sem frete, preços de 07/12).\n\nQual produto você pediria pra ele comparar? Conta nos comentários. 👇\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #muse #metaai #prompts #dicasdeia #economia #ianodiaadia #tecnologia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-08-muse-compara-preco/reels-opcao2-com-voz.mp4"
+    ],
+    "publicar_em": "2026-12-08T12:30:00-03:00",
+    "status": "aprovado"
   }
 ]
