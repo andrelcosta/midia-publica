@@ -48,5 +48,81 @@
     ],
     "publicar_em": "2026-12-08T12:30:00-03:00",
     "status": "cancelado"
+  },
+  {
+    "id": "2026-12-15-a-natal",
+    "tipo": "CARROSSEL",
+    "estilo": "E3",
+    "legenda": "Faltam 10 dias para o Natal. E metade da lista ainda está na sua cabeça. 🎄\n\nSeparei 5 pedidos prontos para a IA tirar isso de você:\n\n1. A ceia sem estourar o orçamento\n2. Presente para quem \"tem tudo\"\n3. Amigo secreto sem confusão\n4. A mensagem que você nunca sabe escrever\n5. O dia 24 sem correria\n\nÉ só copiar, colar na IA e trocar o que está entre colchetes [ ]. Funciona no ChatGPT, Gemini, Claude e Meta AI.\n\nNa prática: no pedido 1, a IA monta o cardápio e a lista de compras na ordem dos corredores do mercado.\n\nQual você vai usar primeiro? Comenta o número. 👇\nSalve para o dia 24.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #natal #chatgpt #gemini #prompts #dicasdeia #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/a-natal/slide1.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/a-natal/slide2.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/a-natal/slide3.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/a-natal/slide4.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/a-natal/slide5.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/a-natal/slide6.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/a-natal/slide7.png"
+    ],
+    "publicar_em": "2026-12-15T09:00:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-15-b-reclamacao",
+    "tipo": "CARROSSEL",
+    "estilo": "E4",
+    "legenda": "Quase todo mundo pede assim para a IA. E depois reclama da resposta. 👀\n\nPedido fraco:\n\"Escreva uma reclamação para a loja.\"\n\nPedido bom (copie e troque o que está entre colchetes):\n\"Escreva uma reclamação educada e firme para a [loja]. O [produto] chegou [quebrado] no dia [10/12], pedido nº [12345]. Quero [a troca em até 7 dias]. Máximo 6 linhas.\"\n\nPor que funciona:\n1. Diz o que aconteceu, com data e número\n2. Diz o que você quer\n3. Diz o tom e o tamanho\n\nServe para qualquer IA de chat: ChatGPT, Gemini, Claude, Meta AI.\n\nEm que situação você vai usar? Conta nos comentários. 👇\nSalve para quando precisar.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #prompts #dicasdeia #ianodiaadia #produtividade",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/b-reclamacao/slide1.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/b-reclamacao/slide2.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/b-reclamacao/slide3.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/b-reclamacao/slide4.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/b-reclamacao/slide5.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/b-reclamacao/slide6.png"
+    ],
+    "publicar_em": "2026-12-15T12:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-15-c-mitos",
+    "tipo": "CARROSSEL",
+    "estilo": "E7",
+    "legenda": "Você acredita em pelo menos uma dessas sobre a IA. 🤔\n\n1. \"A IA sempre fala a verdade\" → MITO. Ela pode inventar com confiança. Peça a fonte e confira.\n2. \"Ser educado melhora a resposta\" → MAIS OU MENOS. O que muda mesmo são os detalhes do pedido.\n3. \"Só funciona bem se pagar\" → MITO. As versões grátis já fazem muito.\n4. \"Não coloque senha nem documento na IA\" → VERDADE.\n\nNa prática: antes de usar um dado que a IA te deu, peça \"de onde veio essa informação?\" e confira.\n\nQual te surpreendeu? Comenta o número. 👇\nManda para quem ainda acredita na primeira.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #gemini #claude #mitoouverdade #dicasdeia #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/c-mitos/slide1.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/c-mitos/slide2.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/c-mitos/slide3.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/c-mitos/slide4.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/c-mitos/slide5.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/c-mitos/slide6.png"
+    ],
+    "publicar_em": "2026-12-15T15:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-15-d-ceia-reels",
+    "tipo": "REELS",
+    "estilo": "E5",
+    "legenda": "Essa conta sempre dá confusão no fim do ano. 👀\n\nO pedido (copie e troque o que está entre colchetes):\n\"[4] famílias vão dividir a ceia de R$ [840]. A família A tem [5] pessoas, a B tem [3], a C tem [2] e a D tem [4]. Divida de forma justa por pessoa, diga quanto cada família paga e sugira o que cada uma leva, no valor da sua parte.\"\n\nO que a IA respondeu:\n• R$ 60 por pessoa\n• Família A paga R$ 300, B R$ 180, C R$ 120, D R$ 240\n• E ainda dividiu quem leva o quê: carnes, bebidas, sobremesa, arroz e farofa\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nSalve para usar na sua ceia. E manda para quem sempre faz essa conta na sua família. 👇\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #natal #ceiadenatal #chatgpt #dicasdeia #ianodiaadia\n",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/d-ceia-reels/reels.mp4"
+    ],
+    "publicar_em": "2026-12-15T19:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-15-e-nanobanana",
+    "tipo": "CARROSSEL",
+    "estilo": "E6",
+    "legenda": "Uma coisa que levava uma tarde inteira agora cabe em uma frase. 📸\n\nO Google lançou o Nano Banana 3, a nova IA de imagens que fica dentro do Gemini.\n\nO que ela passou a fazer:\n1. Tira o fundo da foto e deixa transparente\n2. Separa a imagem em partes: pessoa, fundo e texto\n3. Muda uma parte sem estragar o resto\n\nNa prática (copie e troque o que está entre colchetes):\n\"Tire o fundo desta foto e deixe transparente. Quero usar o [produto] no meu catálogo.\"\n\nOnde usar: app do Gemini, Google Flow e Pesquisa Google. Está chegando aos poucos.\nFonte: blog oficial do Google (blog.google), dezembro de 2026.\n\nQual foto você limparia primeiro? Conta nos comentários. 👇\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #gemini #google #nanobanana #dicasdeia #ianodiaadia #empreendedorismo",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/e-nanobanana/slide1.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/e-nanobanana/slide2.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/e-nanobanana/slide3.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/e-nanobanana/slide4.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/e-nanobanana/slide5.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/e-nanobanana/slide6.png"
+    ],
+    "publicar_em": "2026-12-15T21:30:00-03:00",
+    "status": "aprovado"
   }
 ]
