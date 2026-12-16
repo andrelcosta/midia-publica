@@ -139,7 +139,7 @@
       "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-cliente/slide6.jpg"
     ],
     "publicar_em": "2026-12-16T09:00:00-03:00",
-    "status": "aprovado"
+    "status": "pendente"
   },
   {
     "id": "2026-12-16-b-tarefas",
@@ -154,7 +154,7 @@
       "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-tarefas/slide5.jpg"
     ],
     "publicar_em": "2026-12-16T12:30:00-03:00",
-    "status": "aprovado"
+    "status": "pendente"
   },
   {
     "id": "2026-12-16-c-trabalho",
@@ -171,7 +171,7 @@
       "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/c-trabalho/slide7.jpg"
     ],
     "publicar_em": "2026-12-16T15:30:00-03:00",
-    "status": "aprovado"
+    "status": "pendente"
   },
   {
     "id": "2026-12-16-d-nuvem-reels",
@@ -182,7 +182,7 @@
       "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/d-nuvem-reels/reels.mp4"
     ],
     "publicar_em": "2026-12-16T19:30:00-03:00",
-    "status": "aprovado"
+    "status": "pendente"
   },
   {
     "id": "2026-12-16-e-voz",
