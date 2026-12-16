@@ -14,8 +14,8 @@
     0,
     0
    ],
-   "id": "6589605d-c2bf-459a-bd6e-3d4164d15968",
-   "webhookId": "78234869-eab9-4918-a6c9-06b604001e65"
+   "id": "8d2a07dc-c7ee-4ffe-b43d-5e89c51fc2b6",
+   "webhookId": "6df7627d-de2c-466a-a1d8-29e90f0a9370"
   },
   {
    "parameters": {
@@ -29,7 +29,7 @@
     220,
     0
    ],
-   "id": "53a01c77-83fd-4a75-bed2-6db3377b1302",
+   "id": "84833900-8b85-4156-a8d8-67d3196ae64b",
    "executeOnce": true
   },
   {
@@ -47,7 +47,7 @@
     440,
     0
    ],
-   "id": "fbdba7ee-b302-4c74-947e-8c8b3590fada",
+   "id": "13d2dcce-0148-4efc-a7be-773c9cd74aa7",
    "credentials": {
     "httpHeaderAuth": {
      "name": "Instagram token"
@@ -57,7 +57,7 @@
   },
   {
    "parameters": {
-    "jsCode": "let raw=$('Ler brindes').first().json; let brindes=raw;\nif (typeof raw==='string') brindes=JSON.parse(raw);\nelse if (typeof raw.data==='string') brindes=JSON.parse(raw.data);\nelse if (Array.isArray(raw.data)) brindes=raw.data;\nif (!Array.isArray(brindes)) brindes=[];\nbrindes=brindes.filter(b=>b && b.ativo!==false);\nconst norm=s=>String(s||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toUpperCase();\nconst IG_ID='17841478045572041';\nconst sd=$getWorkflowStaticData('global'); sd.resp=sd.resp||{}; sd.pend=sd.pend||{};\nconst body=$('Webhook Meta').first().json.body||{};\nconst pg=($('Páginas (brinde)').first().json.data||[]).find(x=>/Andr[eé] Costa IA/i.test(x.name));\nif(!pg) throw new Error('Página André Costa IA não encontrada');\nconst tem=(t,p)=>t.split(/[^A-Z0-9]+/).includes(norm(p));\nconst out=[];\nfor(const e of (body.entry||[])){\n  // 1) Comentou a PALAVRA: checa se já segue e responde no direct (1 resposta por comentário)\n  for(const c of (e.changes||[])){\n    if(c.field!=='comments') continue; const v=c.value||{};\n    if(!v.id||sd.resp[v.id]) continue;\n    if(!v.from||!v.from.id||v.from.id===IG_ID) continue;\n    const b=brindes.find(b=>tem(norm(v.text),b.palavra));\n    if(!b) continue;\n    sd.resp[v.id]=Date.now();\n    const p={palavra:b.palavra,t:Date.now()};\n    sd.pend[v.from.id]=p;\n    if(v.from.username) sd.pend['@'+v.from.username.toLowerCase()]=p;\n    out.push({acao:'checar',origem:'comentario',comment_id:v.id,igsid:v.from.id,palavra:b.palavra,page_id:pg.id,page_token:pg.access_token});\n  }\n  // 2) Mensagem no direct: botão \"Estou seguindo\", QUERO, SIGO ou a palavra\n  for(const m of (e.messaging||[])){\n    const msg=m.message||{}; let t='';\n    if(m.postback) t=norm(m.postback.payload||m.postback.title);\n    else { if(!m.message||msg.is_echo) continue; t=norm((msg.quick_reply&&msg.quick_reply.payload)||msg.text); }\n    if(!m.sender||m.sender.id===IG_ID||m.sender.id===pg.id) continue;\n    if(t.includes('APAGAR MEUS DADOS')){\n      delete sd.pend[m.sender.id];\n      out.push({acao:'enviar',page_id:pg.id,page_token:pg.access_token,body:{recipient:{id:m.sender.id},message:{text:'Pronto, apagamos seus dados do nosso sistema.'}}});\n      continue;\n    }\n    const b=brindes.find(b=>tem(t,b.palavra));\n    const pediu=b||['SEGUINDO','QUERO','SIGO','JA SIGO','ESTOU SEGUINDO'].some(k=>t.includes(k));\n    if(!pediu) continue;\n    out.push({acao:'checar',origem:'direct',igsid:m.sender.id,palavra:b?b.palavra:null,page_id:pg.id,page_token:pg.access_token});\n  }\n}\nconst lim=Date.now()-30*864e5;\nfor(const k in sd.resp) if(sd.resp[k]<lim) delete sd.resp[k];\nfor(const k in sd.pend) if(sd.pend[k].t<lim) delete sd.pend[k];\nreturn out.map(j=>({json:j}));"
+    "jsCode": "let raw=$('Ler brindes').first().json; let brindes=raw;\nif (typeof raw==='string') brindes=JSON.parse(raw);\nelse if (typeof raw.data==='string') brindes=JSON.parse(raw.data);\nelse if (Array.isArray(raw.data)) brindes=raw.data;\nif (!Array.isArray(brindes)) brindes=[];\nbrindes=brindes.filter(b=>b && b.ativo!==false);\nconst norm=s=>String(s||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toUpperCase();\nconst tpl=(text,buttons)=>({attachment:{type:'template',payload:{template_type:'button',text,buttons}}});\nconst IG_ID='17841478045572041';\nconst sd=$getWorkflowStaticData('global'); sd.resp=sd.resp||{}; sd.pend=sd.pend||{};\nconst body=$('Webhook Meta').first().json.body||{};\nconst pg=($('Páginas (brinde)').first().json.data||[]).find(x=>/Andr[eé] Costa IA/i.test(x.name));\nif(!pg) throw new Error('Página André Costa IA não encontrada');\nconst tem=(t,p)=>t.split(/[^A-Z0-9]+/).includes(norm(p));\nconst out=[];\nfor(const e of (body.entry||[])){\n  for(const c of (e.changes||[])){\n    if(c.field!=='comments') continue; const v=c.value||{};\n    if(!v.id||sd.resp[v.id]) continue;\n    if(!v.from||!v.from.id||v.from.id===IG_ID) continue;\n    const b=brindes.find(b=>tem(norm(v.text),b.palavra));\n    if(!b) continue;\n    sd.resp[v.id]=Date.now();\n    const p={palavra:b.palavra,t:Date.now()};\n    sd.pend[v.from.id]=p;\n    if(v.from.username) sd.pend['@'+v.from.username.toLowerCase()]=p;\n    const txt='Oi! 👋 Que bom te ver por aqui! Obrigado pelo interesse no '+b.titulo+' 😊\\n\\nToca no botão abaixo que eu te mando o link em um segundo ✨';\n    out.push({acao:'pronto',page_id:pg.id,page_token:pg.access_token,\n      body:{recipient:{comment_id:v.id},message:tpl(txt,[{type:'postback',title:'Me manda o link',payload:'LINK|'+b.palavra}])},\n      reserva:{recipient:{comment_id:v.id},message:{text:txt.replace('Toca no botão abaixo','Me responde LINK aqui')}}});\n  }\n  for(const m of (e.messaging||[])){\n    const msg=m.message||{}; let t='';\n    if(m.postback) t=norm(m.postback.payload||m.postback.title);\n    else { if(!m.message||msg.is_echo) continue; t=norm((msg.quick_reply&&msg.quick_reply.payload)||msg.text); }\n    if(!m.sender||m.sender.id===IG_ID||m.sender.id===pg.id) continue;\n    if(t.includes('APAGAR MEUS DADOS')){\n      delete sd.pend[m.sender.id];\n      out.push({acao:'pronto',page_id:pg.id,page_token:pg.access_token,body:{recipient:{id:m.sender.id},message:{text:'Pronto, apagamos seus dados do nosso sistema.'}},reserva:null});\n      continue;\n    }\n    const b=brindes.find(b=>tem(t,b.palavra));\n    const pediu=b||['LINK','SEGUINDO','QUERO','SIGO','MANDA'].some(k=>t.includes(k));\n    if(!pediu) continue;\n    out.push({acao:'checar',igsid:m.sender.id,palavra:b?b.palavra:null,page_id:pg.id,page_token:pg.access_token});\n  }\n}\nconst lim=Date.now()-30*864e5;\nfor(const k in sd.resp) if(sd.resp[k]<lim) delete sd.resp[k];\nfor(const k in sd.pend) if(sd.pend[k].t<lim) delete sd.pend[k];\nreturn out.map(j=>({json:j}));"
    },
    "name": "Decidir",
    "type": "n8n-nodes-base.code",
@@ -66,7 +66,7 @@
     660,
     0
    ],
-   "id": "2f1eb916-72bb-49a5-a6c7-898eced4f1a0"
+   "id": "674436cb-4004-4a4f-9291-4f6b66d17b90"
   },
   {
    "parameters": {
@@ -98,7 +98,7 @@
     880,
     0
    ],
-   "id": "922da4f3-a9d2-409e-ae28-2895e8ee0e54"
+   "id": "c5a981f9-8613-4715-864f-47212a4a7069"
   },
   {
    "parameters": {
@@ -125,12 +125,12 @@
     1100,
     -120
    ],
-   "id": "6d508afa-73b2-40ea-bfce-e849f6158e43",
+   "id": "306bae8c-0856-4062-a5e1-7acc15f9627c",
    "onError": "continueRegularOutput"
   },
   {
    "parameters": {
-    "jsCode": "let raw=$('Ler brindes').first().json; let brindes=raw;\nif (typeof raw==='string') brindes=JSON.parse(raw);\nelse if (typeof raw.data==='string') brindes=JSON.parse(raw.data);\nelse if (Array.isArray(raw.data)) brindes=raw.data;\nif (!Array.isArray(brindes)) brindes=[];\nbrindes=brindes.filter(b=>b && b.ativo!==false);\nconst norm=s=>String(s||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toUpperCase();\nconst sd=$getWorkflowStaticData('global'); sd.pend=sd.pend||{};\nconst reqs=$('Decidir').all().map(i=>i.json).filter(j=>j.acao==='checar');\nconst BOTAO=[{content_type:'text',title:'Estou seguindo ✅',payload:'SEGUINDO'}];\nreturn $input.all().map((it,i)=>{\n  const r=reqs[i]; const p=it.json||{};\n  const pal=r.palavra||(sd.pend[r.igsid]||{}).palavra||(sd.pend['@'+String(p.username||'').toLowerCase()]||{}).palavra;\n  const b=brindes.find(x=>norm(x.palavra)===norm(pal))||brindes[brindes.length-1];\n  const recipient=r.origem==='comentario'?{comment_id:r.comment_id}:{id:r.igsid};\n  const segue=p.is_user_follow_business===true;\n  const sabe=typeof p.is_user_follow_business==='boolean';\n  let text, botao=false, aviso;\n  if(!b) text='Oi! No momento não tenho material para enviar. Fica de olho nos próximos posts. 😉';\n  else if(segue) text=b.mensagem ? b.mensagem.replace('{link}',b.link) : 'Aqui está o '+b.titulo+': '+b.link+'\\n\\nBom proveito! Se gostar, manda para um amigo. 😉';\n  else if(r.origem==='comentario' && !sabe){ text='Oi! 👋 Vi seu comentário. O '+b.titulo+' é para quem segue o @andre_costa.ia. Se já segue, toca em \"Estou seguindo\" aqui embaixo. Se ainda não, segue o perfil e depois toca no botão.'; botao=true; aviso='Se o botão não aparecer, é só responder SIGO aqui.'; }\n  else { text='Você ainda não me seguiu. 🙂 Segue o @andre_costa.ia e depois toca em \"Estou seguindo\" que eu te mando o '+b.titulo+' na hora.'; botao=true; aviso='Se o botão não aparecer, é só responder SIGO aqui.'; }\n  const message=botao?{text,quick_replies:BOTAO}:{text};\n  const reserva=botao?{recipient,message:{text:text+'\\n\\n'+aviso}}:null;\n  return {json:{page_id:r.page_id,page_token:r.page_token,body:{recipient,message},reserva}};\n});"
+    "jsCode": "let raw=$('Ler brindes').first().json; let brindes=raw;\nif (typeof raw==='string') brindes=JSON.parse(raw);\nelse if (typeof raw.data==='string') brindes=JSON.parse(raw.data);\nelse if (Array.isArray(raw.data)) brindes=raw.data;\nif (!Array.isArray(brindes)) brindes=[];\nbrindes=brindes.filter(b=>b && b.ativo!==false);\nconst norm=s=>String(s||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toUpperCase();\nconst tpl=(text,buttons)=>({attachment:{type:'template',payload:{template_type:'button',text,buttons}}});\nconst sd=$getWorkflowStaticData('global'); sd.pend=sd.pend||{};\nconst reqs=$('Decidir').all().map(i=>i.json).filter(j=>j.acao==='checar');\nreturn $input.all().map((it,i)=>{\n  const r=reqs[i]; const p=it.json||{};\n  const pal=r.palavra||(sd.pend[r.igsid]||{}).palavra||(sd.pend['@'+String(p.username||'').toLowerCase()]||{}).palavra;\n  const b=brindes.find(x=>norm(x.palavra)===norm(pal))||brindes[brindes.length-1];\n  const recipient={id:r.igsid};\n  let message, reserva=null;\n  if(!b) message={text:'Oi! No momento não tenho material para enviar. Fica de olho nos próximos posts. 😉'};\n  else if(p.is_user_follow_business===true){\n    const txt='Aqui está! 🙌 Aproveita o '+b.titulo+'.';\n    message=tpl(txt,[{type:'web_url',title:'Pegar material',url:b.link}]);\n    reserva={recipient,message:{text:b.mensagem ? b.mensagem.replace('{link}',b.link) : txt+'\\n\\n'+b.link}};\n  } else {\n    const txt='Quase lá! O '+b.titulo+' é especial para quem me segue ✨\\n\\nAssim que você seguir o @andre_costa.ia, toca em \"Estou seguindo\" que eu te mando o link na hora! 🎉';\n    message=tpl(txt,[{type:'postback',title:'Estou seguindo',payload:'SEGUINDO|'+b.palavra}]);\n    reserva={recipient,message:{text:txt.replace('toca em \"Estou seguindo\"','me responde SIGO')}};\n  }\n  return {json:{page_id:r.page_id,page_token:r.page_token,body:{recipient,message},reserva}};\n});"
    },
    "name": "Montar resposta",
    "type": "n8n-nodes-base.code",
@@ -139,7 +139,7 @@
     1320,
     -120
    ],
-   "id": "45a7e564-8790-45f1-929b-8aa68336d284"
+   "id": "df31c3a4-bf7a-4adf-b71b-f690aee4000c"
   },
   {
    "parameters": {
@@ -166,7 +166,7 @@
     1540,
     0
    ],
-   "id": "77f59066-a55e-4d8b-abb0-f57ba10af957",
+   "id": "546d7f87-9b13-45eb-808b-360ee277c055",
    "onError": "continueRegularOutput"
   },
   {
@@ -194,7 +194,48 @@
     1100,
     150
    ],
-   "id": "688efead-aeaf-42d2-864e-6b41cb3f1a33",
+   "id": "4c78747b-f910-463d-8766-2bef6c819a7e",
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "jsCode": "const prontos=$('Decidir').all().map(i=>i.json).filter(j=>j.acao!=='checar');\nconst out=[];\n$input.all().forEach((it,i)=>{\n  if(!it.json.error) return;\n  const m=prontos[it.pairedItem?.item ?? i];\n  if(m&&m.reserva) out.push({json:{page_id:m.page_id,page_token:m.page_token,body:m.reserva}});\n});\nreturn out;"
+   },
+   "name": "Falhou (aviso)?",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1320,
+    150
+   ],
+   "id": "4f786050-4391-4196-90b6-cf21e181b12f"
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "=https://graph.facebook.com/v23.0/{{ $json.page_id }}/messages",
+    "sendQuery": true,
+    "queryParameters": {
+     "parameters": [
+      {
+       "name": "access_token",
+       "value": "={{ $json.page_token }}"
+      }
+     ]
+    },
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify($json.body) }}",
+    "options": {}
+   },
+   "name": "Enviar aviso sem botão",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1540,
+    150
+   ],
+   "id": "d03e2597-de85-4504-b96b-2ab42b2ff0ad",
    "onError": "continueRegularOutput"
   },
   {
@@ -208,7 +249,7 @@
     1760,
     0
    ],
-   "id": "671b4673-c37a-4471-b173-b02fb5b366f4",
+   "id": "42a42ff8-7890-4d1e-b983-54f0e74eb6b2",
    "alwaysOutputData": false
   },
   {
@@ -236,7 +277,7 @@
     1980,
     0
    ],
-   "id": "58a6cfd6-a518-4b7c-a96d-6e4785040090",
+   "id": "d5b783e7-3dde-4426-8387-5c7e8805d944",
    "onError": "continueRegularOutput"
   },
   {
@@ -253,8 +294,8 @@
     0,
     300
    ],
-   "id": "641c426b-dbee-489b-a846-4a2b4ea28525",
-   "webhookId": "f5fab65a-39a4-41c6-8116-d3e93c7da99b"
+   "id": "a9258c0c-9bdd-49be-b09f-146d60a4565b",
+   "webhookId": "387f598a-f61b-4a48-8e38-5f24593eaea6"
   },
   {
    "parameters": {
@@ -269,7 +310,7 @@
     220,
     300
    ],
-   "id": "d25e7c1b-84be-4bd8-8297-9e062707f94c"
+   "id": "d6d4afb4-a404-4e30-8189-cc3e09723f6d"
   },
   {
    "parameters": {
@@ -285,8 +326,8 @@
     0,
     500
    ],
-   "id": "adba0e4b-a2f1-4001-a676-a67552629a05",
-   "webhookId": "568d8885-407d-4867-ace3-ec5d6a5ed372"
+   "id": "4aa5a434-2b24-4a78-8090-a1f4e6ac7d93",
+   "webhookId": "78b072d8-e851-4568-81c4-51fa3eddd5fa"
   },
   {
    "parameters": {
@@ -310,7 +351,7 @@
     220,
     500
    ],
-   "id": "976ffa99-bdfd-4aa1-8c80-52779757657e"
+   "id": "4b391511-f330-41e4-a5d1-0afd9bed7742"
   },
   {
    "parameters": {},
@@ -321,7 +362,7 @@
     0,
     700
    ],
-   "id": "bfc2fd1d-446d-42af-817c-4447cbc2c115"
+   "id": "62228ea1-2d9e-440f-876c-f2b9707f3958"
   },
   {
    "parameters": {
@@ -338,7 +379,7 @@
     220,
     700
    ],
-   "id": "9f60e68f-926d-413c-ab98-9be7c53e3c9f",
+   "id": "5ad2b7b4-96be-4a37-a246-68bdc53df1d9",
    "credentials": {
     "httpHeaderAuth": {
      "name": "Instagram token"
@@ -356,7 +397,7 @@
     440,
     700
    ],
-   "id": "7dc348d5-3eaa-4b1b-b74e-3e5ca102d767"
+   "id": "02c47301-6d41-42b8-a5a7-cbedc21d7338"
   },
   {
    "parameters": {
@@ -384,7 +425,7 @@
     660,
     700
    ],
-   "id": "faf92e45-fa5c-4577-b35d-30d0e9078ac7"
+   "id": "353a49f9-3db3-4036-9cd8-6f1fcc0e5196"
   }
  ],
  "connections": {
@@ -444,6 +485,28 @@
     [
      {
       "node": "Enviar aviso",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Enviar aviso": {
+   "main": [
+    [
+     {
+      "node": "Falhou (aviso)?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Falhou (aviso)?": {
+   "main": [
+    [
+     {
+      "node": "Enviar aviso sem botão",
       "type": "main",
       "index": 0
      }
