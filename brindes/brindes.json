@@ -1,15 +1,15 @@
 [
-  {
-    "palavra": "REMOTION",
-    "titulo": "guia grátis do Claude com o Remotion",
-    "link": "https://github.com/andrelcosta/midia-publica/blob/main/brindes/guia-remotion.pdf",
-    "ativo": true
-  },
-  {
-    "palavra": "NOITE",
-    "titulo": "\"A noite completa\"",
-    "mensagem": "Oi! Obrigado por comentar. Aqui está \"A noite completa\", o pedido inteiro, com a última frase que é o segredo. É só copiar, colar na sua IA e trocar o que está entre colchetes. Se der certo, me conta!\n\n{link}",
-    "link": "https://github.com/andrelcosta/midia-publica/blob/main/brindes/a-noite-completa.pdf",
-    "ativo": true
-  }
+ {
+  "palavra": "REMOTION",
+  "titulo": "guia grátis do Claude com o Remotion",
+  "link": "https://n8n-termometro.duckdns.org/webhook/material?f=guia-remotion",
+  "ativo": true
+ },
+ {
+  "palavra": "NOITE",
+  "titulo": "\"A noite completa\"",
+  "mensagem": "Oi! Obrigado por comentar. Aqui está \"A noite completa\", o pedido inteiro, com a última frase que é o segredo. É só copiar, colar na sua IA e trocar o que está entre colchetes. Se der certo, me conta!\n\n{link}",
+  "link": "https://n8n-termometro.duckdns.org/webhook/material?f=a-noite-completa",
+  "ativo": true
+ }
 ]

@@ -14,8 +14,8 @@
     0,
     0
    ],
-   "id": "71302c01-288f-434a-bd5b-ff9d49108884",
-   "webhookId": "9b12ae75-2f6e-4b7e-b33a-4d6b5c85f2f1"
+   "id": "464ae742-0ecd-456e-bd91-acfea7ad0d1b",
+   "webhookId": "f64f0331-2e77-4311-a955-c89d69357b39"
   },
   {
    "parameters": {
@@ -29,7 +29,7 @@
     220,
     0
    ],
-   "id": "2ce4cd82-91c5-44ae-b6e3-931e633e35c2",
+   "id": "9f7c8842-4957-4e2f-aa78-a7902e76978e",
    "executeOnce": true
   },
   {
@@ -47,7 +47,7 @@
     440,
     0
    ],
-   "id": "98db41bf-4791-4757-8f29-67fa4099dce9",
+   "id": "4b48bd27-527c-4190-969a-9b61fa677b04",
    "credentials": {
     "httpHeaderAuth": {
      "name": "Instagram token"
@@ -66,7 +66,7 @@
     660,
     0
    ],
-   "id": "03a03bde-b1bf-4f38-a854-8d3f1286af5d"
+   "id": "f25e254f-8884-4b10-8611-88fffceb17f8"
   },
   {
    "parameters": {
@@ -98,7 +98,7 @@
     880,
     0
    ],
-   "id": "a5505c5e-a51e-4c89-8b80-80c0357a68d3"
+   "id": "0ef99808-ed58-4066-9a13-741beabf524c"
   },
   {
    "parameters": {
@@ -125,7 +125,7 @@
     1100,
     -120
    ],
-   "id": "b706c5de-631a-4079-a599-e7208eb07fbd",
+   "id": "383806c8-724f-419b-972f-0b3799840568",
    "onError": "continueRegularOutput"
   },
   {
@@ -139,7 +139,7 @@
     1320,
     -120
    ],
-   "id": "bc38b6a5-585c-4f57-9203-2bb145c21d03"
+   "id": "5dabfdc6-86fd-4c56-90f7-2d362986eae1"
   },
   {
    "parameters": {
@@ -166,7 +166,7 @@
     1540,
     0
    ],
-   "id": "8b8ec481-28a2-422a-94b9-cab5643a2977",
+   "id": "50c423d7-34da-4406-aae2-e03c8cd7d018",
    "onError": "continueRegularOutput"
   },
   {
@@ -194,7 +194,7 @@
     1100,
     150
    ],
-   "id": "e2186625-f354-47c6-96f7-2b18f00ece3e",
+   "id": "225346c6-1609-45de-be9a-3c661a834b31",
    "onError": "continueRegularOutput"
   },
   {
@@ -208,7 +208,7 @@
     1320,
     150
    ],
-   "id": "3a90cc83-7420-4626-919e-c2897fb5b05c"
+   "id": "9c2853b7-a336-4c0a-ac5f-502181ce811a"
   },
   {
    "parameters": {
@@ -235,7 +235,7 @@
     1540,
     150
    ],
-   "id": "394c1e73-12f2-460a-bc4b-de140328944b",
+   "id": "b2115b96-d574-45b8-8f7f-aad7ec23a2d1",
    "onError": "continueRegularOutput"
   },
   {
@@ -249,7 +249,7 @@
     1760,
     0
    ],
-   "id": "ac7e6d95-4d6f-453d-a5c6-f20373699637",
+   "id": "e92857f4-da76-4543-8508-2e327ac37a33",
    "alwaysOutputData": false
   },
   {
@@ -277,7 +277,7 @@
     1980,
     0
    ],
-   "id": "21fb04a9-7cee-4d20-af48-c4424bf970ab",
+   "id": "82e61bda-a93f-41c3-8e70-ef040599b336",
    "onError": "continueRegularOutput"
   },
   {
@@ -294,8 +294,8 @@
     0,
     300
    ],
-   "id": "3384527e-917d-4700-a2b9-c7fd7d96493f",
-   "webhookId": "b9d26d34-7673-4b76-9dd8-3dc415d80717"
+   "id": "c0f74924-4494-4042-bd35-3a43eee3c80c",
+   "webhookId": "723ceb64-0d4e-4815-bca2-652ae0754f34"
   },
   {
    "parameters": {
@@ -310,7 +310,7 @@
     220,
     300
    ],
-   "id": "3e66921b-feef-4be3-8330-d2f62ddc22af"
+   "id": "3a927947-de91-47c5-8873-d2e3a2be3ed6"
   },
   {
    "parameters": {
@@ -326,8 +326,8 @@
     0,
     500
    ],
-   "id": "4dc63ccc-ace8-4ae1-bfcc-6f58eacb965d",
-   "webhookId": "90bb9b77-ae03-4ae4-926c-52091c9c311a"
+   "id": "505aa840-c194-453f-93cb-8cc14650d109",
+   "webhookId": "fbfc1330-2815-475c-9324-2d562147d2b5"
   },
   {
    "parameters": {
@@ -351,12 +351,12 @@
     220,
     500
    ],
-   "id": "d7b86fdc-05bf-4baa-ba57-3a36e53e54af"
+   "id": "5e249b4e-cf60-47e0-baf7-1c7e09445c7b"
   },
   {
    "parameters": {
     "httpMethod": "GET",
-    "path": "material/:arquivo",
+    "path": "material",
     "responseMode": "responseNode",
     "options": {}
    },
@@ -367,12 +367,12 @@
     0,
     900
    ],
-   "id": "a8a9b548-c0de-4b08-9504-d66e650aebe7",
-   "webhookId": "ead2a306-13dc-47c0-8736-16851fd3a9ad"
+   "id": "4fa4db3b-9984-4eff-a5bb-235e8205cdfd",
+   "webhookId": "f70c2513-2a32-4c75-9e32-941ae990a48f"
   },
   {
    "parameters": {
-    "url": "=https://raw.githubusercontent.com/andrelcosta/midia-publica/main/brindes/{{ $json.params.arquivo.replace(/[^a-z0-9-]/gi,'') }}.pdf",
+    "url": "=https://raw.githubusercontent.com/andrelcosta/midia-publica/main/brindes/{{ String($json.query.f||'').replace(/[^a-z0-9-]/gi,'') }}.pdf",
     "options": {
      "response": {
       "response": {
@@ -388,7 +388,7 @@
     220,
     900
    ],
-   "id": "272c11c8-f32f-4a6b-bc5c-d36127ebef7c"
+   "id": "6b417399-9860-4f56-82af-bcc70501ae24"
   },
   {
    "parameters": {
@@ -415,7 +415,7 @@
     440,
     900
    ],
-   "id": "55cf6c79-a81c-4532-85d9-f0209e658ade"
+   "id": "139a1d41-3564-460a-8e38-8c05df51e5d8"
   },
   {
    "parameters": {},
@@ -426,7 +426,7 @@
     0,
     700
    ],
-   "id": "f3ef7558-435d-4ef4-a17b-7385b236e855"
+   "id": "7bf959f2-3e28-4207-bb35-502dbad3d5f7"
   },
   {
    "parameters": {
@@ -443,7 +443,7 @@
     220,
     700
    ],
-   "id": "e5f224c8-364a-4d93-b571-ab83749d3cff",
+   "id": "da65cbf9-8e69-4757-acb2-cd01f0bfb96f",
    "credentials": {
     "httpHeaderAuth": {
      "name": "Instagram token"
@@ -461,7 +461,7 @@
     440,
     700
    ],
-   "id": "2bbc48b6-88f9-4381-a081-54700dfc93a1"
+   "id": "317d4dba-bcb6-4c2b-be9c-6fabf5223e75"
   },
   {
    "parameters": {
@@ -489,7 +489,7 @@
     660,
     700
    ],
-   "id": "c1f3f8b7-0711-4444-b536-cd77c437c2cd"
+   "id": "a66d9ac6-4a9c-4129-ace2-87740d3fcf7a"
   }
  ],
  "connections": {
