@@ -255,5 +255,16 @@
     ],
     "publicar_em": "2026-12-16T19:30:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2026-12-16-g-gato-lua-reels",
+    "tipo": "REELS",
+    "estilo": "E5",
+    "legenda": "🎬 O Google liberou gerar vídeo com IA ↓\n\nTestei o Vêo, o gerador de vídeo do Google, dentro do Google Vids. Escrevi uma frase e saiu um vídeo!\n\nE o mais interessante: dá para testar sem pagar. Confira na sua conta 🤯\n\nO que dá para pedir:\n🐱 Cena de animal\n🌅 Paisagem de cinema\n🏷️ Vídeo de produto\n🎂 Vídeo de aniversário\n\n🔥 Dica: quanto mais detalhe no pedido, melhor o vídeo.\n\nQual você pediria? Gato ou cachorro? Comenta 1 ou 2 👇\n\nMe segue para ver uma novidade de IA por dia.",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/g-gato-lua-reels/reels.mp4"
+    ],
+    "publicar_em": "2026-12-16T17:00:00-03:00",
+    "status": "aprovado"
   }
 ]
