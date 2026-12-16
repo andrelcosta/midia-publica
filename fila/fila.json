@@ -124,5 +124,80 @@
     ],
     "publicar_em": "2026-12-15T21:30:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2026-12-16-a-cliente",
+    "tipo": "CARROSSEL",
+    "estilo": "E8",
+    "legenda": "Um cliente mandou: \"dá um desconto?\" E agora? 🤔\n\nResposta seca: \"Não dou desconto.\" Perde a venda.\n\nPeça assim para a IA (copie e troque o que está entre colchetes):\n\"Sou dono de uma [loja de roupas]. Um cliente pediu [10%] de desconto numa compra. Escreva uma resposta educada que diga não ao desconto, mas ofereça [frete grátis] no lugar. Máximo 4 linhas.\"\n\nO que o Claude respondeu quando testei:\n\"Oi, [Carla]! Obrigado pelo carinho com a [loja]. Nesta compra não consigo fazer desconto, mas incluo o frete grátis para você. Fechamos assim? 😊\"\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual é o seu negócio? Conta nos comentários. 👇\nSalve para o próximo cliente.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #pequenaempresa #empreendedorismo #atendimento #dicasdeia #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-cliente/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-cliente/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-cliente/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-cliente/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-cliente/slide5.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-cliente/slide6.jpg"
+    ],
+    "publicar_em": "2026-12-16T09:00:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-16-b-tarefas",
+    "tipo": "CARROSSEL",
+    "estilo": "E1",
+    "legenda": "Minha lista de tarefas estava uma bagunça. Eu colei na IA. 👀\n\nO pedido (copie e troque o que está entre colchetes):\n\"Tenho estas tarefas: [mercado, responder e-mails, estudar 1 hora, lavar o carro, ligar para o eletricista]. Tenho [4 horas] livres, das [14h às 18h]. Monte um plano com horário, na ordem certa, e diga o que deixar para amanhã.\"\n\nO plano que o Claude devolveu quando testei:\n• 14h00 Ligar para o eletricista (horário comercial)\n• 14h10 Responder e-mails\n• 14h40 Estudar 1 hora\n• 15h40 Mercado\n• 16h40 Lavar o carro\nCoube tudo e ainda sobrou folga.\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual tarefa você mais enrola? Conta nos comentários. 👇\nSalve para usar hoje.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #produtividade #organizacao #dicasdeia #ianodiaadia #chatgpt",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-tarefas/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-tarefas/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-tarefas/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-tarefas/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-tarefas/slide5.jpg"
+    ],
+    "publicar_em": "2026-12-16T12:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-16-c-trabalho",
+    "tipo": "CARROSSEL",
+    "estilo": "E3",
+    "legenda": "Cinco pedidos. Você vai usar um deles ainda hoje. 💼\n\n1. Resumir: \"Resuma o texto abaixo em [5] tópicos curtos. Depois diga qual é a ação mais importante. Texto: [cole aqui]\"\n\n2. E-mail: \"Escreva um e-mail [curto e educado] para [o cliente] pedindo [resposta até sexta]. Tom: [firme, sem ser grosso].\"\n\n3. Melhorar texto: \"Melhore o texto abaixo: deixe mais claro e mais curto, sem mudar o sentido. Mostre o que você alterou. Texto: [cole aqui]\"\n\n4. Reunião: \"Vou ter uma reunião sobre [assunto] com [pessoa]. Liste [5] perguntas que devo fazer e [3] pontos que devo levar.\"\n\n5. Termo difícil: \"Explique [termo] como se eu fosse leigo. Use um exemplo do trabalho e no máximo [4] linhas.\"\n\nTroque o que está entre colchetes. Funciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual você vai testar primeiro? Conta o número nos comentários. 👇\nSalve para usar no trabalho.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #prompts #produtividade #trabalho #dicasdeia #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/c-trabalho/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/c-trabalho/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/c-trabalho/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/c-trabalho/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/c-trabalho/slide5.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/c-trabalho/slide6.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/c-trabalho/slide7.jpg"
+    ],
+    "publicar_em": "2026-12-16T15:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-16-d-nuvem-reels",
+    "tipo": "REELS",
+    "estilo": "E5",
+    "legenda": "Disseram que minhas fotos estão na nuvem. Eu fingi que entendi. 😅\n\nO pedido (copie e troque o que está entre colchetes):\n\"Explique o que é [a nuvem] como se eu tivesse [10 anos]. Use um exemplo do dia a dia e no máximo [4 linhas].\"\n\nO que o Claude respondeu quando testei:\n• Nuvem é um armário gigante na internet\n• Em vez de guardar as fotos só no celular, você guarda lá\n• Se o celular quebrar, as fotos continuam lá\n• E você abre em qualquer aparelho\n\nTroque [a nuvem] por qualquer palavra que você fingiu entender. Funciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual palavra você fingiu entender? Conta nos comentários. 👇\nSalve para usar.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #nuvem #dicasdeia #ianodiaadia #chatgpt #tecnologia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/d-nuvem-reels/reels.mp4"
+    ],
+    "publicar_em": "2026-12-16T19:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-16-e-voz",
+    "tipo": "CARROSSEL",
+    "estilo": "E6",
+    "legenda": "Você pode estar digitando à toa. 🎙️\n\nA Anthropic, empresa do Claude, liberou conversa por voz no Claude Code, a ferramenta de criar programas com IA.\n\nO que ela passou a fazer:\n1. Você fala em voz alta e o Claude conversa com você\n2. Funciona no Claude Code pela web e no computador\n3. Está em teste (beta) nos planos Pro, Max, Ultra e Team\n\nÉ versão de teste: pode mudar e nem todo plano tem.\n\nVocê prefere falar ou digitar com a IA? Conta nos comentários. 👇\n\nFonte: claude.com/changelog (15/12/2026)\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #claude #novidade #ianodiaadia #dicasdeia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/e-voz/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/e-voz/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/e-voz/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/e-voz/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/e-voz/slide5.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/e-voz/slide6.jpg"
+    ],
+    "publicar_em": "2026-12-16T21:30:00-03:00",
+    "status": "aprovado"
   }
 ]
