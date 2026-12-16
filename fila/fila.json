@@ -139,7 +139,7 @@
       "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-cliente/slide6.jpg"
     ],
     "publicar_em": "2026-12-16T09:00:00-03:00",
-    "status": "pendente"
+    "status": "cancelado"
   },
   {
     "id": "2026-12-16-b-tarefas",
@@ -154,7 +154,7 @@
       "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-tarefas/slide5.jpg"
     ],
     "publicar_em": "2026-12-16T12:30:00-03:00",
-    "status": "pendente"
+    "status": "cancelado"
   },
   {
     "id": "2026-12-16-c-trabalho",
@@ -171,7 +171,7 @@
       "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/c-trabalho/slide7.jpg"
     ],
     "publicar_em": "2026-12-16T15:30:00-03:00",
-    "status": "pendente"
+    "status": "cancelado"
   },
   {
     "id": "2026-12-16-d-nuvem-reels",
@@ -182,7 +182,7 @@
       "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/d-nuvem-reels/reels.mp4"
     ],
     "publicar_em": "2026-12-16T19:30:00-03:00",
-    "status": "pendente"
+    "status": "cancelado"
   },
   {
     "id": "2026-12-16-e-voz",
@@ -198,6 +198,62 @@
       "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/e-voz/slide6.jpg"
     ],
     "publicar_em": "2026-12-16T21:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-16-a-geminilive",
+    "tipo": "CARROSSEL",
+    "estilo": "E6",
+    "legenda": "Eu bloqueei o celular. A IA continuou trabalhando. 📱\n\nO Google deu uma grande atualização no Gemini Live, a conversa por voz do Gemini.\n\nO que ele passou a fazer:\n1. Cuida de várias tarefas ao mesmo tempo, enquanto você fala\n2. Continua trabalhando depois que você desliga ou bloqueia a tela, e avisa quando terminar\n3. Usa a câmera ou a tela para organizar o que viu em uma lista\n4. Pergunta antes de enviar e-mail ou mudar um convite\n\nÉ grátis no app Gemini, Android e iPhone, em mais de 70 idiomas. Alguns recursos podem pedir configuração ou assinatura.\n\nVocê deixaria a IA cuidar de várias tarefas por você? Conta nos comentários: sim ou não? 👇\n\nFonte: blog.google (14/12/2026)\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #gemini #novidade #ianodiaadia #dicasdeia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-geminilive/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-geminilive/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-geminilive/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-geminilive/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-geminilive/slide5.jpg"
+    ],
+    "publicar_em": "2026-12-16T09:00:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-16-b-siri",
+    "tipo": "CARROSSEL",
+    "estilo": "E4",
+    "legenda": "A Siri passou a fazer o que você sempre pediu. 🍎\n\nA Apple liberou a atualização 27.3 e a Siri com IA ficou mais capaz.\n\n3 coisas que ela faz agora:\n1. Limpa a caixa de e-mail: manda para o lixo tudo de um remetente\n2. Lê uma página inteira e acha o que você procura\n3. Cria vários eventos na agenda a partir de uma foto (no iPad)\n\nEstá em beta (teste). Precisa de aparelho com Apple Intelligence e idioma compatível, e ainda não chega à Europa.\n\nQual você usaria primeiro? 1, 2 ou 3? Conta o número nos comentários. 👇\n\nFonte: apple.com/newsroom (14/12/2026)\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #siri #apple #novidade #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-siri/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-siri/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-siri/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-siri/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-siri/slide5.jpg"
+    ],
+    "publicar_em": "2026-12-16T12:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-16-c-skydive-reels",
+    "tipo": "REELS",
+    "estilo": "E5",
+    "legenda": "Eu só falei uma frase. E o computador começou a trabalhar sozinho. 🖥️\n\nA OpenAI lançou o Skydive, dentro do app do ChatGPT para Mac.\n\nO que ele passou a fazer:\n1. Você fala ou digita o que quer\n2. Ele olha a sua tela, clica, digita e abre os programas no seu lugar\n3. Você vê tudo acontecendo e pode interromper quando quiser\n\nPor enquanto é só no Mac, para quem tem o plano Pro, fora da Europa, do Reino Unido e da Suíça. Versão para Windows ainda sem data.\n\nIsso é ajuda ou é assustador? Conta nos comentários: ajuda ou medo? 👇\n\nFonte: openai.com (14/12/2026)\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #novidade #ianodiaadia #dicasdeia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/c-skydive-reels/reels.mp4"
+    ],
+    "publicar_em": "2026-12-16T15:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-16-d-jogo",
+    "tipo": "CARROSSEL",
+    "estilo": "E7",
+    "legenda": "Uma destas novidades de IA é mentira. Duvido você achar. 🕵️\n\n1. O Gemini Live continua trabalhando depois que você bloqueia a tela\n2. A Siri limpa a sua caixa de e-mail quando você pede\n3. O ChatGPT agora vem com um robô que lava a louça\n4. O ChatGPT no Mac pode clicar e digitar no seu lugar\n\nQual é a mentira? Conta o número nos comentários antes de ver a resposta. 👇\n\nResposta no último slide.\n\nFontes: blog.google, apple.com/newsroom e openai.com (14/12/2026)\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #verdadeoumentira #novidade #ianodiaadia #dicasdeia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/d-jogo/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/d-jogo/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/d-jogo/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/d-jogo/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/d-jogo/slide5.jpg"
+    ],
+    "publicar_em": "2026-12-16T19:30:00-03:00",
     "status": "aprovado"
   }
 ]
