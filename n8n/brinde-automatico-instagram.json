@@ -14,8 +14,8 @@
     0,
     0
    ],
-   "id": "8d2a07dc-c7ee-4ffe-b43d-5e89c51fc2b6",
-   "webhookId": "6df7627d-de2c-466a-a1d8-29e90f0a9370"
+   "id": "81004b49-b095-4ead-bc5b-7ee5cddc8a3b",
+   "webhookId": "8c278d6d-5e44-45e6-be9b-701ce9adddff"
   },
   {
    "parameters": {
@@ -29,7 +29,7 @@
     220,
     0
    ],
-   "id": "84833900-8b85-4156-a8d8-67d3196ae64b",
+   "id": "d6454738-8c5b-4dda-a3f7-bf84944f30b2",
    "executeOnce": true
   },
   {
@@ -47,7 +47,7 @@
     440,
     0
    ],
-   "id": "13d2dcce-0148-4efc-a7be-773c9cd74aa7",
+   "id": "3924ef52-03a1-478c-9647-17348f8f8698",
    "credentials": {
     "httpHeaderAuth": {
      "name": "Instagram token"
@@ -57,7 +57,7 @@
   },
   {
    "parameters": {
-    "jsCode": "let raw=$('Ler brindes').first().json; let brindes=raw;\nif (typeof raw==='string') brindes=JSON.parse(raw);\nelse if (typeof raw.data==='string') brindes=JSON.parse(raw.data);\nelse if (Array.isArray(raw.data)) brindes=raw.data;\nif (!Array.isArray(brindes)) brindes=[];\nbrindes=brindes.filter(b=>b && b.ativo!==false);\nconst norm=s=>String(s||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toUpperCase();\nconst tpl=(text,buttons)=>({attachment:{type:'template',payload:{template_type:'button',text,buttons}}});\nconst IG_ID='17841478045572041';\nconst sd=$getWorkflowStaticData('global'); sd.resp=sd.resp||{}; sd.pend=sd.pend||{};\nconst body=$('Webhook Meta').first().json.body||{};\nconst pg=($('Páginas (brinde)').first().json.data||[]).find(x=>/Andr[eé] Costa IA/i.test(x.name));\nif(!pg) throw new Error('Página André Costa IA não encontrada');\nconst tem=(t,p)=>t.split(/[^A-Z0-9]+/).includes(norm(p));\nconst out=[];\nfor(const e of (body.entry||[])){\n  for(const c of (e.changes||[])){\n    if(c.field!=='comments') continue; const v=c.value||{};\n    if(!v.id||sd.resp[v.id]) continue;\n    if(!v.from||!v.from.id||v.from.id===IG_ID) continue;\n    const b=brindes.find(b=>tem(norm(v.text),b.palavra));\n    if(!b) continue;\n    sd.resp[v.id]=Date.now();\n    const p={palavra:b.palavra,t:Date.now()};\n    sd.pend[v.from.id]=p;\n    if(v.from.username) sd.pend['@'+v.from.username.toLowerCase()]=p;\n    const txt='Oi! 👋 Que bom te ver por aqui! Obrigado pelo interesse no '+b.titulo+' 😊\\n\\nToca no botão abaixo que eu te mando o link em um segundo ✨';\n    out.push({acao:'pronto',page_id:pg.id,page_token:pg.access_token,\n      body:{recipient:{comment_id:v.id},message:tpl(txt,[{type:'postback',title:'Me manda o link',payload:'LINK|'+b.palavra}])},\n      reserva:{recipient:{comment_id:v.id},message:{text:txt.replace('Toca no botão abaixo','Me responde LINK aqui')}}});\n  }\n  for(const m of (e.messaging||[])){\n    const msg=m.message||{}; let t='';\n    if(m.postback) t=norm(m.postback.payload||m.postback.title);\n    else { if(!m.message||msg.is_echo) continue; t=norm((msg.quick_reply&&msg.quick_reply.payload)||msg.text); }\n    if(!m.sender||m.sender.id===IG_ID||m.sender.id===pg.id) continue;\n    if(t.includes('APAGAR MEUS DADOS')){\n      delete sd.pend[m.sender.id];\n      out.push({acao:'pronto',page_id:pg.id,page_token:pg.access_token,body:{recipient:{id:m.sender.id},message:{text:'Pronto, apagamos seus dados do nosso sistema.'}},reserva:null});\n      continue;\n    }\n    const b=brindes.find(b=>tem(t,b.palavra));\n    const pediu=b||['LINK','SEGUINDO','QUERO','SIGO','MANDA'].some(k=>t.includes(k));\n    if(!pediu) continue;\n    out.push({acao:'checar',igsid:m.sender.id,palavra:b?b.palavra:null,page_id:pg.id,page_token:pg.access_token});\n  }\n}\nconst lim=Date.now()-30*864e5;\nfor(const k in sd.resp) if(sd.resp[k]<lim) delete sd.resp[k];\nfor(const k in sd.pend) if(sd.pend[k].t<lim) delete sd.pend[k];\nreturn out.map(j=>({json:j}));"
+    "jsCode": "let raw=$('Ler brindes').first().json; let brindes=raw;\nif (typeof raw==='string') brindes=JSON.parse(raw);\nelse if (typeof raw.data==='string') brindes=JSON.parse(raw.data);\nelse if (Array.isArray(raw.data)) brindes=raw.data;\nif (!Array.isArray(brindes)) brindes=[];\nbrindes=brindes.filter(b=>b && b.ativo!==false);\nconst norm=s=>String(s||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toUpperCase();\nconst tpl=(text,buttons)=>({attachment:{type:'template',payload:{template_type:'button',text,buttons}}});\nconst IG_ID='17841478045572041';\nconst sd=$getWorkflowStaticData('global'); sd.resp=sd.resp||{}; sd.pend=sd.pend||{};\nconst body=$('Webhook Meta').first().json.body||{};\nconst pg=($('Páginas (brinde)').first().json.data||[]).find(x=>/Andr[eé] Costa IA/i.test(x.name));\nif(!pg) throw new Error('Página André Costa IA não encontrada');\nconst tem=(t,p)=>t.split(/[^A-Z0-9]+/).includes(norm(p));\nconst out=[];\nfor(const e of (body.entry||[])){\n  for(const c of (e.changes||[])){\n    if(c.field!=='comments') continue; const v=c.value||{};\n    if(!v.id||sd.resp[v.id]) continue;\n    if(!v.from||!v.from.id||v.from.id===IG_ID) continue;\n    const b=brindes.find(b=>tem(norm(v.text),b.palavra));\n    if(!b) continue;\n    sd.resp[v.id]=Date.now();\n    const p={palavra:b.palavra,t:Date.now()};\n    sd.pend[v.from.id]=p;\n    if(v.from.username) sd.pend['@'+v.from.username.toLowerCase()]=p;\n    const nome=v.from.username?(' @'+v.from.username):'';\n    const txt='Oi'+nome+', vi seu comentário no meu post. Obrigado pelo interesse no '+b.titulo+'!\\n\\nToca no botão abaixo que eu te mando agora.';\n    out.push({acao:'pronto',page_id:pg.id,page_token:pg.access_token,\n      body:{recipient:{comment_id:v.id},message:tpl(txt,[{type:'postback',title:'Me manda o link',payload:'LINK|'+b.palavra}])},\n      reserva:{recipient:{comment_id:v.id},message:{text:txt.replace('Toca no botão abaixo que eu te mando agora','Me responde LINK aqui que eu te mando agora')}}});\n  }\n  for(const m of (e.messaging||[])){\n    const msg=m.message||{}; let t='';\n    if(m.postback) t=norm(m.postback.payload||m.postback.title);\n    else { if(!m.message||msg.is_echo) continue; t=norm((msg.quick_reply&&msg.quick_reply.payload)||msg.text); }\n    if(!m.sender||m.sender.id===IG_ID||m.sender.id===pg.id) continue;\n    if(t.includes('APAGAR MEUS DADOS')){\n      delete sd.pend[m.sender.id];\n      out.push({acao:'pronto',page_id:pg.id,page_token:pg.access_token,body:{recipient:{id:m.sender.id},message:{text:'Pronto, apagamos seus dados do nosso sistema.'}},reserva:null});\n      continue;\n    }\n    const b=brindes.find(b=>tem(t,b.palavra));\n    const pediu=b||['LINK','SEGUINDO','QUERO','SIGO','MANDA'].some(k=>t.includes(k));\n    if(!pediu) continue;\n    out.push({acao:'checar',igsid:m.sender.id,palavra:b?b.palavra:null,page_id:pg.id,page_token:pg.access_token});\n  }\n}\nconst lim=Date.now()-30*864e5;\nfor(const k in sd.resp) if(sd.resp[k]<lim) delete sd.resp[k];\nfor(const k in sd.pend) if(sd.pend[k].t<lim) delete sd.pend[k];\nreturn out.map(j=>({json:j}));"
    },
    "name": "Decidir",
    "type": "n8n-nodes-base.code",
@@ -66,7 +66,7 @@
     660,
     0
    ],
-   "id": "674436cb-4004-4a4f-9291-4f6b66d17b90"
+   "id": "3bd4b8dc-9dec-4870-831c-399cd203ede5"
   },
   {
    "parameters": {
@@ -98,7 +98,7 @@
     880,
     0
    ],
-   "id": "c5a981f9-8613-4715-864f-47212a4a7069"
+   "id": "833ccfa5-18d0-4638-adb1-ce5bc8b5ba80"
   },
   {
    "parameters": {
@@ -125,7 +125,7 @@
     1100,
     -120
    ],
-   "id": "306bae8c-0856-4062-a5e1-7acc15f9627c",
+   "id": "2d82168a-2afb-4b55-acd0-43f042a53b0e",
    "onError": "continueRegularOutput"
   },
   {
@@ -139,7 +139,7 @@
     1320,
     -120
    ],
-   "id": "df31c3a4-bf7a-4adf-b71b-f690aee4000c"
+   "id": "78050df7-4d32-424b-adb1-549af85a86b8"
   },
   {
    "parameters": {
@@ -166,7 +166,7 @@
     1540,
     0
    ],
-   "id": "546d7f87-9b13-45eb-808b-360ee277c055",
+   "id": "a53bbb1c-dd95-4dd8-9001-d75c9cafbc63",
    "onError": "continueRegularOutput"
   },
   {
@@ -194,7 +194,7 @@
     1100,
     150
    ],
-   "id": "4c78747b-f910-463d-8766-2bef6c819a7e",
+   "id": "c770b15f-c951-4ace-8736-653dfb5cdfe4",
    "onError": "continueRegularOutput"
   },
   {
@@ -208,7 +208,7 @@
     1320,
     150
    ],
-   "id": "4f786050-4391-4196-90b6-cf21e181b12f"
+   "id": "48ab313e-1890-4295-8055-5e5f352335b5"
   },
   {
    "parameters": {
@@ -235,7 +235,7 @@
     1540,
     150
    ],
-   "id": "d03e2597-de85-4504-b96b-2ab42b2ff0ad",
+   "id": "70d05651-d12e-440b-994f-1dcc36068fe0",
    "onError": "continueRegularOutput"
   },
   {
@@ -249,7 +249,7 @@
     1760,
     0
    ],
-   "id": "42a42ff8-7890-4d1e-b983-54f0e74eb6b2",
+   "id": "f2397ba2-b399-49b9-947a-8d7f1ad592e7",
    "alwaysOutputData": false
   },
   {
@@ -277,7 +277,7 @@
     1980,
     0
    ],
-   "id": "d5b783e7-3dde-4426-8387-5c7e8805d944",
+   "id": "061f94d9-4410-4970-ae42-0bbb3e3f55c4",
    "onError": "continueRegularOutput"
   },
   {
@@ -294,8 +294,8 @@
     0,
     300
    ],
-   "id": "a9258c0c-9bdd-49be-b09f-146d60a4565b",
-   "webhookId": "387f598a-f61b-4a48-8e38-5f24593eaea6"
+   "id": "48d2b544-a64d-4a2b-ba37-d120d4e31554",
+   "webhookId": "0f6d59bc-fd8d-474f-ad9c-e2fb8f7fb251"
   },
   {
    "parameters": {
@@ -310,7 +310,7 @@
     220,
     300
    ],
-   "id": "d6d4afb4-a404-4e30-8189-cc3e09723f6d"
+   "id": "e1065b85-24de-4bfa-9e74-69dc7eb727ef"
   },
   {
    "parameters": {
@@ -326,8 +326,8 @@
     0,
     500
    ],
-   "id": "4aa5a434-2b24-4a78-8090-a1f4e6ac7d93",
-   "webhookId": "78b072d8-e851-4568-81c4-51fa3eddd5fa"
+   "id": "c71e57b3-bf31-460b-b56a-b73605b297d8",
+   "webhookId": "105a23c6-76ad-4211-8efc-64ea3404fe8c"
   },
   {
    "parameters": {
@@ -351,7 +351,7 @@
     220,
     500
    ],
-   "id": "4b391511-f330-41e4-a5d1-0afd9bed7742"
+   "id": "fcd1f5ef-7d87-483e-b08c-a01b4864fb37"
   },
   {
    "parameters": {},
@@ -362,7 +362,7 @@
     0,
     700
    ],
-   "id": "62228ea1-2d9e-440f-876c-f2b9707f3958"
+   "id": "bd5de396-d184-40bb-a9c0-12aef9f3544e"
   },
   {
    "parameters": {
@@ -379,7 +379,7 @@
     220,
     700
    ],
-   "id": "5ad2b7b4-96be-4a37-a246-68bdc53df1d9",
+   "id": "6a6e7c73-9863-495e-be3e-5eab06d104ef",
    "credentials": {
     "httpHeaderAuth": {
      "name": "Instagram token"
@@ -397,7 +397,7 @@
     440,
     700
    ],
-   "id": "02c47301-6d41-42b8-a5a7-cbedc21d7338"
+   "id": "a7f7f8fa-4f7c-413c-8696-193e5d9fd70f"
   },
   {
    "parameters": {
@@ -425,7 +425,7 @@
     660,
     700
    ],
-   "id": "353a49f9-3db3-4036-9cd8-6f1fcc0e5196"
+   "id": "f110e3de-33fe-4f6a-a839-6c76e2ec486a"
   }
  ],
  "connections": {
