@@ -1,1 +1,557 @@
-{"name": "Brinde automático - comentário vira direct (Instagram)", "nodes": [{"parameters": {"httpMethod": "POST", "path": "meta-instagram", "options": {}}, "name": "Webhook Meta", "type": "n8n-nodes-base.webhook", "typeVersion": 2, "position": [0, 0], "id": "22c39f62-cca1-4bdb-8954-93ead647b657", "webhookId": "c0926159-93c2-4153-8bf3-597c32bd5169"}, {"parameters": {"url": "=https://raw.githubusercontent.com/andrelcosta/midia-publica/main/brindes/brindes.json?t={{ Date.now() }}", "options": {}}, "name": "Ler brindes", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4.2, "position": [220, 0], "id": "5b538626-8ad2-41e4-8b7e-a32ffa314a55", "executeOnce": true}, {"parameters": {"method": "GET", "url": "https://graph.facebook.com/v23.0/me/accounts?fields=id,name,access_token", "authentication": "genericCredentialType", "genericAuthType": "httpHeaderAuth", "options": {}}, "name": "Páginas (brinde)", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4.2, "position": [440, 0], "id": "69c30880-b709-49b5-96cc-6baa952cd6ea", "credentials": {"httpHeaderAuth": {"id": "mbCbyjd8MxakSZOI", "name": "Instagram token"}}, "executeOnce": true}, {"parameters": {"jsCode": "let raw=$('Ler brindes').first().json; let brindes=raw;\nif (typeof raw==='string') brindes=JSON.parse(raw);\nelse if (typeof raw.data==='string') brindes=JSON.parse(raw.data);\nelse if (Array.isArray(raw.data)) brindes=raw.data;\nif (!Array.isArray(brindes)) brindes=[];\nbrindes=brindes.filter(b=>b && b.ativo!==false);\nconst norm=s=>String(s||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toUpperCase();\nconst IG_ID='17841478045572041';\nconst sd=$getWorkflowStaticData('global'); sd.resp=sd.resp||{}; sd.pend=sd.pend||{};\nconst body=$('Webhook Meta').first().json.body||{};\nconst pg=($('Páginas (brinde)').first().json.data||[]).find(x=>/Andr[eé] Costa IA/i.test(x.name));\nif(!pg) throw new Error('Página André Costa IA não encontrada');\nconst tem=(t,p)=>t.split(/[^A-Z0-9]+/).includes(norm(p));\nconst out=[];\nfor(const e of (body.entry||[])){\n  for(const c of (e.changes||[])){\n    if(c.field!=='comments') continue; const v=c.value||{};\n    if(!v.id||sd.resp[v.id]) continue;\n    if(v.from && v.from.id===IG_ID) continue;\n    const t=norm(v.text); const b=brindes.find(b=>tem(t,b.palavra));\n    if(!b) continue;\n    sd.resp[v.id]=Date.now();\n    const p={palavra:b.palavra,t:Date.now()};\n    if(v.from&&v.from.id) sd.pend[v.from.id]=p;\n    if(v.from&&v.from.username) sd.pend['@'+v.from.username.toLowerCase()]=p;\n    out.push({acao:'enviar',page_id:pg.id,page_token:pg.access_token,body:{recipient:{comment_id:v.id},message:{text:'Oi! 👋 Vi seu comentário. Para eu te mandar o '+b.titulo+', responde QUERO aqui nesta conversa.'}}});\n  }\n  for(const m of (e.messaging||[])){\n    if(!m.message||m.message.is_echo||!m.sender) continue;\n    if(m.sender.id===IG_ID||m.sender.id===pg.id) continue;\n    const t=norm(m.message.text);\n    if(t.includes('APAGAR MEUS DADOS')){\n      delete sd.pend[m.sender.id];\n      out.push({acao:'enviar',page_id:pg.id,page_token:pg.access_token,body:{recipient:{id:m.sender.id},message:{text:'Pronto, apagamos seus dados do nosso sistema.'}}});\n      continue;\n    }\n    const b=brindes.find(b=>tem(t,b.palavra));\n    if(!tem(t,'QUERO') && !b) continue;\n    out.push({acao:'checar',page_id:pg.id,page_token:pg.access_token,igsid:m.sender.id,palavra:b?b.palavra:null});\n  }\n}\n// limpa registros com mais de 30 dias\nconst lim=Date.now()-30*864e5;\nfor(const k in sd.resp) if(sd.resp[k]<lim) delete sd.resp[k];\nfor(const k in sd.pend) if(sd.pend[k].t<lim) delete sd.pend[k];\nreturn out.map(j=>({json:j}));"}, "name": "Decidir", "type": "n8n-nodes-base.code", "typeVersion": 2, "position": [660, 0], "id": "daba1101-fc77-4036-a497-c8c4c53568db"}, {"parameters": {"conditions": {"options": {"caseSensitive": true, "leftValue": "", "typeValidation": "strict"}, "conditions": [{"id": "c1", "leftValue": "={{ $json.acao }}", "rightValue": "checar", "operator": {"type": "string", "operation": "equals"}}], "combinator": "and"}, "options": {}}, "name": "Precisa checar se segue?", "type": "n8n-nodes-base.if", "typeVersion": 2.2, "position": [880, 0], "id": "67e04c21-a652-4368-9108-97caa699f410"}, {"parameters": {"url": "=https://graph.facebook.com/v23.0/{{ $json.igsid }}", "sendQuery": true, "queryParameters": {"parameters": [{"name": "fields", "value": "username,is_user_follow_business"}, {"name": "access_token", "value": "={{ $json.page_token }}"}]}, "options": {}}, "name": "Ver se segue", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4.2, "position": [1100, -120], "id": "5f3e57f6-aeb8-45fa-8da3-e46e14214c70", "onError": "continueRegularOutput"}, {"parameters": {"jsCode": "let raw=$('Ler brindes').first().json; let brindes=raw;\nif (typeof raw==='string') brindes=JSON.parse(raw);\nelse if (typeof raw.data==='string') brindes=JSON.parse(raw.data);\nelse if (Array.isArray(raw.data)) brindes=raw.data;\nif (!Array.isArray(brindes)) brindes=[];\nbrindes=brindes.filter(b=>b && b.ativo!==false);\nconst norm=s=>String(s||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toUpperCase();\nconst sd=$getWorkflowStaticData('global'); sd.pend=sd.pend||{};\nconst reqs=$('Decidir').all().map(i=>i.json).filter(j=>j.acao==='checar');\nreturn $input.all().map((it,i)=>{\n  const r=reqs[i]; const p=it.json||{};\n  const pal=r.palavra||(sd.pend[r.igsid]||{}).palavra||(sd.pend['@'+String(p.username||'').toLowerCase()]||{}).palavra;\n  const b=brindes.find(x=>norm(x.palavra)===norm(pal))||brindes[brindes.length-1];\n  let text;\n  if(!b) text='Oi! No momento não tenho material para enviar. Fica de olho nos próximos posts. 😉';\n  else if(p.is_user_follow_business===true) text=b.mensagem ? b.mensagem.replace('{link}',b.link) : 'Aqui está o '+b.titulo+': '+b.link+'\\n\\nBom proveito! Se gostar, manda para um amigo. 😉';\n  else text='Quase lá! Para liberar o '+b.titulo+', segue o @andre_costa.ia e me responde QUERO de novo aqui.';\n  return {json:{page_id:r.page_id,page_token:r.page_token,body:{recipient:{id:r.igsid},message:{text}}}};\n});"}, "name": "Montar resposta", "type": "n8n-nodes-base.code", "typeVersion": 2, "position": [1320, -120], "id": "1534af5d-d8e5-4ca3-99b8-5f96e5574fc4"}, {"parameters": {"method": "POST", "url": "=https://graph.facebook.com/v23.0/{{ $json.page_id }}/messages", "sendQuery": true, "queryParameters": {"parameters": [{"name": "access_token", "value": "={{ $json.page_token }}"}]}, "sendBody": true, "specifyBody": "json", "jsonBody": "={{ JSON.stringify($json.body) }}", "options": {}}, "name": "Enviar mensagem", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4.2, "position": [1540, 0], "id": "5f3ffcd6-92f3-41d1-9e87-f88effb73638", "onError": "continueRegularOutput"}, {"parameters": {"httpMethod": "GET", "path": "meta-instagram", "responseMode": "responseNode", "options": {}}, "name": "Webhook verificação (Meta)", "type": "n8n-nodes-base.webhook", "typeVersion": 2, "position": [0, 300], "id": "e12276b6-3404-45c2-a704-3c85107940cf", "webhookId": "4acbc5a8-00cf-4481-aecc-5e80c46a8de3"}, {"parameters": {"respondWith": "text", "responseBody": "={{ $json.query['hub.verify_token'] === 'andre-ia-brinde-k7q2m9' ? $json.query['hub.challenge'] : 'token errado' }}", "options": {}}, "name": "Responder desafio", "type": "n8n-nodes-base.respondToWebhook", "typeVersion": 1.1, "position": [220, 300], "id": "b38249be-d738-4c7a-b830-9ed85321a4e5"}, {"parameters": {"httpMethod": "GET", "path": "privacidade", "responseMode": "responseNode", "options": {}}, "name": "Página de privacidade", "type": "n8n-nodes-base.webhook", "typeVersion": 2, "position": [0, 500], "id": "d7d4f040-cd5b-4200-b509-900c337feb0f", "webhookId": "e06334d4-ea2d-477f-bdf3-af0ae5b1c789"}, {"parameters": {"respondWith": "text", "responseBody": "<!DOCTYPE html><html lang=\"pt-BR\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Política de Privacidade - André Costa IA</title>\n<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.6;color:#15161A}h1{font-size:28px}</style></head><body>\n<h1>Política de Privacidade — André Costa IA</h1>\n<p>Última atualização: 15/12/2026.</p>\n<p>Esta política vale para as automações do perfil <b>@andre_costa.ia</b> no Instagram e da página <b>André Costa IA</b> no Facebook.</p>\n<h2>O que usamos</h2>\n<p>Quando você comenta uma palavra-chave em um post ou manda uma mensagem no direct, nosso sistema recebe da Meta: seu nome de usuário, o texto do comentário ou da mensagem e se você segue o perfil. Usamos isso só para responder você e enviar o material pedido.</p>\n<h2>O que não fazemos</h2>\n<ul><li>Não vendemos nem compartilhamos seus dados com terceiros.</li><li>Não pedimos senhas, documentos ou dados de pagamento por mensagem.</li><li>Não guardamos suas mensagens além do necessário para responder.</li></ul>\n<h2>Seus direitos</h2>\n<p>Você pode pedir a exclusão dos seus dados a qualquer momento mandando \"APAGAR MEUS DADOS\" no direct do @andre_costa.ia. Atendemos em até 7 dias.</p>\n<h2>Contato</h2>\n<p>Direct do Instagram @andre_costa.ia.</p>\n</body></html>\n", "options": {"responseHeaders": {"entries": [{"name": "Content-Type", "value": "text/html; charset=utf-8"}]}}}, "name": "Mostrar privacidade", "type": "n8n-nodes-base.respondToWebhook", "typeVersion": 1.1, "position": [220, 500], "id": "cff03ab4-c2a2-433b-8bcc-6008383e55ab"}, {"parameters": {}, "name": "Ligar avisos (rodar 1 vez)", "type": "n8n-nodes-base.manualTrigger", "typeVersion": 1, "position": [0, 700], "id": "1847d3a7-0b9d-46e8-8e3e-1ad8fcce1425"}, {"parameters": {"method": "GET", "url": "https://graph.facebook.com/v23.0/me/accounts?fields=id,name,access_token", "authentication": "genericCredentialType", "genericAuthType": "httpHeaderAuth", "options": {}}, "name": "Páginas (ligar)", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4.2, "position": [220, 700], "id": "1c899556-970d-49c1-b954-3a7f7ab33d8f", "credentials": {"httpHeaderAuth": {"id": "mbCbyjd8MxakSZOI", "name": "Instagram token"}}}, {"parameters": {"jsCode": "const p=($input.first().json.data||[]).find(x=>/Andr[eé] Costa IA/i.test(x.name));\nif(!p) throw new Error('Página André Costa IA não encontrada');\nreturn [{json:{page_id:p.id,page_token:p.access_token}}];"}, "name": "Achar página (ligar)", "type": "n8n-nodes-base.code", "typeVersion": 2, "position": [440, 700], "id": "f48bbe77-b24d-4ee1-8b2e-447ab6117313"}, {"parameters": {"method": "POST", "url": "=https://graph.facebook.com/v23.0/{{ $json.page_id }}/subscribed_apps", "sendQuery": true, "queryParameters": {"parameters": [{"name": "subscribed_fields", "value": "feed,messages"}, {"name": "access_token", "value": "={{ $json.page_token }}"}]}, "options": {}}, "name": "Inscrever página", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4.2, "position": [660, 700], "id": "2b6e3f01-1728-47d9-b137-1e70fd288dfe"}], "connections": {"Webhook Meta": {"main": [[{"node": "Ler brindes", "type": "main", "index": 0}]]}, "Ler brindes": {"main": [[{"node": "Páginas (brinde)", "type": "main", "index": 0}]]}, "Páginas (brinde)": {"main": [[{"node": "Decidir", "type": "main", "index": 0}]]}, "Decidir": {"main": [[{"node": "Precisa checar se segue?", "type": "main", "index": 0}]]}, "Precisa checar se segue?": {"main": [[{"node": "Ver se segue", "type": "main", "index": 0}], [{"node": "Enviar mensagem", "type": "main", "index": 0}]]}, "Ver se segue": {"main": [[{"node": "Montar resposta", "type": "main", "index": 0}]]}, "Montar resposta": {"main": [[{"node": "Enviar mensagem", "type": "main", "index": 0}]]}, "Webhook verificação (Meta)": {"main": [[{"node": "Responder desafio", "type": "main", "index": 0}]]}, "Página de privacidade": {"main": [[{"node": "Mostrar privacidade", "type": "main", "index": 0}]]}, "Ligar avisos (rodar 1 vez)": {"main": [[{"node": "Páginas (ligar)", "type": "main", "index": 0}]]}, "Páginas (ligar)": {"main": [[{"node": "Achar página (ligar)", "type": "main", "index": 0}]]}, "Achar página (ligar)": {"main": [[{"node": "Inscrever página", "type": "main", "index": 0}]]}}, "settings": {"executionOrder": "v1"}, "pinData": {}}
+{
+ "name": "Brinde automático - comentário vira direct (Instagram)",
+ "nodes": [
+  {
+   "parameters": {
+    "httpMethod": "POST",
+    "path": "meta-instagram",
+    "options": {}
+   },
+   "name": "Webhook Meta",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    0,
+    0
+   ],
+   "id": "323573c6-edd6-4fdf-bc7b-7cfb6c38872b",
+   "webhookId": "8d3aa324-8e72-4c67-a8c6-6c521ae2c8ad"
+  },
+  {
+   "parameters": {
+    "url": "=https://raw.githubusercontent.com/andrelcosta/midia-publica/main/brindes/brindes.json?t={{ Date.now() }}",
+    "options": {}
+   },
+   "name": "Ler brindes",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    220,
+    0
+   ],
+   "id": "5a391a6f-a94d-4d14-8e25-f3ce8dd5be7a",
+   "executeOnce": true
+  },
+  {
+   "parameters": {
+    "method": "GET",
+    "url": "https://graph.facebook.com/v23.0/me/accounts?fields=id,name,access_token",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "options": {}
+   },
+   "name": "Páginas (brinde)",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    440,
+    0
+   ],
+   "id": "7369541a-96cd-4d75-88d0-28c156432583",
+   "credentials": {
+    "httpHeaderAuth": {
+     "name": "Instagram token"
+    }
+   },
+   "executeOnce": true
+  },
+  {
+   "parameters": {
+    "jsCode": "let raw=$('Ler brindes').first().json; let brindes=raw;\nif (typeof raw==='string') brindes=JSON.parse(raw);\nelse if (typeof raw.data==='string') brindes=JSON.parse(raw.data);\nelse if (Array.isArray(raw.data)) brindes=raw.data;\nif (!Array.isArray(brindes)) brindes=[];\nbrindes=brindes.filter(b=>b && b.ativo!==false);\nconst norm=s=>String(s||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toUpperCase();\nconst IG_ID='17841478045572041';\nconst sd=$getWorkflowStaticData('global'); sd.resp=sd.resp||{}; sd.pend=sd.pend||{};\nconst body=$('Webhook Meta').first().json.body||{};\nconst pg=($('Páginas (brinde)').first().json.data||[]).find(x=>/Andr[eé] Costa IA/i.test(x.name));\nif(!pg) throw new Error('Página André Costa IA não encontrada');\nconst tem=(t,p)=>t.split(/[^A-Z0-9]+/).includes(norm(p));\nconst out=[];\nfor(const e of (body.entry||[])){\n  // 1) Comentou a PALAVRA: checa se já segue e responde no direct (1 resposta por comentário)\n  for(const c of (e.changes||[])){\n    if(c.field!=='comments') continue; const v=c.value||{};\n    if(!v.id||sd.resp[v.id]) continue;\n    if(!v.from||!v.from.id||v.from.id===IG_ID) continue;\n    const b=brindes.find(b=>tem(norm(v.text),b.palavra));\n    if(!b) continue;\n    sd.resp[v.id]=Date.now();\n    const p={palavra:b.palavra,t:Date.now()};\n    sd.pend[v.from.id]=p;\n    if(v.from.username) sd.pend['@'+v.from.username.toLowerCase()]=p;\n    out.push({acao:'checar',origem:'comentario',comment_id:v.id,igsid:v.from.id,palavra:b.palavra,page_id:pg.id,page_token:pg.access_token});\n  }\n  // 2) Mensagem no direct: botão \"Estou seguindo\", QUERO, SIGO ou a palavra\n  for(const m of (e.messaging||[])){\n    const msg=m.message||{}; let t='';\n    if(m.postback) t=norm(m.postback.payload||m.postback.title);\n    else { if(!m.message||msg.is_echo) continue; t=norm((msg.quick_reply&&msg.quick_reply.payload)||msg.text); }\n    if(!m.sender||m.sender.id===IG_ID||m.sender.id===pg.id) continue;\n    if(t.includes('APAGAR MEUS DADOS')){\n      delete sd.pend[m.sender.id];\n      out.push({acao:'enviar',page_id:pg.id,page_token:pg.access_token,body:{recipient:{id:m.sender.id},message:{text:'Pronto, apagamos seus dados do nosso sistema.'}}});\n      continue;\n    }\n    const b=brindes.find(b=>tem(t,b.palavra));\n    const pediu=b||['SEGUINDO','QUERO','SIGO','JA SIGO','ESTOU SEGUINDO'].some(k=>t.includes(k));\n    if(!pediu) continue;\n    out.push({acao:'checar',origem:'direct',igsid:m.sender.id,palavra:b?b.palavra:null,page_id:pg.id,page_token:pg.access_token});\n  }\n}\nconst lim=Date.now()-30*864e5;\nfor(const k in sd.resp) if(sd.resp[k]<lim) delete sd.resp[k];\nfor(const k in sd.pend) if(sd.pend[k].t<lim) delete sd.pend[k];\nreturn out.map(j=>({json:j}));"
+   },
+   "name": "Decidir",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    660,
+    0
+   ],
+   "id": "20de33a2-880a-4061-98b5-a8f314d74e7f"
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "strict"
+     },
+     "conditions": [
+      {
+       "id": "c1",
+       "leftValue": "={{ $json.acao }}",
+       "rightValue": "checar",
+       "operator": {
+        "type": "string",
+        "operation": "equals"
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   },
+   "name": "Precisa checar se segue?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    880,
+    0
+   ],
+   "id": "9ea10285-8a4c-437a-9998-bd43a16d471d"
+  },
+  {
+   "parameters": {
+    "url": "=https://graph.facebook.com/v23.0/{{ $json.igsid }}",
+    "sendQuery": true,
+    "queryParameters": {
+     "parameters": [
+      {
+       "name": "fields",
+       "value": "username,is_user_follow_business"
+      },
+      {
+       "name": "access_token",
+       "value": "={{ $json.page_token }}"
+      }
+     ]
+    },
+    "options": {}
+   },
+   "name": "Ver se segue",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1100,
+    -120
+   ],
+   "id": "954ee17f-74ce-475f-bbe9-d5fe154447bf",
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "jsCode": "let raw=$('Ler brindes').first().json; let brindes=raw;\nif (typeof raw==='string') brindes=JSON.parse(raw);\nelse if (typeof raw.data==='string') brindes=JSON.parse(raw.data);\nelse if (Array.isArray(raw.data)) brindes=raw.data;\nif (!Array.isArray(brindes)) brindes=[];\nbrindes=brindes.filter(b=>b && b.ativo!==false);\nconst norm=s=>String(s||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toUpperCase();\nconst sd=$getWorkflowStaticData('global'); sd.pend=sd.pend||{};\nconst reqs=$('Decidir').all().map(i=>i.json).filter(j=>j.acao==='checar');\nconst BOTAO=[{content_type:'text',title:'Estou seguindo ✅',payload:'SEGUINDO'}];\nreturn $input.all().map((it,i)=>{\n  const r=reqs[i]; const p=it.json||{};\n  const pal=r.palavra||(sd.pend[r.igsid]||{}).palavra||(sd.pend['@'+String(p.username||'').toLowerCase()]||{}).palavra;\n  const b=brindes.find(x=>norm(x.palavra)===norm(pal))||brindes[brindes.length-1];\n  const recipient=r.origem==='comentario'?{comment_id:r.comment_id}:{id:r.igsid};\n  const segue=p.is_user_follow_business===true;\n  const sabe=typeof p.is_user_follow_business==='boolean';\n  let text, botao=false, aviso;\n  if(!b) text='Oi! No momento não tenho material para enviar. Fica de olho nos próximos posts. 😉';\n  else if(segue) text=b.mensagem ? b.mensagem.replace('{link}',b.link) : 'Aqui está o '+b.titulo+': '+b.link+'\\n\\nBom proveito! Se gostar, manda para um amigo. 😉';\n  else if(r.origem==='comentario' && !sabe){ text='Oi! 👋 Vi seu comentário. O '+b.titulo+' é para quem segue o @andre_costa.ia. Se já segue, toca em \"Estou seguindo\" aqui embaixo. Se ainda não, segue o perfil e depois toca no botão.'; botao=true; aviso='Se o botão não aparecer, é só responder SIGO aqui.'; }\n  else { text='Você ainda não me seguiu. 🙂 Segue o @andre_costa.ia e depois toca em \"Estou seguindo\" que eu te mando o '+b.titulo+' na hora.'; botao=true; aviso='Se o botão não aparecer, é só responder SIGO aqui.'; }\n  const message=botao?{text,quick_replies:BOTAO}:{text};\n  const reserva=botao?{recipient,message:{text:text+'\\n\\n'+aviso}}:null;\n  return {json:{page_id:r.page_id,page_token:r.page_token,body:{recipient,message},reserva}};\n});"
+   },
+   "name": "Montar resposta",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1320,
+    -120
+   ],
+   "id": "c3f2dc3b-93b4-44bb-913f-f79edd3cd4ec"
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "=https://graph.facebook.com/v23.0/{{ $json.page_id }}/messages",
+    "sendQuery": true,
+    "queryParameters": {
+     "parameters": [
+      {
+       "name": "access_token",
+       "value": "={{ $json.page_token }}"
+      }
+     ]
+    },
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify($json.body) }}",
+    "options": {}
+   },
+   "name": "Enviar mensagem",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1540,
+    0
+   ],
+   "id": "7fd9c9b3-627f-4be2-b142-47600129ce34",
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "=https://graph.facebook.com/v23.0/{{ $json.page_id }}/messages",
+    "sendQuery": true,
+    "queryParameters": {
+     "parameters": [
+      {
+       "name": "access_token",
+       "value": "={{ $json.page_token }}"
+      }
+     ]
+    },
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify($json.body) }}",
+    "options": {}
+   },
+   "name": "Enviar aviso",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1100,
+    150
+   ],
+   "id": "619d312b-6620-4cd7-9c1c-a1af86ebfdfa",
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "jsCode": "const out=[];\nfor(const it of $input.all()){\n  if(!it.json.error) continue;\n  let m; try{ m=$('Montar resposta').all()[it.pairedItem?.item ?? -1]?.json; }catch(e){}\n  if(m&&m.reserva) out.push({json:{page_id:m.page_id,page_token:m.page_token,body:m.reserva}});\n}\nreturn out;"
+   },
+   "name": "Falhou com botão?",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1760,
+    0
+   ],
+   "id": "232ed5b9-6c6e-48a7-a781-cd2f395f5094",
+   "alwaysOutputData": false
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "=https://graph.facebook.com/v23.0/{{ $json.page_id }}/messages",
+    "sendQuery": true,
+    "queryParameters": {
+     "parameters": [
+      {
+       "name": "access_token",
+       "value": "={{ $json.page_token }}"
+      }
+     ]
+    },
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify($json.body) }}",
+    "options": {}
+   },
+   "name": "Enviar sem botão",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1980,
+    0
+   ],
+   "id": "dac73299-f1a2-4b26-9036-a74ec6093b9b",
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "httpMethod": "GET",
+    "path": "meta-instagram",
+    "responseMode": "responseNode",
+    "options": {}
+   },
+   "name": "Webhook verificação (Meta)",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    0,
+    300
+   ],
+   "id": "63bed50c-9757-4244-a433-c1a207c1a7f9",
+   "webhookId": "847ec75d-3ea7-46c2-9172-015372bfdffd"
+  },
+  {
+   "parameters": {
+    "respondWith": "text",
+    "responseBody": "={{ $json.query['hub.verify_token'] === 'andre-ia-brinde-k7q2m9' ? $json.query['hub.challenge'] : 'token errado' }}",
+    "options": {}
+   },
+   "name": "Responder desafio",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    220,
+    300
+   ],
+   "id": "7b6bec3e-a57f-4958-a73d-8fcc9523275f"
+  },
+  {
+   "parameters": {
+    "httpMethod": "GET",
+    "path": "privacidade",
+    "responseMode": "responseNode",
+    "options": {}
+   },
+   "name": "Página de privacidade",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    0,
+    500
+   ],
+   "id": "628c39ae-c8aa-40c5-aad7-1e6bfc79242d",
+   "webhookId": "e433bc47-d0f1-4bc4-8b6a-0cf3f32d0449"
+  },
+  {
+   "parameters": {
+    "respondWith": "text",
+    "responseBody": "<!DOCTYPE html><html lang=\"pt-BR\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Política de Privacidade - André Costa IA</title>\n<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.6;color:#15161A}h1{font-size:28px}</style></head><body>\n<h1>Política de Privacidade — André Costa IA</h1>\n<p>Última atualização: 15/12/2026.</p>\n<p>Esta política vale para as automações do perfil <b>@andre_costa.ia</b> no Instagram e da página <b>André Costa IA</b> no Facebook.</p>\n<h2>O que usamos</h2>\n<p>Quando você comenta uma palavra-chave em um post ou manda uma mensagem no direct, nosso sistema recebe da Meta: seu nome de usuário, o texto do comentário ou da mensagem e se você segue o perfil. Usamos isso só para responder você e enviar o material pedido.</p>\n<h2>O que não fazemos</h2>\n<ul><li>Não vendemos nem compartilhamos seus dados com terceiros.</li><li>Não pedimos senhas, documentos ou dados de pagamento por mensagem.</li><li>Não guardamos suas mensagens além do necessário para responder.</li></ul>\n<h2>Seus direitos</h2>\n<p>Você pode pedir a exclusão dos seus dados a qualquer momento mandando \"APAGAR MEUS DADOS\" no direct do @andre_costa.ia. Atendemos em até 7 dias.</p>\n<h2>Contato</h2>\n<p>Direct do Instagram @andre_costa.ia.</p>\n</body></html>\n",
+    "options": {
+     "responseHeaders": {
+      "entries": [
+       {
+        "name": "Content-Type",
+        "value": "text/html; charset=utf-8"
+       }
+      ]
+     }
+    }
+   },
+   "name": "Mostrar privacidade",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    220,
+    500
+   ],
+   "id": "244b0d51-8797-4617-9f53-bb93971f156d"
+  },
+  {
+   "parameters": {},
+   "name": "Ligar avisos (rodar 1 vez)",
+   "type": "n8n-nodes-base.manualTrigger",
+   "typeVersion": 1,
+   "position": [
+    0,
+    700
+   ],
+   "id": "9029a896-1a86-4eed-9687-92b812b6f828"
+  },
+  {
+   "parameters": {
+    "method": "GET",
+    "url": "https://graph.facebook.com/v23.0/me/accounts?fields=id,name,access_token",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "options": {}
+   },
+   "name": "Páginas (ligar)",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    220,
+    700
+   ],
+   "id": "3897c646-fa2f-4a02-ad2f-334d788295d3",
+   "credentials": {
+    "httpHeaderAuth": {
+     "name": "Instagram token"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "jsCode": "const p=($input.first().json.data||[]).find(x=>/Andr[eé] Costa IA/i.test(x.name));\nif(!p) throw new Error('Página André Costa IA não encontrada');\nreturn [{json:{page_id:p.id,page_token:p.access_token}}];"
+   },
+   "name": "Achar página (ligar)",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    440,
+    700
+   ],
+   "id": "0ce0bfd2-77d3-40eb-8e4f-93a21997e2e5"
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "=https://graph.facebook.com/v23.0/{{ $json.page_id }}/subscribed_apps",
+    "sendQuery": true,
+    "queryParameters": {
+     "parameters": [
+      {
+       "name": "subscribed_fields",
+       "value": "feed"
+      },
+      {
+       "name": "access_token",
+       "value": "={{ $json.page_token }}"
+      }
+     ]
+    },
+    "options": {}
+   },
+   "name": "Inscrever página",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    660,
+    700
+   ],
+   "id": "274399a5-7371-44dc-a512-1644e48748cf"
+  }
+ ],
+ "connections": {
+  "Webhook Meta": {
+   "main": [
+    [
+     {
+      "node": "Ler brindes",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Ler brindes": {
+   "main": [
+    [
+     {
+      "node": "Páginas (brinde)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Páginas (brinde)": {
+   "main": [
+    [
+     {
+      "node": "Decidir",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Decidir": {
+   "main": [
+    [
+     {
+      "node": "Precisa checar se segue?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Precisa checar se segue?": {
+   "main": [
+    [
+     {
+      "node": "Ver se segue",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Enviar aviso",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Ver se segue": {
+   "main": [
+    [
+     {
+      "node": "Montar resposta",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Montar resposta": {
+   "main": [
+    [
+     {
+      "node": "Enviar mensagem",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Enviar mensagem": {
+   "main": [
+    [
+     {
+      "node": "Falhou com botão?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Falhou com botão?": {
+   "main": [
+    [
+     {
+      "node": "Enviar sem botão",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Webhook verificação (Meta)": {
+   "main": [
+    [
+     {
+      "node": "Responder desafio",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Página de privacidade": {
+   "main": [
+    [
+     {
+      "node": "Mostrar privacidade",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Ligar avisos (rodar 1 vez)": {
+   "main": [
+    [
+     {
+      "node": "Páginas (ligar)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Páginas (ligar)": {
+   "main": [
+    [
+     {
+      "node": "Achar página (ligar)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Achar página (ligar)": {
+   "main": [
+    [
+     {
+      "node": "Inscrever página",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1"
+ },
+ "pinData": {}
+}
