@@ -366,5 +366,20 @@
     ],
     "publicar_em": "2026-12-17T21:30:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2026-12-18-c-midjourney-v9",
+    "tipo": "CARROSSEL",
+    "estilo": "E6",
+    "legenda": "A imagem já aparece antes de você apertar enter. 🎨\n\nDesde 9/12 o Midjourney V9 é a versão padrão. E o site mostra uma prévia da imagem enquanto você digita o pedido.\n\n4 coisas do V9:\n1. Prévia ao vivo ao lado do pedido\n2. Texto e parágrafos dentro da imagem\n3. Entende pedidos mais longos e complexos\n4. Upscale em 4K com um botão\n\nTem também o modo Thinking para pedidos difíceis.\n\nA prévia vale para V9 e V8.2 e dá para desligar em Settings > Preview.\n\nVocê testaria a prévia ao vivo? SIM ou NÃO? 👇 Manda para quem cria imagem.\n\nFonte: midjourney.com/updates (9/12 e 16/12/2026)\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #midjourney #novidade #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/c-midjourney-v9/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/c-midjourney-v9/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/c-midjourney-v9/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/c-midjourney-v9/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/c-midjourney-v9/slide5.jpg"
+    ],
+    "publicar_em": "2026-12-18T15:30:00-03:00",
+    "status": "aprovado"
   }
 ]
