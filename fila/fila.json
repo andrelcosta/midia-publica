@@ -425,5 +425,16 @@
     ],
     "publicar_em": "2026-12-17T20:40:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2026-12-18-reapro-ferramentas-reels",
+    "tipo": "REELS",
+    "estilo": "REAPRO-E7",
+    "legenda": "Do roteiro ao Reels, 5 ferramentas grátis de IA para quem edita 👇\n\nDo 5º ao 1º. O 1º é o que mais me surpreendeu.\n\nQual você testaria primeiro? Comenta o nome.\n\nManda para o seu editor. Me segue para mais ferramentas.\n\nSobre os limites do grátis: CapCut, Canva, Edits e Google Vids mudam as regras do plano gratuito; confira no app antes de contar com isso.\n\n#inteligenciaartificial #iabrasil #ferramentasgratis #edicaodevideo #capcut #canva #socialmedia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-reapro-ferramentas-reels/reels.mp4"
+    ],
+    "publicar_em": "2026-12-18T17:00:00-03:00",
+    "status": "aprovado"
   }
 ]
