@@ -392,5 +392,38 @@
     ],
     "publicar_em": "2026-12-18T12:30:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2026-12-17-stories-a",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-stories/a-1110-chamada-pedidos.jpg"
+    ],
+    "publicar_em": "2026-12-17T11:10:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-17-stories-b",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-stories/b-1410-enquete-legenda.jpg"
+    ],
+    "publicar_em": "2026-12-17T14:10:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-17-stories-c",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-stories/c-2040-chamada-ranking.jpg"
+    ],
+    "publicar_em": "2026-12-17T20:40:00-03:00",
+    "status": "aprovado"
   }
 ]
