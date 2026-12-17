@@ -436,5 +436,16 @@
     ],
     "publicar_em": "2026-12-18T17:00:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2026-12-18-chatgpt-63-oito-poderes",
+    "tipo": "REELS",
+    "estilo": "E7",
+    "legenda": "O ChatGPT ganhou oito poderes novos nos últimos dias (GPT-6.3 Astra). Do 8º ao 1º. O 1º é o que mais muda para quem edita vídeo.\n\nQual você testaria primeiro? A) vídeo e áudio B) modo persistente. Comenta A ou B.\n\nManda para o seu editor. Me segue para mais novidades de IA.\n\nObs.: o modelo novo está nos planos pagos do ChatGPT; confira no app.\n\n#inteligenciaartificial #iabrasil #chatgpt #edicaodevideo #novidadesia #socialmedia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-chatgpt-63-oito-poderes/reels.mp4"
+    ],
+    "publicar_em": "2026-12-18T09:00:00-03:00",
+    "status": "aprovado"
   }
 ]
