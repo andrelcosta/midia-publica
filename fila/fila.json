@@ -381,5 +381,16 @@
     ],
     "publicar_em": "2026-12-18T15:30:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2026-12-18-a-merge-world-reels",
+    "tipo": "REELS",
+    "estilo": "E7",
+    "legenda": "Eu fiz um jogo numa conversa com a IA. Sem saber programar. 🎮\n\nCada peça que você junta constrói um pedacinho do seu mundo: começa numa fazenda, vira vila, cidade e chega a um planeta.\n\nQuem criou o jogo foi o Claude, em poucos minutos. Ainda estou testando e ajustando.\n\nVocê jogaria? Comenta SIM ou NÃO 👇\n\nSiga @andre_costa.ia que eu mostro quando ele estiver no ar.\n\n#inteligenciaartificial #iabrasil #ianodiaadia #criarjogos #jogosonline #claude",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-merge-world/reels.mp4"
+    ],
+    "publicar_em": "2026-12-18T12:30:00-03:00",
+    "status": "aprovado"
   }
 ]
