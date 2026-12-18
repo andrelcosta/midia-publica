@@ -510,5 +510,16 @@
   ],
   "publicar_em": "2026-12-18T20:40:00-03:00",
   "status": "aprovado"
+ },
+ {
+  "id": "2026-12-19-reapro-pedidos-edicao",
+  "tipo": "REELS",
+  "estilo": "REAPRO-E7",
+  "legenda": "Você edita Reels? Antes de abrir o editor, peça isto à IA.\n5 pedidos para colar no Claude, ChatGPT ou Gemini: briefing sem furo, cenas por frase, melhores trechos, roteiro enxuto e legenda pronta.\nTestei os pedidos com textos de exemplo; o resultado muda conforme o seu material.\nQual você testa primeiro? Comenta o número.\nManda para o seu editor.\n#edicaodevideo #reels #inteligenciaartificial #criadordeconteudo #socialmedia",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-reapro/pedidos-edicao.mp4"
+  ],
+  "publicar_em": "2026-12-19T17:00:00-03:00",
+  "status": "aprovado"
  }
 ]
