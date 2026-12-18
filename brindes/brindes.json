@@ -6,6 +6,20 @@
   "ativo": true
  },
  {
+  "palavra": "FERRAMENTAS",
+  "titulo": "guia das 13 ferramentas grátis de IA para editores",
+  "mensagem": "Oi! Obrigado por comentar. Aqui está o guia das 13 ferramentas grátis de IA para quem edita vídeo e posts, com o pedido pronto para colar em cada uma. Se testar alguma, me conta!\n\n{link}",
+  "link": "https://n8n-termometro.duckdns.org/webhook/material?f=guia-ferramentas-ia-editores",
+  "ativo": true
+ },
+ {
+  "palavra": "ASTRA",
+  "titulo": "guia dos 8 poderes do GPT-6.3 Astra",
+  "mensagem": "Oi! Obrigado por comentar. Aqui está o guia dos 8 poderes do GPT-6.3 Astra, com pedidos prontos para testar (o modelo é dos planos pagos do ChatGPT). Se testar, me conta!\n\n{link}",
+  "link": "https://n8n-termometro.duckdns.org/webhook/material?f=guia-gpt-63-astra",
+  "ativo": true
+ },
+ {
   "palavra": "NOITE",
   "titulo": "\"A noite completa\"",
   "mensagem": "Oi! Obrigado por comentar. Aqui está \"A noite completa\", o pedido inteiro, com a última frase que é o segredo. É só copiar, colar na sua IA e trocar o que está entre colchetes. Se der certo, me conta!\n\n{link}",
