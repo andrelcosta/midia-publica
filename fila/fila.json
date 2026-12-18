@@ -449,31 +449,23 @@
   "status": "aprovado"
  },
  {
-  "id": "2026-12-18-d-legenda-fraco-bom",
-  "tipo": "CARROSSEL",
+  "id": "2026-12-18-d-legenda-fraco-bom-reels",
+  "tipo": "REELS",
   "estilo": "E4",
   "legenda": "Mesma IA. Dois pedidos. Só uma legenda você posta. ✍️\n\nPedido fraco: \"Escreve uma legenda para o meu Reels.\"\nVoltou: \"Confira nosso novo Reels! Não perca! #reels #viral\"\n\nPedido bom (troque o que está entre colchetes):\n\"Escreva 3 legendas para um Reels de [loja de bolo de pote] que mostra [o bolo sendo montado]. Público: [mães da cidade]. Tom: [simples e animado]. Cada uma com até 3 linhas, começo que prenda e uma pergunta no final.\"\n\nO que o Claude devolveu quando testei:\n1. Bolo de pote em 20 segundos. Qual camada vem primeiro?\n2. Ninguém resiste à última colherada. Já pegou o pote do outro?\n3. A sobremesa da festa está resolvida. Marca quem precisa ver.\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual você postaria? Comenta 1, 2 ou 3. 👇\nManda para quem edita seus Reels.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #socialmedia #legenda #criadordeconteudo #ianodiaadia",
   "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/d-legenda-fraco-bom/slide1.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/d-legenda-fraco-bom/slide2.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/d-legenda-fraco-bom/slide3.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/d-legenda-fraco-bom/slide4.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/d-legenda-fraco-bom/slide5.jpg"
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-reel-legenda/reels.mp4"
   ],
   "publicar_em": "2026-12-18T19:30:00-03:00",
   "status": "aprovado"
  },
  {
-  "id": "2026-12-18-e-inicios-reels",
-  "tipo": "CARROSSEL",
+  "id": "2026-12-18-e-inicios-reels-reels",
+  "tipo": "REELS",
   "estilo": "E1",
   "legenda": "Eu tinha um Reels pronto e nenhum começo bom. Pedi 5 para a IA. 🎬\n\nO pedido (troque o que está entre colchetes):\n\"Tenho um Reels sobre [dicas de edição no celular]. Dê 5 inícios de até 8 palavras, cada um de um tipo: pergunta, erro comum, número, curiosidade e desafio. Não entregue a resposta no começo.\"\n\nO que o Claude devolveu quando testei:\n1. Você corta o vídeo antes de ver isso?\n2. O erro que deixa seu Reels amador.\n3. 3 cortes. Um vídeo bem melhor.\n4. Eu editava assim. Até descobrir isso.\n5. Só um corte muda tudo. Qual?\n\nO detalhe: peça tipos diferentes de começo. Se pedir só \"um início\", ela entrega o mais comum.\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual você usaria? Comenta o número. 👇\nManda para quem edita Reels.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #edicaodevideo #reels #criadordeconteudo #ianodiaadia",
   "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/e-inicios-reels/slide1.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/e-inicios-reels/slide2.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/e-inicios-reels/slide3.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/e-inicios-reels/slide4.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/e-inicios-reels/slide5.jpg"
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-reel-inicios/reels.mp4"
   ],
   "publicar_em": "2026-12-18T21:30:00-03:00",
   "status": "aprovado"
