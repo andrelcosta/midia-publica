@@ -1,0 +1,17 @@
+Fim de ano. Mesma mensagem para todo cliente? 🎄
+
+O pedido (troque o que está entre colchetes):
+"Sou dono de uma [barbearia]. Escreva 3 mensagens de fim de ano para WhatsApp: uma para cliente fiel, uma para quem não aparece há 3 meses e uma para quem veio só uma vez. Até 3 linhas cada, tom simpático, sem prometer desconto."
+
+O Claude devolveu 3 mensagens diferentes quando testei. Estão nos slides.
+
+O detalhe: dividir os clientes em grupos deixa a mensagem mais pessoal. Troque o nome e ajuste o texto antes de enviar.
+
+Funciona no ChatGPT, Gemini, Claude e Meta AI.
+
+Qual você mandaria primeiro? Comenta 1, 2 ou 3. 👇
+Manda para quem tem um negócio.
+
+Siga @andre_costa.ia para IA explicada de um jeito simples.
+
+#inteligenciaartificial #iabrasil #pequenasempresas #empreendedorismo #whatsappbusiness #ianodiaadia
