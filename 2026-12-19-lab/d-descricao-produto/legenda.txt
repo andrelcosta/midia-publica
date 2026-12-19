@@ -1,0 +1,20 @@
+Mesma bolsa. Dois pedidos. Só um vende. 👜
+
+Pedido fraco: "Escreva a descrição de uma bolsa." Resposta típica: texto genérico, que serve para qualquer bolsa.
+
+Pedido bom (troque o que está entre colchetes):
+"Sou artesã. Escreva a descrição de uma [bolsa de crochê azul, 30 cm, feita à mão, pode lavar à mão]. Até 4 linhas, tom simpático, sem exagero. Termine chamando para o direct."
+
+O que o Claude devolveu quando testei o pedido bom:
+"Bolsa de crochê azul, feita à mão, com 30 cm. Cabe celular, carteira e chaves. Dá para lavar à mão sem medo. Quer a sua? Chama no direct."
+
+O detalhe: quanto mais dado real do produto, menos texto genérico.
+
+Funciona no ChatGPT, Gemini, Claude e Meta AI.
+
+Qual você postaria? Comenta FRACO ou BOM. 👇
+Manda para quem vende pela internet.
+
+Siga @andre_costa.ia para IA explicada de um jeito simples.
+
+#inteligenciaartificial #iabrasil #pequenasempresas #artesanato #vendasonline #ianodiaadia

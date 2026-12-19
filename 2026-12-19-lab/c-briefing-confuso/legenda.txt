@@ -1,0 +1,19 @@
+O cliente mandou isto: "Quero tipo aquele vídeo de ontem, mas mais clean. Pode botar a música que eu gosto. Ah, e o logo maior, mas não muito. Pra sexta, se der." 😅
+
+O pedido:
+"Transforme esta mensagem de cliente em uma lista de tarefas e uma lista de dúvidas que preciso perguntar antes de começar: [cole a mensagem]."
+
+O Claude devolveu quando testei:
+Tarefas: usar o vídeo de ontem como base; deixar o visual mais limpo; aumentar um pouco o logo; entregar até sexta.
+Dúvidas: qual música? quanto maior o logo? o que tirar para ficar clean?
+
+O detalhe: pedir as dúvidas junto evita refazer o trabalho depois.
+
+Funciona no ChatGPT, Gemini, Claude e Meta AI.
+
+Já recebeu uma mensagem assim? Comenta SIM. 👇
+Manda para quem edita para cliente.
+
+Siga @andre_costa.ia para IA explicada de um jeito simples.
+
+#inteligenciaartificial #iabrasil #edicaodevideo #socialmedia #freelancer #ianodiaadia

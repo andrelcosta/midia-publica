@@ -532,5 +532,83 @@
   ],
   "publicar_em": "2026-12-19T20:30:00-03:00",
   "status": "aprovado"
+ },
+ {
+  "id": "2026-12-19-a-calendario-semana",
+  "tipo": "CARROSSEL",
+  "estilo": "E3",
+  "legenda": "Cinco dias de posts. Um pedido só. 📅\n\nO pedido (troque o que está entre colchetes):\n\"Sou social media de uma [doceria]. Monte um calendário de 5 dias para o [Natal], com 1 ideia por dia, o formato (Reels, carrossel ou Stories) e uma frase de abertura de até 8 palavras. Não repita o formato em dois dias seguidos.\"\n\nO que o Claude devolveu quando testei:\nSeg · Reels: Quem escolhe o sabor da ceia?\nTer · Carrossel: 3 sobremesas que acabam primeiro\nQua · Stories: Enquete: pavê ou mousse?\nQui · Reels: O erro na encomenda de Natal\nSex · Carrossel: Última chamada para encomendar\n\nO detalhe: a regra \"não repita o formato\" evita a semana toda igual. O resultado muda conforme o seu negócio; revise antes de usar.\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual dia você trocaria? Comenta o dia. 👇\nManda para quem cuida das redes de uma loja.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #socialmedia #criadordeconteudo #planejamentodeconteudo #ianodiaadia",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/a-calendario-semana/slide1.jpg",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/a-calendario-semana/slide2.jpg",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/a-calendario-semana/slide3.jpg",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/a-calendario-semana/slide4.jpg",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/a-calendario-semana/slide5.jpg"
+  ],
+  "publicar_em": "2026-12-19T09:00:00-03:00",
+  "status": "aprovado"
+ },
+ {
+  "id": "2026-12-19-b-mensagem-clientes",
+  "tipo": "CARROSSEL",
+  "estilo": "E8",
+  "legenda": "Fim de ano. Mesma mensagem para todo cliente? 🎄\n\nO pedido (troque o que está entre colchetes):\n\"Sou dono de uma [barbearia]. Escreva 3 mensagens de fim de ano para WhatsApp: uma para cliente fiel, uma para quem não aparece há 3 meses e uma para quem veio só uma vez. Até 3 linhas cada, tom simpático, sem prometer desconto.\"\n\nO Claude devolveu 3 mensagens diferentes quando testei. Estão nos slides.\n\nO detalhe: dividir os clientes em grupos deixa a mensagem mais pessoal. Troque o nome e ajuste o texto antes de enviar.\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual você mandaria primeiro? Comenta 1, 2 ou 3. 👇\nManda para quem tem um negócio.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #pequenasempresas #empreendedorismo #whatsappbusiness #ianodiaadia",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/b-mensagem-clientes/slide1.jpg",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/b-mensagem-clientes/slide2.jpg",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/b-mensagem-clientes/slide3.jpg",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/b-mensagem-clientes/slide4.jpg",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/b-mensagem-clientes/slide5.jpg",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/b-mensagem-clientes/slide6.jpg"
+  ],
+  "publicar_em": "2026-12-19T12:30:00-03:00",
+  "status": "aprovado"
+ },
+ {
+  "id": "2026-12-19-c-briefing-confuso",
+  "tipo": "CARROSSEL",
+  "estilo": "E5",
+  "legenda": "O cliente mandou isto: \"Quero tipo aquele vídeo de ontem, mas mais clean. Pode botar a música que eu gosto. Ah, e o logo maior, mas não muito. Pra sexta, se der.\" 😅\n\nO pedido:\n\"Transforme esta mensagem de cliente em uma lista de tarefas e uma lista de dúvidas que preciso perguntar antes de começar: [cole a mensagem].\"\n\nO Claude devolveu quando testei:\nTarefas: usar o vídeo de ontem como base; deixar o visual mais limpo; aumentar um pouco o logo; entregar até sexta.\nDúvidas: qual música? quanto maior o logo? o que tirar para ficar clean?\n\nO detalhe: pedir as dúvidas junto evita refazer o trabalho depois.\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nJá recebeu uma mensagem assim? Comenta SIM. 👇\nManda para quem edita para cliente.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #edicaodevideo #socialmedia #freelancer #ianodiaadia",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/c-briefing-confuso/slide1.jpg",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/c-briefing-confuso/slide2.jpg",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/c-briefing-confuso/slide3.jpg",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/c-briefing-confuso/slide4.jpg",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/c-briefing-confuso/slide5.jpg",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/c-briefing-confuso/slide6.jpg"
+  ],
+  "publicar_em": "2026-12-19T15:30:00-03:00",
+  "status": "aprovado"
+ },
+ {
+  "id": "2026-12-19-d-descricao-produto",
+  "tipo": "CARROSSEL",
+  "estilo": "E4",
+  "legenda": "Mesma bolsa. Dois pedidos. Só um vende. 👜\n\nPedido fraco: \"Escreva a descrição de uma bolsa.\" Resposta típica: texto genérico, que serve para qualquer bolsa.\n\nPedido bom (troque o que está entre colchetes):\n\"Sou artesã. Escreva a descrição de uma [bolsa de crochê azul, 30 cm, feita à mão, pode lavar à mão]. Até 4 linhas, tom simpático, sem exagero. Termine chamando para o direct.\"\n\nO que o Claude devolveu quando testei o pedido bom:\n\"Bolsa de crochê azul, feita à mão, com 30 cm. Cabe celular, carteira e chaves. Dá para lavar à mão sem medo. Quer a sua? Chama no direct.\"\n\nO detalhe: quanto mais dado real do produto, menos texto genérico.\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual você postaria? Comenta FRACO ou BOM. 👇\nManda para quem vende pela internet.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #pequenasempresas #artesanato #vendasonline #ianodiaadia",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/d-descricao-produto/slide1.jpg",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/d-descricao-produto/slide2.jpg",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/d-descricao-produto/slide3.jpg",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/d-descricao-produto/slide4.jpg",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/d-descricao-produto/slide5.jpg",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/d-descricao-produto/slide6.jpg"
+  ],
+  "publicar_em": "2026-12-19T19:30:00-03:00",
+  "status": "aprovado"
+ },
+ {
+  "id": "2026-12-19-e-mitos-pedidos",
+  "tipo": "CARROSSEL",
+  "estilo": "E7",
+  "legenda": "3 frases sobre pedir à IA. Uma é furada. 🤔\n\n1. \"Pedido longo sempre dá resposta melhor.\" Mito: pedido claro, com contexto e formato, ajuda; comprido e confuso atrapalha.\n2. \"Pedir o formato da resposta ajuda.\" Verdade: \"em 5 itens\", \"em 4 linhas\", \"em tabela\".\n3. \"A IA sempre avisa quando não sabe.\" Mito: ela pode errar com segurança. Confira nomes, datas e números.\n\nQual você acreditava? Comenta 1, 2 ou 3. 👇\nManda para quem usa IA no trabalho.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #claude #criadordeconteudo #ianodiaadia",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/e-mitos-pedidos/slide1.jpg",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/e-mitos-pedidos/slide2.jpg",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/e-mitos-pedidos/slide3.jpg",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/e-mitos-pedidos/slide4.jpg",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/e-mitos-pedidos/slide5.jpg"
+  ],
+  "publicar_em": "2026-12-19T21:30:00-03:00",
+  "status": "aprovado"
  }
 ]
