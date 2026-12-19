@@ -635,5 +635,16 @@
     ],
     "publicar_em": "2026-12-19T20:40:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2026-12-20-reapro-melhorar-reel",
+    "tipo": "REELS",
+    "estilo": "REAPRO-E7",
+    "legenda": "Vai postar outro Reel? 5 pedidos para colar na IA sobre o último. 🎬\n\nContagem do 5º ao 1º. Testei com um roteiro de exemplo; o resultado muda com o seu texto.\n5º Gancho novo · 4º Texto da capa · 3º Onde cortar · 2º Legenda com pergunta · 1º Reel parecido\n\nQual você testa primeiro? Comenta 1, 2, 3, 4 ou 5. 👇\nManda para quem posta Reels.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #claude #criadordeconteudo #ediçãodevideo",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-reapro/melhorar-reel/reels.mp4"
+    ],
+    "publicar_em": "2026-12-20T17:00:00-03:00",
+    "status": "aprovado"
   }
 ]
