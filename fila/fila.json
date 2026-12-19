@@ -591,5 +591,16 @@
   ],
   "publicar_em": "2026-12-19T21:30:00-03:00",
   "status": "aprovado"
+ },
+ {
+  "id": "2026-12-19-equipe-de-ias",
+  "tipo": "REELS",
+  "estilo": "E1",
+  "legenda": "Eu não edito mais esse perfil sozinho. Tenho uma equipe… e ninguém ali é gente. 🤖\n\nSão várias IAs, cada uma com uma função: o Espião vê o que está bombando, o Roteirista escreve, o Revisor confere os erros e o Publicador posta. Eu só aprovo. Isso se chama multiagentes.\n\nQuem edita vídeo e posts já pode usar isso.\n\nQual tarefa sua você passaria para uma IA? Conta nos comentários. 👇\nManda para quem edita vídeo e posts.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #agentesdeia #edicaodevideo #socialmedia #ianodiaadia",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-equipe-de-ias/reels.mp4"
+  ],
+  "publicar_em": "2026-12-19T18:30:00-03:00",
+  "status": "aprovado"
  }
 ]
