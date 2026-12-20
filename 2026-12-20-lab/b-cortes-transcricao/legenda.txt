@@ -1,0 +1,15 @@
+Gravei 3 minutos. Quais 20 segundos valem? ✂️
+
+O pedido (cole a transcrição no lugar de [ ]):
+"Esta é a transcrição de um vídeo, com os tempos. Escolha os 3 melhores trechos de 20 a 30 segundos para Reels. Diga início e fim de cada um e escreva um título de até 6 palavras. [cole a transcrição]"
+
+Testei no Claude com uma transcrição de exemplo. O resultado muda com o seu texto.
+
+O detalhe: a IA lê o texto, não vê o vídeo. Confira os tempos na linha do tempo antes de cortar.
+
+Você cortaria assim? Conta nos comentários. 👇
+Manda para o amigo editor.
+
+Siga @andre_costa.ia para IA explicada de um jeito simples.
+
+#inteligenciaartificial #iabrasil #chatgpt #claude #criadordeconteudo #ianodiaadia #edicaodevideo
