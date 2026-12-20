@@ -707,5 +707,16 @@
     ],
     "publicar_em": "2026-12-20T21:30:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2026-12-21-premiere-estica",
+    "tipo": "REELS",
+    "estilo": "E7",
+    "legenda": "Faltou 1 segundo de vídeo? O Premiere agora ajuda com IA. 🎬\n\n3 recursos para quem já edita:\n1️⃣ Extensão generativa: estica o clipe em até 2 segundos\n2️⃣ Máscara de objeto: clica e a IA recorta e acompanha\n3️⃣ Busca no vídeo: escreva o que procura e ache o trecho\n\nQual dessas você já usaria? Conta aqui embaixo 👇\nManda para quem edita vídeo.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#premierepro #edicaodevideo #inteligenciaartificial #iabrasil #editordevideo #reels",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-21-premiere-estica/reels.mp4"
+    ],
+    "publicar_em": "2026-12-21T12:30:00-03:00",
+    "status": "aprovado"
   }
 ]
