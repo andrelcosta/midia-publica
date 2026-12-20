@@ -729,5 +729,38 @@
   ],
   "publicar_em": "2026-12-20T20:30:00-03:00",
   "status": "aprovado"
+ },
+ {
+  "id": "2026-12-20-stories-a",
+  "tipo": "STORY",
+  "estilo": "STORY",
+  "legenda": "",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-stories/a-1110-chamada-cortes-transcricao.jpg"
+  ],
+  "publicar_em": "2026-12-20T11:10:00-03:00",
+  "status": "aprovado"
+ },
+ {
+  "id": "2026-12-20-stories-b",
+  "tipo": "STORY",
+  "estilo": "STORY",
+  "legenda": "",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-stories/b-1410-pergunta-tarefa-edicao.jpg"
+  ],
+  "publicar_em": "2026-12-20T14:10:00-03:00",
+  "status": "aprovado"
+ },
+ {
+  "id": "2026-12-20-stories-c",
+  "tipo": "STORY",
+  "estilo": "STORY",
+  "legenda": "",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-stories/c-2040-chamada-ranking-parte3.jpg"
+  ],
+  "publicar_em": "2026-12-20T20:40:00-03:00",
+  "status": "aprovado"
  }
 ]
