@@ -20,6 +20,13 @@
   "ativo": true
  },
  {
+  "palavra": "EXTRAS",
+  "titulo": "guia das 6 ferramentas extras de IA para editores",
+  "mensagem": "Oi! Obrigado por comentar. Aqui está o guia das 6 ferramentas extras de IA para quem edita vídeo e posts, com o pedido pronto para colar em cada uma. Se testar alguma, me conta!\n\n{link}",
+  "link": "https://n8n-termometro.duckdns.org/webhook/material?f=guia-extras-ferramentas-ia",
+  "ativo": true
+ },
+ {
   "palavra": "NOITE",
   "titulo": "\"A noite completa\"",
   "mensagem": "Oi! Obrigado por comentar. Aqui está \"A noite completa\", o pedido inteiro, com a última frase que é o segredo. É só copiar, colar na sua IA e trocar o que está entre colchetes. Se der certo, me conta!\n\n{link}",
