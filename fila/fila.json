@@ -1,766 +1,777 @@
 [
- {
-  "id": "2026-12-07-5-prompts-claude",
-  "tipo": "CARROSSEL",
-  "legenda": "Você usa o Claude só para perguntas soltas? Dá para ir bem além.\n\nSeparei 5 prompts curtos para o dia a dia. Prompt é a frase que você escreve para a IA.\n\n1. Resumir textos longos\n2. Responder sem ser grosso\n3. Organizar a semana\n4. Entender qualquer assunto\n5. Tomar uma decisão\n\nÉ só copiar, colar no Claude e trocar o que está entre colchetes. Funciona também no ChatGPT e no Gemini.\n\nExemplo: cole um contrato de aluguel no prompt 1 e veja só o que importa: valor, prazo e multa.\n\nQual você vai testar primeiro? Comenta o número. 👇\nSalve o post para usar depois.\n\n#inteligenciaartificial #iabrasil #claude #chatgpt #prompts #iaparatodos #produtividade #dicasdeia #tecnologia #ianodiaadia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-07-5-prompts-claude/slide1.png",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-07-5-prompts-claude/slide2.png",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-07-5-prompts-claude/slide3.png",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-07-5-prompts-claude/slide4.png",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-07-5-prompts-claude/slide5.png",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-07-5-prompts-claude/slide6.png",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-07-5-prompts-claude/slide7.png"
-  ],
-  "publicar_em": "2026-12-08T12:30:00-03:00",
-  "status": "publicado"
- },
- {
-  "id": "2026-12-08-apresentacao-fraco-x-bom",
-  "tipo": "CARROSSEL",
-  "legenda": "O pedido que estraga a sua apresentação na IA ↓\n\nPedir \"faça uma apresentação sobre energia\" dá um resultado genérico. A IA não sabe para quem é, quanto tempo dura, nem o que você quer.\n\nVeja o pedido bom (copie e troque o que está entre colchetes):\n\"Monte uma apresentação de 5 minutos sobre [tema] para [público]. Quero: uma abertura que prenda a atenção, 3 pontos principais com um exemplo cada, e um final com o que a pessoa deve fazer depois. Use frases curtas.\"\n\nPor que funciona:\n1. Diz o tema e o público\n2. Pede a estrutura pronta\n3. Pede exemplo e frase curta\n\nServe para qualquer IA de chat: ChatGPT, Gemini, Claude, Meta AI.\n\nEm qual reunião você vai usar? Conta nos comentários. 👇\nSalve para não perder.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #claude #gemini #prompts #dicasdeia #produtividade #ianodiaadia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-08-apresentacao-fraco-x-bom/slide1.png",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-08-apresentacao-fraco-x-bom/slide2.png",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-08-apresentacao-fraco-x-bom/slide3.png",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-08-apresentacao-fraco-x-bom/slide4.png",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-08-apresentacao-fraco-x-bom/slide5.png"
-  ],
-  "publicar_em": "2026-12-08T12:30:00-03:00",
-  "status": "cancelado"
- },
- {
-  "id": "2026-12-08-apresentacao-fraco-x-bom-reels",
-  "tipo": "REELS",
-  "legenda": "O pedido que estraga a sua apresentação na IA ↓\n\nPedir \"faça uma apresentação sobre energia\" dá um resultado genérico. A IA não sabe para quem é, quanto tempo dura, nem o que você quer.\n\nVeja o pedido bom (copie e troque o que está entre colchetes):\n\"Monte uma apresentação de 5 minutos sobre [tema] para [público]. Quero: uma abertura que prenda a atenção, 3 pontos principais com um exemplo cada, e um final com o que a pessoa deve fazer depois. Use frases curtas.\"\n\nPor que funciona:\n1. Diz o tema e o público\n2. Pede a estrutura pronta\n3. Pede exemplo e frase curta\n\nServe para qualquer IA de chat: ChatGPT, Gemini, Claude, Meta AI.\n\nEm qual reunião você vai usar? Conta nos comentários. 👇\nSalve para não perder.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #claude #gemini #prompts #dicasdeia #produtividade #ianodiaadia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-08-apresentacao-fraco-x-bom/reels-com-voz.mp4"
-  ],
-  "publicar_em": "2026-12-07T22:30:00-03:00",
-  "status": "publicado"
- },
- {
-  "id": "2026-12-08-muse-compara-preco-reels",
-  "tipo": "REELS",
-  "legenda": "Pedi pro Muse achar o preço mais barato. Olha o que aconteceu ↓\n\nO pedido (copie e troque o que está entre colchetes):\n\"Compare o preço do [produto] nas lojas e me diga a opção mais barata.\"\n\nO que ele fez:\n1. Perguntou qual versão do produto eu queria\n2. Abriu o navegador e olhou as lojas\n3. Loja A: R$ 179,90 no Pix. Loja B: R$ 239,99.\n\nCuidados:\n• Ele pediu login numa loja. Eu pulei e ele continuou.\n• Eu disse \"não compre nada\" e ele não comprou.\n• Confira o preço na loja antes de comprar (sem frete, preços de 07/12).\n\nQual produto você pediria pra ele comparar? Conta nos comentários. 👇\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #muse #metaai #prompts #dicasdeia #economia #ianodiaadia #tecnologia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-08-muse-compara-preco/reels-opcao2-com-voz.mp4"
-  ],
-  "publicar_em": "2026-12-08T12:30:00-03:00",
-  "status": "cancelado"
- },
- {
-  "id": "2026-12-15-a-natal",
-  "tipo": "CARROSSEL",
-  "estilo": "E3",
-  "legenda": "Faltam 10 dias para o Natal. E metade da lista ainda está na sua cabeça. 🎄\n\nSeparei 5 pedidos prontos para a IA tirar isso de você:\n\n1. A ceia sem estourar o orçamento\n2. Presente para quem \"tem tudo\"\n3. Amigo secreto sem confusão\n4. A mensagem que você nunca sabe escrever\n5. O dia 24 sem correria\n\nÉ só copiar, colar na IA e trocar o que está entre colchetes [ ]. Funciona no ChatGPT, Gemini, Claude e Meta AI.\n\nNa prática: no pedido 1, a IA monta o cardápio e a lista de compras na ordem dos corredores do mercado.\n\nQual você vai usar primeiro? Comenta o número. 👇\nSalve para o dia 24.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #natal #chatgpt #gemini #prompts #dicasdeia #ianodiaadia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/a-natal/slide1.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/a-natal/slide2.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/a-natal/slide3.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/a-natal/slide4.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/a-natal/slide5.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/a-natal/slide6.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/a-natal/slide7.jpg"
-  ],
-  "publicar_em": "2026-12-15T09:00:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-15-b-reclamacao",
-  "tipo": "CARROSSEL",
-  "estilo": "E4",
-  "legenda": "Quase todo mundo pede assim para a IA. E depois reclama da resposta. 👀\n\nPedido fraco:\n\"Escreva uma reclamação para a loja.\"\n\nPedido bom (copie e troque o que está entre colchetes):\n\"Escreva uma reclamação educada e firme para a [loja]. O [produto] chegou [quebrado] no dia [10/12], pedido nº [12345]. Quero [a troca em até 7 dias]. Máximo 6 linhas.\"\n\nPor que funciona:\n1. Diz o que aconteceu, com data e número\n2. Diz o que você quer\n3. Diz o tom e o tamanho\n\nServe para qualquer IA de chat: ChatGPT, Gemini, Claude, Meta AI.\n\nEm que situação você vai usar? Conta nos comentários. 👇\nSalve para quando precisar.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #prompts #dicasdeia #ianodiaadia #produtividade",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/b-reclamacao/slide1.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/b-reclamacao/slide2.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/b-reclamacao/slide3.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/b-reclamacao/slide4.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/b-reclamacao/slide5.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/b-reclamacao/slide6.jpg"
-  ],
-  "publicar_em": "2026-12-15T12:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-15-c-mitos",
-  "tipo": "CARROSSEL",
-  "estilo": "E7",
-  "legenda": "Você acredita em pelo menos uma dessas sobre a IA. 🤔\n\n1. \"A IA sempre fala a verdade\" → MITO. Ela pode inventar com confiança. Peça a fonte e confira.\n2. \"Ser educado melhora a resposta\" → MAIS OU MENOS. O que muda mesmo são os detalhes do pedido.\n3. \"Só funciona bem se pagar\" → MITO. As versões grátis já fazem muito.\n4. \"Não coloque senha nem documento na IA\" → VERDADE.\n\nNa prática: antes de usar um dado que a IA te deu, peça \"de onde veio essa informação?\" e confira.\n\nQual te surpreendeu? Comenta o número. 👇\nManda para quem ainda acredita na primeira.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #gemini #claude #mitoouverdade #dicasdeia #ianodiaadia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/c-mitos/slide1.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/c-mitos/slide2.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/c-mitos/slide3.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/c-mitos/slide4.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/c-mitos/slide5.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/c-mitos/slide6.jpg"
-  ],
-  "publicar_em": "2026-12-15T15:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-15-d-ceia-reels",
-  "tipo": "REELS",
-  "estilo": "E5",
-  "legenda": "Essa conta sempre dá confusão no fim do ano. 👀\n\nO pedido (copie e troque o que está entre colchetes):\n\"[4] famílias vão dividir a ceia de R$ [840]. A família A tem [5] pessoas, a B tem [3], a C tem [2] e a D tem [4]. Divida de forma justa por pessoa, diga quanto cada família paga e sugira o que cada uma leva, no valor da sua parte.\"\n\nO que a IA respondeu:\n• R$ 60 por pessoa\n• Família A paga R$ 300, B R$ 180, C R$ 120, D R$ 240\n• E ainda dividiu quem leva o quê: carnes, bebidas, sobremesa, arroz e farofa\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nSalve para usar na sua ceia. E manda para quem sempre faz essa conta na sua família. 👇\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #natal #ceiadenatal #chatgpt #dicasdeia #ianodiaadia\n",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/d-ceia-reels/reels.mp4"
-  ],
-  "publicar_em": "2026-12-15T19:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-15-e-nanobanana",
-  "tipo": "CARROSSEL",
-  "estilo": "E6",
-  "legenda": "Uma coisa que levava uma tarde inteira agora cabe em uma frase. 📸\n\nO Google lançou o Nano Banana 3, a nova IA de imagens que fica dentro do Gemini.\n\nO que ela passou a fazer:\n1. Tira o fundo da foto e deixa transparente\n2. Separa a imagem em partes: pessoa, fundo e texto\n3. Muda uma parte sem estragar o resto\n\nNa prática (copie e troque o que está entre colchetes):\n\"Tire o fundo desta foto e deixe transparente. Quero usar o [produto] no meu catálogo.\"\n\nOnde usar: app do Gemini, Google Flow e Pesquisa Google. Está chegando aos poucos.\nFonte: blog oficial do Google (blog.google), dezembro de 2026.\n\nQual foto você limparia primeiro? Conta nos comentários. 👇\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #gemini #google #nanobanana #dicasdeia #ianodiaadia #empreendedorismo",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/e-nanobanana/slide1.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/e-nanobanana/slide2.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/e-nanobanana/slide3.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/e-nanobanana/slide4.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/e-nanobanana/slide5.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/e-nanobanana/slide6.jpg"
-  ],
-  "publicar_em": "2026-12-15T21:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-16-a-cliente",
-  "tipo": "CARROSSEL",
-  "estilo": "E8",
-  "legenda": "Um cliente mandou: \"dá um desconto?\" E agora? 🤔\n\nResposta seca: \"Não dou desconto.\" Perde a venda.\n\nPeça assim para a IA (copie e troque o que está entre colchetes):\n\"Sou dono de uma [loja de roupas]. Um cliente pediu [10%] de desconto numa compra. Escreva uma resposta educada que diga não ao desconto, mas ofereça [frete grátis] no lugar. Máximo 4 linhas.\"\n\nO que o Claude respondeu quando testei:\n\"Oi, [Carla]! Obrigado pelo carinho com a [loja]. Nesta compra não consigo fazer desconto, mas incluo o frete grátis para você. Fechamos assim? 😊\"\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual é o seu negócio? Conta nos comentários. 👇\nSalve para o próximo cliente.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #pequenaempresa #empreendedorismo #atendimento #dicasdeia #ianodiaadia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-cliente/slide1.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-cliente/slide2.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-cliente/slide3.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-cliente/slide4.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-cliente/slide5.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-cliente/slide6.jpg"
-  ],
-  "publicar_em": "2026-12-16T09:00:00-03:00",
-  "status": "cancelado"
- },
- {
-  "id": "2026-12-16-b-tarefas",
-  "tipo": "CARROSSEL",
-  "estilo": "E1",
-  "legenda": "Minha lista de tarefas estava uma bagunça. Eu colei na IA. 👀\n\nO pedido (copie e troque o que está entre colchetes):\n\"Tenho estas tarefas: [mercado, responder e-mails, estudar 1 hora, lavar o carro, ligar para o eletricista]. Tenho [4 horas] livres, das [14h às 18h]. Monte um plano com horário, na ordem certa, e diga o que deixar para amanhã.\"\n\nO plano que o Claude devolveu quando testei:\n• 14h00 Ligar para o eletricista (horário comercial)\n• 14h10 Responder e-mails\n• 14h40 Estudar 1 hora\n• 15h40 Mercado\n• 16h40 Lavar o carro\nCoube tudo e ainda sobrou folga.\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual tarefa você mais enrola? Conta nos comentários. 👇\nSalve para usar hoje.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #produtividade #organizacao #dicasdeia #ianodiaadia #chatgpt",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-tarefas/slide1.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-tarefas/slide2.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-tarefas/slide3.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-tarefas/slide4.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-tarefas/slide5.jpg"
-  ],
-  "publicar_em": "2026-12-16T12:30:00-03:00",
-  "status": "cancelado"
- },
- {
-  "id": "2026-12-16-c-trabalho",
-  "tipo": "CARROSSEL",
-  "estilo": "E3",
-  "legenda": "Cinco pedidos. Você vai usar um deles ainda hoje. 💼\n\n1. Resumir: \"Resuma o texto abaixo em [5] tópicos curtos. Depois diga qual é a ação mais importante. Texto: [cole aqui]\"\n\n2. E-mail: \"Escreva um e-mail [curto e educado] para [o cliente] pedindo [resposta até sexta]. Tom: [firme, sem ser grosso].\"\n\n3. Melhorar texto: \"Melhore o texto abaixo: deixe mais claro e mais curto, sem mudar o sentido. Mostre o que você alterou. Texto: [cole aqui]\"\n\n4. Reunião: \"Vou ter uma reunião sobre [assunto] com [pessoa]. Liste [5] perguntas que devo fazer e [3] pontos que devo levar.\"\n\n5. Termo difícil: \"Explique [termo] como se eu fosse leigo. Use um exemplo do trabalho e no máximo [4] linhas.\"\n\nTroque o que está entre colchetes. Funciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual você vai testar primeiro? Conta o número nos comentários. 👇\nSalve para usar no trabalho.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #prompts #produtividade #trabalho #dicasdeia #ianodiaadia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/c-trabalho/slide1.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/c-trabalho/slide2.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/c-trabalho/slide3.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/c-trabalho/slide4.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/c-trabalho/slide5.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/c-trabalho/slide6.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/c-trabalho/slide7.jpg"
-  ],
-  "publicar_em": "2026-12-16T15:30:00-03:00",
-  "status": "cancelado"
- },
- {
-  "id": "2026-12-16-d-nuvem-reels",
-  "tipo": "REELS",
-  "estilo": "E5",
-  "legenda": "Disseram que minhas fotos estão na nuvem. Eu fingi que entendi. 😅\n\nO pedido (copie e troque o que está entre colchetes):\n\"Explique o que é [a nuvem] como se eu tivesse [10 anos]. Use um exemplo do dia a dia e no máximo [4 linhas].\"\n\nO que o Claude respondeu quando testei:\n• Nuvem é um armário gigante na internet\n• Em vez de guardar as fotos só no celular, você guarda lá\n• Se o celular quebrar, as fotos continuam lá\n• E você abre em qualquer aparelho\n\nTroque [a nuvem] por qualquer palavra que você fingiu entender. Funciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual palavra você fingiu entender? Conta nos comentários. 👇\nSalve para usar.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #nuvem #dicasdeia #ianodiaadia #chatgpt #tecnologia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/d-nuvem-reels/reels.mp4"
-  ],
-  "publicar_em": "2026-12-16T19:30:00-03:00",
-  "status": "cancelado"
- },
- {
-  "id": "2026-12-16-e-voz",
-  "tipo": "CARROSSEL",
-  "estilo": "E6",
-  "legenda": "Você pode estar digitando à toa. 🎙️\n\nO Claude ganhou um jeito novo de conversar, e muda o seu dia se você usa IA no computador. Passa os slides →\n\nVocê prefere falar ou digitar com a IA? Conta nos comentários. 👇\n\nÉ versão de teste: pode mudar e nem todo plano tem.\n\nFonte: claude.com/changelog (15/12/2026)\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #claude #novidade #ianodiaadia #dicasdeia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/e-voz/slide1.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/e-voz/slide2.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/e-voz/slide3.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/e-voz/slide4.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/e-voz/slide5.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/e-voz/slide6.jpg"
-  ],
-  "publicar_em": "2026-12-16T21:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-16-a-geminilive",
-  "tipo": "CARROSSEL",
-  "estilo": "E6",
-  "legenda": "Eu bloqueei o celular. A IA continuou trabalhando. 📱\n\nO Google mudou uma coisa no Gemini que quase ninguém percebeu. Passa os slides até o fim para ver o que ele faz agora →\n\nVocê deixaria a IA cuidar de várias tarefas por você? Conta nos comentários: sim ou não? 👇\n\nFonte: blog.google (14/12/2026)\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #gemini #google #novidade #ianodiaadia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-geminilive/slide1.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-geminilive/slide2.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-geminilive/slide3.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-geminilive/slide4.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-geminilive/slide5.jpg"
-  ],
-  "publicar_em": "2026-12-16T09:00:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-16-b-siri",
-  "tipo": "CARROSSEL",
-  "estilo": "E4",
-  "legenda": "A Siri passou a fazer o que você sempre pediu. 🍎\n\nSão 3 coisas novas, e uma delas resolve aquela caixa de e-mail lotada. Passa os slides →\n\nQual você usaria primeiro? 1, 2 ou 3? Conta o número nos comentários. 👇\n\nEstá em teste (beta) e depende do aparelho e do idioma.\n\nFonte: apple.com/newsroom (14/12/2026)\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #siri #apple #novidade #ianodiaadia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-siri/slide1.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-siri/slide2.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-siri/slide3.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-siri/slide4.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-siri/slide5.jpg"
-  ],
-  "publicar_em": "2026-12-16T12:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-16-c-skydive-reels",
-  "tipo": "REELS",
-  "estilo": "E5",
-  "legenda": "Eu só falei uma frase. E o computador começou a trabalhar sozinho. 🖥️\n\nAssiste até o fim para ver o que aconteceu na tela.\n\nIsso é ajuda ou é assustador? Conta nos comentários: ajuda ou medo? 👇\n\nFonte: openai.com (14/12/2026)\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #novidade #ianodiaadia #dicasdeia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/c-skydive-reels/reels.mp4"
-  ],
-  "publicar_em": "2026-12-16T15:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-16-d-jogo",
-  "tipo": "CARROSSEL",
-  "estilo": "E7",
-  "legenda": "Uma destas novidades de IA é mentira. Duvido você achar. 🕵️\n\n1. O Gemini Live continua trabalhando depois que você bloqueia a tela\n2. A Siri limpa a sua caixa de e-mail quando você pede\n3. O ChatGPT agora vem com um robô que lava a louça\n4. O ChatGPT no Mac pode clicar e digitar no seu lugar\n\nQual é a mentira? Conta o número nos comentários antes de ver a resposta. 👇\n\nResposta no último slide.\n\nFontes: blog.google, apple.com/newsroom e openai.com (14/12/2026)\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #verdadeoumentira #novidade #ianodiaadia #dicasdeia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/d-jogo/slide1.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/d-jogo/slide2.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/d-jogo/slide3.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/d-jogo/slide4.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/d-jogo/slide5.jpg"
-  ],
-  "publicar_em": "2026-12-16T19:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-16-g-gato-lua-reels",
-  "tipo": "REELS",
-  "estilo": "E5",
-  "legenda": "🎬 Escrevi uma frase. Olha o que saiu.\n\nAssiste até o fim para descobrir qual IA fez esse vídeo 🤯.\n\nQual você pediria? Gato ou cachorro? Comenta 1 ou 2 👇\n\nMe segue para ver uma novidade de IA por dia.\n\n#inteligenciaartificial #iabrasil #google #videocomia #novidade #ianodiaadia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/g-gato-lua-reels/reels.mp4"
-  ],
-  "publicar_em": "2026-12-16T17:00:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-16-h-ranking-ferramentas",
-  "tipo": "REELS",
-  "estilo": "E7",
-  "legenda": "8 ferramentas grátis de IA para quem edita vídeo e posts, em ordem de estrelas no GitHub 👇\n\nDo 8º ao 1º. Qual você testaria primeiro? Comenta o número.\n\nEstrelas lidas em 16/12/2026 (mudam todo dia). Remotion: grátis para quem trabalha sozinho ou em equipe de até 3 pessoas.\n\nAmanhã tem a parte 2. Manda para quem edita com você. Siga @andre_costa.ia para uma novidade de IA por dia.\n\n#inteligenciaartificial #iabrasil #edicaodevideo #criadordeconteudo #ferramentasgratis #ianodiaadia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/h-ranking-ferramentas/reels.mp4"
-  ],
-  "publicar_em": "2026-12-16T20:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-17-a-ranking-parte2",
-  "tipo": "REELS",
-  "estilo": "E7",
-  "legenda": "PARTE 2: mais 5 ferramentas grátis de IA para quem edita vídeo e posts, em ordem de estrelas no GitHub 👇\n\nDo 5º ao 1º. Qual você testaria primeiro? Comenta o número.\n\nEstrelas lidas em 16/12/2026 (mudam todo dia). Quem perdeu a parte 1 está no perfil.\n\nManda para quem edita com você. Siga @andre_costa.ia para uma novidade de IA por dia.\n\n#inteligenciaartificial #iabrasil #edicaodevideo #criadordeconteudo #ferramentasgratis #ianodiaadia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/a-ranking-parte2/reels.mp4"
-  ],
-  "publicar_em": "2026-12-17T20:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-17-a-geminiagent",
-  "tipo": "CARROSSEL",
-  "estilo": "E6",
-  "legenda": "E se a IA te avisasse da fatura antes de você esquecer? 🔔\n\nO Google lançou a aba Agent no app Gemini: ela cuida de tarefas do dia a dia em uma conversa só e trabalha em segundo plano.\n\n3 coisas que ela faz:\n1. Manda um resumo toda manhã com prioridades e conflitos de agenda\n2. Avisa só quando importa: fatura não paga, e-mail urgente\n3. Rascunha respostas no Gmail e põe prazos na agenda\n\nVocê confirma antes de ela enviar mensagem ou comprar.\n\nAtenção: por enquanto é grátis só nos EUA, Canadá, Austrália e Coreia do Sul (mais países no começo do ano que vem). O Google chama de experimental.\n\nVocê deixaria uma IA avisar do seu dia? SIM ou NÃO? 👇 Manda para quem esquece prazo.\n\nFonte: blog.google (Gemini Agent, dez/2026)\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #ianodiaadia #gemini #google #novidade",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/a-geminiagent/slide1.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/a-geminiagent/slide2.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/a-geminiagent/slide3.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/a-geminiagent/slide4.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/a-geminiagent/slide5.jpg"
-  ],
-  "publicar_em": "2026-12-17T09:00:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-17-b-pedidos-edicao",
-  "tipo": "CARROSSEL",
-  "estilo": "E3",
-  "legenda": "Cinco frases. Uma tarde de edição a menos. ✂️\n\nPedidos prontos para quem edita vídeo e faz posts. Copie, troque o que está entre [ ] e cole no Claude, no ChatGPT ou no Gemini:\n\n1. Achar os cortes: \"Segue a transcrição do meu vídeo sobre [tema]. Marque os 5 melhores trechos para Reels de até 30 segundos. Dê início, fim e um gancho de até 8 palavras para cada um.\"\n2. Legenda: \"Escreva 3 legendas para um Reels sobre [tema] para [público]. Até 3 linhas, tom leve e uma pergunta no final.\"\n3. Capa: \"Dê 10 opções de texto de capa sobre [tema], com até 6 palavras, sem entregar a resposta.\"\n4. Roteiro: \"Roteiro de 30 segundos sobre [tema] para [público]. Frases de até 8 palavras, gancho nos 2 primeiros segundos e uma cena sugerida a cada frase.\"\n5. Revisão: \"Releia o texto abaixo. Aponte erros de português, frases longas e qualquer nome ou número que eu preciso conferir.\"\n\nA IA pode errar nomes e números. Confira sempre.\n\nQual você usaria primeiro? Comenta o número 👇 Manda para quem edita com você.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #ianodiaadia #edicaodevideo #criadordeconteudo #prompts",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/b-pedidos-edicao/slide1.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/b-pedidos-edicao/slide2.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/b-pedidos-edicao/slide3.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/b-pedidos-edicao/slide4.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/b-pedidos-edicao/slide5.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/b-pedidos-edicao/slide6.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/b-pedidos-edicao/slide7.jpg"
-  ],
-  "publicar_em": "2026-12-17T12:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-17-c-chatgpt-sites",
-  "tipo": "CARROSSEL",
-  "estilo": "E6",
-  "legenda": "Dá para pedir um site no mesmo lugar onde você faz uma pergunta. 🌐\n\nEm 14/12 a OpenAI juntou as abas Chat e Work no ChatGPT. Na mesma conversa você pede slides, edita arquivos e cria sites.\n\n3 coisas na mesma conversa:\n1. Slides prontos a partir de uma ideia\n2. Um site ou app interativo (recurso Sites), com link para compartilhar\n3. Tarefa na web com o navegador do próprio ChatGPT\n\nAtenção: chegou para Plus, Pro e Business. O Sites está em beta público (teste). Tarefas grandes gastam mais do seu limite de uso.\n\nO que você pediria primeiro? 1, 2 ou 3? Conta o número nos comentários 👇\n\nFonte: openai.com (atualização de 14/12/2026)\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #ianodiaadia #chatgpt #openai #novidade",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/c-chatgpt-sites/slide1.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/c-chatgpt-sites/slide2.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/c-chatgpt-sites/slide3.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/c-chatgpt-sites/slide4.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/c-chatgpt-sites/slide5.jpg"
-  ],
-  "publicar_em": "2026-12-17T15:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-17-d-loja-avaliacao",
-  "tipo": "CARROSSEL",
-  "estilo": "E8",
-  "legenda": "Cliente deixou 2 estrelas. O que você responde? ⭐⭐\n\nTestei um pedido de verdade com a IA. Exemplo inventado: “Demorou 10 dias e veio com a caixa amassada.”\n\nO pedido: \"Responda esta avaliação de 2 estrelas. Tom educado, 3 frases, peça desculpa sem culpar o cliente, ofereça troca e não prometa prazo.\"\n\nA resposta saiu pronta, educada e curta (está no carrossel).\n\nO detalhe que evita erro: leia antes de postar e tire o que não é verdade na sua loja. A IA não conhece a sua política de troca.\n\nVocê já respondeu avaliação assim? SIM ou NÃO? 👇 Manda para quem tem loja.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #ianodiaadia #pequenaempresa #atendimento #empreendedorismo",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/d-loja-avaliacao/slide1.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/d-loja-avaliacao/slide2.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/d-loja-avaliacao/slide3.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/d-loja-avaliacao/slide4.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/d-loja-avaliacao/slide5.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/d-loja-avaliacao/slide6.jpg"
-  ],
-  "publicar_em": "2026-12-17T19:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-17-e-mitos-edicao",
-  "tipo": "CARROSSEL",
-  "estilo": "E7",
-  "legenda": "3 frases sobre IA. Qual você ainda acreditava? 🤔\n\n1. “Se o pedido for bom, a IA nunca erra.” MITO. Erra sim. Nomes, números e datas precisam de conferência antes de postar.\n2. “Para usar IA eu preciso saber inglês.” MITO. Claude, ChatGPT e Gemini entendem e respondem em português.\n3. “Dá para começar sem pagar.” VERDADE. Os três têm plano grátis, com limite de uso.\n\nQual mito você ainda acreditava? Comenta 1, 2 ou 3 👇 Manda para quem diz que IA é difícil.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #ianodiaadia #mitoouverdade #chatgpt #claude #gemini",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/e-mitos-edicao/slide1.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/e-mitos-edicao/slide2.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/e-mitos-edicao/slide3.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/e-mitos-edicao/slide4.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/e-mitos-edicao/slide5.jpg"
-  ],
-  "publicar_em": "2026-12-17T21:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-18-c-midjourney-v9",
-  "tipo": "CARROSSEL",
-  "estilo": "E6",
-  "legenda": "A imagem já aparece antes de você apertar enter. 🎨\n\nDesde 9/12 o Midjourney V9 é a versão padrão. E o site mostra uma prévia da imagem enquanto você digita o pedido.\n\n4 coisas do V9:\n1. Prévia ao vivo ao lado do pedido\n2. Texto e parágrafos dentro da imagem\n3. Entende pedidos mais longos e complexos\n4. Upscale em 4K com um botão\n\nTem também o modo Thinking para pedidos difíceis.\n\nA prévia vale para V9 e V8.2 e dá para desligar em Settings > Preview.\n\nVocê testaria a prévia ao vivo? SIM ou NÃO? 👇 Manda para quem cria imagem.\n\nFonte: midjourney.com/updates (9/12 e 16/12/2026)\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #midjourney #novidade #ianodiaadia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/c-midjourney-v9/slide1.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/c-midjourney-v9/slide2.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/c-midjourney-v9/slide3.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/c-midjourney-v9/slide4.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/c-midjourney-v9/slide5.jpg"
-  ],
-  "publicar_em": "2026-12-18T15:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-18-a-merge-world-reels",
-  "tipo": "REELS",
-  "estilo": "E7",
-  "legenda": "Eu fiz um jogo numa conversa com a IA. Sem saber programar. 🎮\n\nCada peça que você junta constrói um pedacinho do seu mundo: começa numa fazenda, vira vila, cidade e chega a um planeta.\n\nQuem criou o jogo foi o Claude, em poucos minutos. Ainda estou testando e ajustando.\n\nVocê jogaria? Comenta SIM ou NÃO 👇\n\nSiga @andre_costa.ia que eu mostro quando ele estiver no ar.\n\n#inteligenciaartificial #iabrasil #ianodiaadia #criarjogos #jogosonline #claude",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-merge-world/reels.mp4"
-  ],
-  "publicar_em": "2026-12-18T12:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-17-stories-a",
-  "tipo": "STORY",
-  "estilo": "STORY",
-  "legenda": "",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-stories/a-1110-chamada-pedidos.jpg"
-  ],
-  "publicar_em": "2026-12-17T11:10:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-17-stories-b",
-  "tipo": "STORY",
-  "estilo": "STORY",
-  "legenda": "",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-stories/b-1410-enquete-legenda.jpg"
-  ],
-  "publicar_em": "2026-12-17T14:10:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-17-stories-c",
-  "tipo": "STORY",
-  "estilo": "STORY",
-  "legenda": "",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-stories/c-2040-chamada-ranking.jpg"
-  ],
-  "publicar_em": "2026-12-17T20:40:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-18-reapro-ferramentas-reels",
-  "tipo": "REELS",
-  "estilo": "REAPRO-E7",
-  "legenda": "Do roteiro ao Reels, 5 ferramentas grátis de IA para quem edita 👇\n\nDo 5º ao 1º. O 1º é o que mais me surpreendeu.\n\nQual você testaria primeiro? Comenta o nome.\n\nManda para o seu editor. Me segue para mais ferramentas.\n\nSobre os limites do grátis: CapCut, Canva, Edits e Google Vids mudam as regras do plano gratuito; confira no app antes de contar com isso.\n\n#inteligenciaartificial #iabrasil #ferramentasgratis #edicaodevideo #capcut #canva #socialmedia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-reapro-ferramentas-reels/reels.mp4"
-  ],
-  "publicar_em": "2026-12-18T17:00:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-18-chatgpt-63-oito-poderes",
-  "tipo": "REELS",
-  "estilo": "E7",
-  "legenda": "O ChatGPT ganhou oito poderes novos nos últimos dias (GPT-6.3 Astra). Do 8º ao 1º. O 1º é o que mais muda para quem edita vídeo.\n\nQual você testaria primeiro? A) vídeo e áudio B) modo persistente. Comenta A ou B.\n\nManda para o seu editor. Me segue para mais novidades de IA.\n\nObs.: o modelo novo está nos planos pagos do ChatGPT; confira no app.\n\n#inteligenciaartificial #iabrasil #chatgpt #edicaodevideo #novidadesia #socialmedia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-chatgpt-63-oito-poderes/reels.mp4"
-  ],
-  "publicar_em": "2026-12-18T09:00:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-18-d-legenda-fraco-bom",
-  "tipo": "CARROSSEL",
-  "estilo": "E4",
-  "legenda": "Mesma IA. Dois pedidos. Só uma legenda você posta. ✍️\n\nPedido fraco: \"Escreve uma legenda para o meu Reels.\"\nVoltou: \"Confira nosso novo Reels! Não perca! #reels #viral\"\n\nPedido bom (troque o que está entre colchetes):\n\"Escreva 3 legendas para um Reels de [loja de bolo de pote] que mostra [o bolo sendo montado]. Público: [mães da cidade]. Tom: [simples e animado]. Cada uma com até 3 linhas, começo que prenda e uma pergunta no final.\"\n\nO que o Claude devolveu quando testei:\n1. Bolo de pote em 20 segundos. Qual camada vem primeiro?\n2. Ninguém resiste à última colherada. Já pegou o pote do outro?\n3. A sobremesa da festa está resolvida. Marca quem precisa ver.\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual você postaria? Comenta 1, 2 ou 3. 👇\nManda para quem edita seus Reels.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #socialmedia #legenda #criadordeconteudo #ianodiaadia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/d-legenda-fraco-bom/slide1.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/d-legenda-fraco-bom/slide2.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/d-legenda-fraco-bom/slide3.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/d-legenda-fraco-bom/slide4.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/d-legenda-fraco-bom/slide5.jpg"
-  ],
-  "publicar_em": "2026-12-18T19:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-18-e-inicios-reels",
-  "tipo": "CARROSSEL",
-  "estilo": "E1",
-  "legenda": "Eu tinha um Reels pronto e nenhum começo bom. Pedi 5 para a IA. 🎬\n\nO pedido (troque o que está entre colchetes):\n\"Tenho um Reels sobre [dicas de edição no celular]. Dê 5 inícios de até 8 palavras, cada um de um tipo: pergunta, erro comum, número, curiosidade e desafio. Não entregue a resposta no começo.\"\n\nO que o Claude devolveu quando testei:\n1. Você corta o vídeo antes de ver isso?\n2. O erro que deixa seu Reels amador.\n3. 3 cortes. Um vídeo bem melhor.\n4. Eu editava assim. Até descobrir isso.\n5. Só um corte muda tudo. Qual?\n\nO detalhe: peça tipos diferentes de começo. Se pedir só \"um início\", ela entrega o mais comum.\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual você usaria? Comenta o número. 👇\nManda para quem edita Reels.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #edicaodevideo #reels #criadordeconteudo #ianodiaadia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/e-inicios-reels/slide1.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/e-inicios-reels/slide2.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/e-inicios-reels/slide3.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/e-inicios-reels/slide4.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/e-inicios-reels/slide5.jpg"
-  ],
-  "publicar_em": "2026-12-18T21:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-18-stories-a",
-  "tipo": "STORY",
-  "estilo": "STORY",
-  "legenda": "",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-stories/a-1110-bastidor-jogo.jpg"
-  ],
-  "publicar_em": "2026-12-18T11:10:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-18-stories-b",
-  "tipo": "STORY",
-  "estilo": "STORY",
-  "legenda": "",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-stories/b-1410-pergunta-tarefa.jpg"
-  ],
-  "publicar_em": "2026-12-18T14:10:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-18-stories-c",
-  "tipo": "STORY",
-  "estilo": "STORY",
-  "legenda": "",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-stories/c-2040-chamada-inicios.jpg"
-  ],
-  "publicar_em": "2026-12-18T20:40:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-19-reapro-pedidos-edicao",
-  "tipo": "REELS",
-  "estilo": "REAPRO-E7",
-  "legenda": "Você edita Reels? Antes de abrir o editor, peça isto à IA.\n5 pedidos para colar no Claude, ChatGPT ou Gemini: briefing sem furo, cenas por frase, melhores trechos, roteiro enxuto e legenda pronta.\nTestei os pedidos com textos de exemplo; o resultado muda conforme o seu material.\nQual você testa primeiro? Comenta o número.\nManda para o seu editor.\n#edicaodevideo #reels #inteligenciaartificial #criadordeconteudo #socialmedia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-reapro/pedidos-edicao.mp4"
-  ],
-  "publicar_em": "2026-12-19T17:00:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-19-ranking-parte1-v2",
-  "tipo": "REELS",
-  "estilo": "E7",
-  "legenda": "PARTE 1: 8 ferramentas grátis de IA para quem edita vídeo e posts, em ordem de estrelas no GitHub 👇\n\nDo 8º ao 1º. Qual você testaria primeiro? A parte 2 já está no perfil.\n\nQuer o guia com as 13 ferramentas e o pedido pronto para colar em cada uma? Comenta FERRAMENTAS que eu te mando no direct.\n\nEstrelas lidas em 16/12/2026 (mudam todo dia). Remotion: grátis para quem trabalha sozinho ou em equipe de até 3 pessoas.\n\n#inteligenciaartificial #iabrasil #edicaodevideo #criadordeconteudo #ferramentasgratis #ianodiaadia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/ranking-parte1-v2/reels.mp4"
-  ],
-  "publicar_em": "2026-12-19T20:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-19-a-calendario-semana",
-  "tipo": "CARROSSEL",
-  "estilo": "E3",
-  "legenda": "Cinco dias de posts. Um pedido só. 📅\n\nO pedido (troque o que está entre colchetes):\n\"Sou social media de uma [doceria]. Monte um calendário de 5 dias para o [Natal], com 1 ideia por dia, o formato (Reels, carrossel ou Stories) e uma frase de abertura de até 8 palavras. Não repita o formato em dois dias seguidos.\"\n\nO que o Claude devolveu quando testei:\nSeg · Reels: Quem escolhe o sabor da ceia?\nTer · Carrossel: 3 sobremesas que acabam primeiro\nQua · Stories: Enquete: pavê ou mousse?\nQui · Reels: O erro na encomenda de Natal\nSex · Carrossel: Última chamada para encomendar\n\nO detalhe: a regra \"não repita o formato\" evita a semana toda igual. O resultado muda conforme o seu negócio; revise antes de usar.\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual dia você trocaria? Comenta o dia. 👇\nManda para quem cuida das redes de uma loja.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #socialmedia #criadordeconteudo #planejamentodeconteudo #ianodiaadia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/a-calendario-semana/slide1.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/a-calendario-semana/slide2.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/a-calendario-semana/slide3.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/a-calendario-semana/slide4.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/a-calendario-semana/slide5.jpg"
-  ],
-  "publicar_em": "2026-12-19T09:00:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-19-b-mensagem-clientes",
-  "tipo": "REELS",
-  "estilo": "E8",
-  "legenda": "Fim de ano. Mesma mensagem para todo cliente? 🎄\n\nO pedido (troque o que está entre colchetes):\n\"Sou dono de uma [barbearia]. Escreva 3 mensagens de fim de ano para WhatsApp: uma para cliente fiel, uma para quem não aparece há 3 meses e uma para quem veio só uma vez. Até 3 linhas cada, tom simpático, sem prometer desconto.\"\n\nO Claude devolveu 3 mensagens diferentes quando testei. Estão no vídeo.\n\nO detalhe: dividir os clientes em grupos deixa a mensagem mais pessoal. Troque o nome e ajuste o texto antes de enviar.\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual você mandaria primeiro? Comenta 1, 2 ou 3. 👇\nManda para quem tem um negócio.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #pequenasempresas #empreendedorismo #whatsappbusiness #ianodiaadia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/b-mensagem-clientes/reels.mp4"
-  ],
-  "publicar_em": "2026-12-19T12:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-19-c-briefing-confuso",
-  "tipo": "REELS",
-  "estilo": "E5",
-  "legenda": "O cliente mandou isto: \"Quero tipo aquele vídeo de ontem, mas mais clean. Pode botar a música que eu gosto. Ah, e o logo maior, mas não muito. Pra sexta, se der.\" 😅\n\nO pedido:\n\"Transforme esta mensagem de cliente em uma lista de tarefas e uma lista de dúvidas que preciso perguntar antes de começar: [cole a mensagem].\"\n\nO Claude devolveu quando testei:\nTarefas: usar o vídeo de ontem como base; deixar o visual mais limpo; aumentar um pouco o logo; entregar até sexta.\nDúvidas: qual música? quanto maior o logo? o que tirar para ficar clean?\n\nO detalhe: pedir as dúvidas junto evita refazer o trabalho depois.\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nJá recebeu uma mensagem assim? Comenta SIM. 👇\nManda para quem edita para cliente.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #edicaodevideo #socialmedia #freelancer #ianodiaadia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/c-briefing-confuso/reels.mp4"
-  ],
-  "publicar_em": "2026-12-19T15:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-19-d-descricao-produto",
-  "tipo": "REELS",
-  "estilo": "E4",
-  "legenda": "Mesma bolsa. Dois pedidos. Só um vende. 👜\n\nPedido fraco: \"Escreva a descrição de uma bolsa.\" Resposta típica: texto genérico, que serve para qualquer bolsa.\n\nPedido bom (troque o que está entre colchetes):\n\"Sou artesã. Escreva a descrição de uma [bolsa de crochê azul, 30 cm, feita à mão, pode lavar à mão]. Até 4 linhas, tom simpático, sem exagero. Termine chamando para o direct.\"\n\nO que o Claude devolveu quando testei o pedido bom:\n\"Bolsa de crochê azul, feita à mão, com 30 cm. Cabe celular, carteira e chaves. Dá para lavar à mão sem medo. Quer a sua? Chama no direct.\"\n\nO detalhe: quanto mais dado real do produto, menos texto genérico.\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual você postaria? Comenta FRACO ou BOM. 👇\nManda para quem vende pela internet.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #pequenasempresas #artesanato #vendasonline #ianodiaadia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/d-descricao-produto/reels.mp4"
-  ],
-  "publicar_em": "2026-12-19T19:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-19-e-mitos-pedidos",
-  "tipo": "REELS",
-  "estilo": "E7",
-  "legenda": "3 frases sobre pedir à IA. Quantas são mito? 🤔\n\n1. \"Pedido longo sempre dá resposta melhor.\" Mito: pedido claro, com contexto e formato, ajuda; comprido e confuso atrapalha.\n2. \"Pedir o formato da resposta ajuda.\" Verdade: \"em 5 itens\", \"em 4 linhas\", \"em tabela\".\n3. \"A IA sempre avisa quando não sabe.\" Mito: ela pode errar com segurança. Confira nomes, datas e números.\n\nQual você acreditava? Comenta 1, 2 ou 3. 👇\nManda para quem usa IA no trabalho.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #claude #criadordeconteudo #ianodiaadia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/e-mitos-pedidos/reels.mp4"
-  ],
-  "publicar_em": "2026-12-19T21:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-19-equipe-de-ias",
-  "tipo": "REELS",
-  "estilo": "E1",
-  "legenda": "Eu não edito mais esse perfil sozinho. Tenho uma equipe… e ninguém ali é gente. 🤖\n\nSão várias IAs, cada uma com uma função: o Espião vê o que está bombando, o Roteirista escreve, o Revisor confere os erros e o Publicador posta. Eu só aprovo. Isso se chama multiagentes.\n\nQuem edita vídeo e posts já pode usar isso.\n\nQual tarefa sua você passaria para uma IA? Conta nos comentários. 👇\nManda para quem edita vídeo e posts.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #agentesdeia #edicaodevideo #socialmedia #ianodiaadia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-equipe-de-ias/reels.mp4"
-  ],
-  "publicar_em": "2026-12-19T18:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-19-stories-a",
-  "tipo": "STORY",
-  "estilo": "STORY",
-  "legenda": "",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-stories/a-1110-chamada-mensagem-clientes.jpg"
-  ],
-  "publicar_em": "2026-12-19T11:10:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-19-stories-b",
-  "tipo": "STORY",
-  "estilo": "STORY",
-  "legenda": "",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-stories/b-1410-enquete-legenda.jpg"
-  ],
-  "publicar_em": "2026-12-19T14:10:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-19-stories-c",
-  "tipo": "STORY",
-  "estilo": "STORY",
-  "legenda": "",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-stories/c-2040-mito-pedido-longo.jpg"
-  ],
-  "publicar_em": "2026-12-19T20:40:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-20-reapro-melhorar-reel",
-  "tipo": "REELS",
-  "estilo": "REAPRO-E7",
-  "legenda": "Vai postar outro Reel? 5 pedidos para colar na IA sobre o último. 🎬\n\nContagem do 5º ao 1º. Testei com um roteiro de exemplo; o resultado muda com o seu texto.\n5º Gancho novo · 4º Texto da capa · 3º Onde cortar · 2º Legenda com pergunta · 1º Reel parecido\n\nQual você testa primeiro? Comenta 1, 2, 3, 4 ou 5. 👇\nManda para quem posta Reels.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #claude #criadordeconteudo #ediçãodevideo",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-reapro/melhorar-reel/reels.mp4"
-  ],
-  "publicar_em": "2026-12-20T17:00:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-20-a-roteiro-reels",
-  "tipo": "CARROSSEL",
-  "estilo": "E1",
-  "legenda": "Escrevi duas linhas. Voltou um Reels de 30 segundos no papel. 🎬\n\nO pedido (troque o que está entre colchetes):\n\"Sou [confeiteira]. Escreva um roteiro de Reels de 30 segundos com 3 cenas. Para cada cena: o que aparece, o que eu falo e o texto na tela. Gancho nos 2 primeiros segundos.\"\n\nTestei no Claude e as 3 cenas estão nos slides.\n\nO detalhe: a IA escreve o rascunho. O que você filma e o jeito de falar continuam sendo seus.\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual cena você filmaria primeiro? Comenta 1, 2 ou 3. 👇\nManda para quem faz Reels.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #criadordeconteudo #reels #ianodiaadia #edicaodevideo",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-lab/a-roteiro-reels/slide1.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-lab/a-roteiro-reels/slide2.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-lab/a-roteiro-reels/slide3.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-lab/a-roteiro-reels/slide4.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-lab/a-roteiro-reels/slide5.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-lab/a-roteiro-reels/slide6.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-lab/a-roteiro-reels/slide7.jpg"
-  ],
-  "publicar_em": "2026-12-20T09:00:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-20-b-cortes-transcricao",
-  "tipo": "REELS",
-  "estilo": "E5",
-  "legenda": "Gravei 3 minutos. Quais 20 segundos valem? ✂️\n\nO pedido (cole a transcrição no lugar de [ ]):\n\"Esta é a transcrição de um vídeo, com os tempos. Escolha os 3 melhores trechos de 20 a 30 segundos para Reels. Diga início e fim de cada um e escreva um título de até 6 palavras. [cole a transcrição]\"\n\nTestei no Claude com uma transcrição de exemplo. O resultado muda com o seu texto.\n\nO detalhe: a IA lê o texto, não vê o vídeo. Confira os tempos na linha do tempo antes de cortar.\n\nVocê cortaria assim? Conta nos comentários. 👇\nManda para o amigo editor.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #claude #criadordeconteudo #ianodiaadia #edicaodevideo",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-lab/b-cortes-transcricao/reels.mp4"
-  ],
-  "publicar_em": "2026-12-20T12:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-20-c-um-post-tres-redes",
-  "tipo": "REELS",
-  "estilo": "E2",
-  "legenda": "Um post. Três redes. Três jeitos de falar. 📲\n\nO pedido (troque o que está entre [ ]):\n\"Tenho este post: [Lancei a coleção de velas de Natal]. Reescreva para 3 redes: Instagram (até 3 linhas, emoji leve), LinkedIn (tom profissional, 4 linhas) e X (até 240 caracteres).\"\n\nTestei no Claude e as 3 versões estão no vídeo.\n\nO detalhe: revise antes de postar. Nome, preço e prazo são seus.\n\nQual versão você postaria? Conta nos comentários. 👇\nManda para quem posta em várias redes.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #claude #criadordeconteudo #ianodiaadia #socialmedia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-lab/c-um-post-tres-redes/reels.mp4"
-  ],
-  "publicar_em": "2026-12-20T15:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-20-d-especialidade-ias",
-  "tipo": "REELS",
-  "estilo": "E7",
-  "legenda": "Eu usava uma IA para tudo. Era o erro. 🎯\n\nSegundo comparações de 2026, cada IA tem a sua especialidade:\nClaude: texto e código\nChatGPT: pesquisa longa e imagem\nGemini: imagem e arquivos grandes\nElevenLabs: voz\nVeo (Google): vídeo\n\nIsso muda rápido e varia entre as comparações. Teste com o seu trabalho.\n\nQual dessas você ainda não usa? Conta nos comentários. 👇\nManda para um colega que edita.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #claude #criadordeconteudo #ianodiaadia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-lab/d-especialidade-ias/reels.mp4"
-  ],
-  "publicar_em": "2026-12-20T19:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-20-e-anotacoes-reuniao",
-  "tipo": "REELS",
-  "estilo": "E8",
-  "legenda": "Saí da reunião com isto. E agora? 📝\n\nO pedido (cole as anotações no lugar de [ ]):\n\"Estas são as anotações da conversa com um cliente: [cole aqui]. Organize em: o que ficou combinado, quem faz o quê e o que ainda preciso perguntar.\"\n\nTestei no Claude com anotações de exemplo. A IA apontou o que as anotações não diziam, como o prazo do dia 10.\n\nConfira tudo com o cliente antes de agir.\n\nJá saiu de reunião sem saber o próximo passo? Conta nos comentários. 👇\nManda para quem atende cliente.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #claude #criadordeconteudo #ianodiaadia #pequenasempresas",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-lab/e-anotacoes-reuniao/reels.mp4"
-  ],
-  "publicar_em": "2026-12-20T21:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-21-premiere-estica",
-  "tipo": "REELS",
-  "estilo": "E7",
-  "legenda": "Faltou 1 segundo de vídeo? O Premiere agora ajuda com IA. 🎬\n\n3 recursos para quem já edita:\n1️⃣ Extensão generativa: estica o clipe em até 2 segundos\n2️⃣ Máscara de objeto: clica e a IA recorta e acompanha\n3️⃣ Busca no vídeo: escreva o que procura e ache o trecho\n\nQual dessas você já usaria? Conta aqui embaixo 👇\nManda para quem edita vídeo.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#premierepro #edicaodevideo #inteligenciaartificial #iabrasil #editordevideo #reels",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-21-premiere-estica/reels.mp4"
-  ],
-  "publicar_em": "2026-12-21T12:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-20-ranking-parte3",
-  "tipo": "REELS",
-  "estilo": "E7",
-  "legenda": "PARTE 3: mais 6 ferramentas grátis de IA para quem edita vídeo e posts, em ordem de estrelas no GitHub 👇\n\n6º Auto-Editor: corta os silêncios do vídeo\n5º MoviePy: edita vídeo com código\n4º CosyVoice: cria voz a partir de texto\n3º rembg: tira o fundo de imagens\n2º WhisperX: legenda palavra por palavra\n1º ... só vendo o vídeo até o fim\n\nQual você testaria primeiro? Comenta EXTRAS que eu te mando o guia com o pedido pronto para cada uma.\nManda para o seu editor. As partes 1 e 2 estão no perfil.\n\n(Estrelas lidas em 20/12/2026; mudam todo dia.)\n\n#inteligenciaartificial #iabrasil #edicaodevideo #criadordeconteudo #ferramentasgratis #ianodiaadia",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-ranking-parte3/reels.mp4"
-  ],
-  "publicar_em": "2026-12-20T20:30:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-20-stories-a",
-  "tipo": "STORY",
-  "estilo": "STORY",
-  "legenda": "",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-stories/a-1110-chamada-cortes-transcricao.jpg"
-  ],
-  "publicar_em": "2026-12-20T11:10:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-20-stories-b",
-  "tipo": "STORY",
-  "estilo": "STORY",
-  "legenda": "",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-stories/b-1410-pergunta-tarefa-edicao.jpg"
-  ],
-  "publicar_em": "2026-12-20T14:10:00-03:00",
-  "status": "aprovado"
- },
- {
-  "id": "2026-12-20-stories-c",
-  "tipo": "STORY",
-  "estilo": "STORY",
-  "legenda": "",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-stories/c-2040-chamada-ranking-parte3.jpg"
-  ],
-  "publicar_em": "2026-12-20T20:40:00-03:00",
-  "status": "aprovado"
- }
+  {
+    "id": "2026-12-07-5-prompts-claude",
+    "tipo": "CARROSSEL",
+    "legenda": "Você usa o Claude só para perguntas soltas? Dá para ir bem além.\n\nSeparei 5 prompts curtos para o dia a dia. Prompt é a frase que você escreve para a IA.\n\n1. Resumir textos longos\n2. Responder sem ser grosso\n3. Organizar a semana\n4. Entender qualquer assunto\n5. Tomar uma decisão\n\nÉ só copiar, colar no Claude e trocar o que está entre colchetes. Funciona também no ChatGPT e no Gemini.\n\nExemplo: cole um contrato de aluguel no prompt 1 e veja só o que importa: valor, prazo e multa.\n\nQual você vai testar primeiro? Comenta o número. 👇\nSalve o post para usar depois.\n\n#inteligenciaartificial #iabrasil #claude #chatgpt #prompts #iaparatodos #produtividade #dicasdeia #tecnologia #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-07-5-prompts-claude/slide1.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-07-5-prompts-claude/slide2.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-07-5-prompts-claude/slide3.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-07-5-prompts-claude/slide4.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-07-5-prompts-claude/slide5.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-07-5-prompts-claude/slide6.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-07-5-prompts-claude/slide7.png"
+    ],
+    "publicar_em": "2026-12-08T12:30:00-03:00",
+    "status": "publicado"
+  },
+  {
+    "id": "2026-12-08-apresentacao-fraco-x-bom",
+    "tipo": "CARROSSEL",
+    "legenda": "O pedido que estraga a sua apresentação na IA ↓\n\nPedir \"faça uma apresentação sobre energia\" dá um resultado genérico. A IA não sabe para quem é, quanto tempo dura, nem o que você quer.\n\nVeja o pedido bom (copie e troque o que está entre colchetes):\n\"Monte uma apresentação de 5 minutos sobre [tema] para [público]. Quero: uma abertura que prenda a atenção, 3 pontos principais com um exemplo cada, e um final com o que a pessoa deve fazer depois. Use frases curtas.\"\n\nPor que funciona:\n1. Diz o tema e o público\n2. Pede a estrutura pronta\n3. Pede exemplo e frase curta\n\nServe para qualquer IA de chat: ChatGPT, Gemini, Claude, Meta AI.\n\nEm qual reunião você vai usar? Conta nos comentários. 👇\nSalve para não perder.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #claude #gemini #prompts #dicasdeia #produtividade #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-08-apresentacao-fraco-x-bom/slide1.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-08-apresentacao-fraco-x-bom/slide2.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-08-apresentacao-fraco-x-bom/slide3.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-08-apresentacao-fraco-x-bom/slide4.png",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-08-apresentacao-fraco-x-bom/slide5.png"
+    ],
+    "publicar_em": "2026-12-08T12:30:00-03:00",
+    "status": "cancelado"
+  },
+  {
+    "id": "2026-12-08-apresentacao-fraco-x-bom-reels",
+    "tipo": "REELS",
+    "legenda": "O pedido que estraga a sua apresentação na IA ↓\n\nPedir \"faça uma apresentação sobre energia\" dá um resultado genérico. A IA não sabe para quem é, quanto tempo dura, nem o que você quer.\n\nVeja o pedido bom (copie e troque o que está entre colchetes):\n\"Monte uma apresentação de 5 minutos sobre [tema] para [público]. Quero: uma abertura que prenda a atenção, 3 pontos principais com um exemplo cada, e um final com o que a pessoa deve fazer depois. Use frases curtas.\"\n\nPor que funciona:\n1. Diz o tema e o público\n2. Pede a estrutura pronta\n3. Pede exemplo e frase curta\n\nServe para qualquer IA de chat: ChatGPT, Gemini, Claude, Meta AI.\n\nEm qual reunião você vai usar? Conta nos comentários. 👇\nSalve para não perder.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #claude #gemini #prompts #dicasdeia #produtividade #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-08-apresentacao-fraco-x-bom/reels-com-voz.mp4"
+    ],
+    "publicar_em": "2026-12-07T22:30:00-03:00",
+    "status": "publicado"
+  },
+  {
+    "id": "2026-12-08-muse-compara-preco-reels",
+    "tipo": "REELS",
+    "legenda": "Pedi pro Muse achar o preço mais barato. Olha o que aconteceu ↓\n\nO pedido (copie e troque o que está entre colchetes):\n\"Compare o preço do [produto] nas lojas e me diga a opção mais barata.\"\n\nO que ele fez:\n1. Perguntou qual versão do produto eu queria\n2. Abriu o navegador e olhou as lojas\n3. Loja A: R$ 179,90 no Pix. Loja B: R$ 239,99.\n\nCuidados:\n• Ele pediu login numa loja. Eu pulei e ele continuou.\n• Eu disse \"não compre nada\" e ele não comprou.\n• Confira o preço na loja antes de comprar (sem frete, preços de 07/12).\n\nQual produto você pediria pra ele comparar? Conta nos comentários. 👇\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #muse #metaai #prompts #dicasdeia #economia #ianodiaadia #tecnologia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-08-muse-compara-preco/reels-opcao2-com-voz.mp4"
+    ],
+    "publicar_em": "2026-12-08T12:30:00-03:00",
+    "status": "cancelado"
+  },
+  {
+    "id": "2026-12-15-a-natal",
+    "tipo": "CARROSSEL",
+    "estilo": "E3",
+    "legenda": "Faltam 10 dias para o Natal. E metade da lista ainda está na sua cabeça. 🎄\n\nSeparei 5 pedidos prontos para a IA tirar isso de você:\n\n1. A ceia sem estourar o orçamento\n2. Presente para quem \"tem tudo\"\n3. Amigo secreto sem confusão\n4. A mensagem que você nunca sabe escrever\n5. O dia 24 sem correria\n\nÉ só copiar, colar na IA e trocar o que está entre colchetes [ ]. Funciona no ChatGPT, Gemini, Claude e Meta AI.\n\nNa prática: no pedido 1, a IA monta o cardápio e a lista de compras na ordem dos corredores do mercado.\n\nQual você vai usar primeiro? Comenta o número. 👇\nSalve para o dia 24.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #natal #chatgpt #gemini #prompts #dicasdeia #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/a-natal/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/a-natal/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/a-natal/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/a-natal/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/a-natal/slide5.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/a-natal/slide6.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/a-natal/slide7.jpg"
+    ],
+    "publicar_em": "2026-12-15T09:00:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-15-b-reclamacao",
+    "tipo": "CARROSSEL",
+    "estilo": "E4",
+    "legenda": "Quase todo mundo pede assim para a IA. E depois reclama da resposta. 👀\n\nPedido fraco:\n\"Escreva uma reclamação para a loja.\"\n\nPedido bom (copie e troque o que está entre colchetes):\n\"Escreva uma reclamação educada e firme para a [loja]. O [produto] chegou [quebrado] no dia [10/12], pedido nº [12345]. Quero [a troca em até 7 dias]. Máximo 6 linhas.\"\n\nPor que funciona:\n1. Diz o que aconteceu, com data e número\n2. Diz o que você quer\n3. Diz o tom e o tamanho\n\nServe para qualquer IA de chat: ChatGPT, Gemini, Claude, Meta AI.\n\nEm que situação você vai usar? Conta nos comentários. 👇\nSalve para quando precisar.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #prompts #dicasdeia #ianodiaadia #produtividade",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/b-reclamacao/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/b-reclamacao/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/b-reclamacao/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/b-reclamacao/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/b-reclamacao/slide5.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/b-reclamacao/slide6.jpg"
+    ],
+    "publicar_em": "2026-12-15T12:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-15-c-mitos",
+    "tipo": "CARROSSEL",
+    "estilo": "E7",
+    "legenda": "Você acredita em pelo menos uma dessas sobre a IA. 🤔\n\n1. \"A IA sempre fala a verdade\" → MITO. Ela pode inventar com confiança. Peça a fonte e confira.\n2. \"Ser educado melhora a resposta\" → MAIS OU MENOS. O que muda mesmo são os detalhes do pedido.\n3. \"Só funciona bem se pagar\" → MITO. As versões grátis já fazem muito.\n4. \"Não coloque senha nem documento na IA\" → VERDADE.\n\nNa prática: antes de usar um dado que a IA te deu, peça \"de onde veio essa informação?\" e confira.\n\nQual te surpreendeu? Comenta o número. 👇\nManda para quem ainda acredita na primeira.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #gemini #claude #mitoouverdade #dicasdeia #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/c-mitos/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/c-mitos/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/c-mitos/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/c-mitos/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/c-mitos/slide5.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/c-mitos/slide6.jpg"
+    ],
+    "publicar_em": "2026-12-15T15:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-15-d-ceia-reels",
+    "tipo": "REELS",
+    "estilo": "E5",
+    "legenda": "Essa conta sempre dá confusão no fim do ano. 👀\n\nO pedido (copie e troque o que está entre colchetes):\n\"[4] famílias vão dividir a ceia de R$ [840]. A família A tem [5] pessoas, a B tem [3], a C tem [2] e a D tem [4]. Divida de forma justa por pessoa, diga quanto cada família paga e sugira o que cada uma leva, no valor da sua parte.\"\n\nO que a IA respondeu:\n• R$ 60 por pessoa\n• Família A paga R$ 300, B R$ 180, C R$ 120, D R$ 240\n• E ainda dividiu quem leva o quê: carnes, bebidas, sobremesa, arroz e farofa\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nSalve para usar na sua ceia. E manda para quem sempre faz essa conta na sua família. 👇\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #natal #ceiadenatal #chatgpt #dicasdeia #ianodiaadia\n",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/d-ceia-reels/reels.mp4"
+    ],
+    "publicar_em": "2026-12-15T19:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-15-e-nanobanana",
+    "tipo": "CARROSSEL",
+    "estilo": "E6",
+    "legenda": "Uma coisa que levava uma tarde inteira agora cabe em uma frase. 📸\n\nO Google lançou o Nano Banana 3, a nova IA de imagens que fica dentro do Gemini.\n\nO que ela passou a fazer:\n1. Tira o fundo da foto e deixa transparente\n2. Separa a imagem em partes: pessoa, fundo e texto\n3. Muda uma parte sem estragar o resto\n\nNa prática (copie e troque o que está entre colchetes):\n\"Tire o fundo desta foto e deixe transparente. Quero usar o [produto] no meu catálogo.\"\n\nOnde usar: app do Gemini, Google Flow e Pesquisa Google. Está chegando aos poucos.\nFonte: blog oficial do Google (blog.google), dezembro de 2026.\n\nQual foto você limparia primeiro? Conta nos comentários. 👇\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #gemini #google #nanobanana #dicasdeia #ianodiaadia #empreendedorismo",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/e-nanobanana/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/e-nanobanana/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/e-nanobanana/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/e-nanobanana/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/e-nanobanana/slide5.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-15-lab/e-nanobanana/slide6.jpg"
+    ],
+    "publicar_em": "2026-12-15T21:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-16-a-cliente",
+    "tipo": "CARROSSEL",
+    "estilo": "E8",
+    "legenda": "Um cliente mandou: \"dá um desconto?\" E agora? 🤔\n\nResposta seca: \"Não dou desconto.\" Perde a venda.\n\nPeça assim para a IA (copie e troque o que está entre colchetes):\n\"Sou dono de uma [loja de roupas]. Um cliente pediu [10%] de desconto numa compra. Escreva uma resposta educada que diga não ao desconto, mas ofereça [frete grátis] no lugar. Máximo 4 linhas.\"\n\nO que o Claude respondeu quando testei:\n\"Oi, [Carla]! Obrigado pelo carinho com a [loja]. Nesta compra não consigo fazer desconto, mas incluo o frete grátis para você. Fechamos assim? 😊\"\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual é o seu negócio? Conta nos comentários. 👇\nSalve para o próximo cliente.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #pequenaempresa #empreendedorismo #atendimento #dicasdeia #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-cliente/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-cliente/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-cliente/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-cliente/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-cliente/slide5.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-cliente/slide6.jpg"
+    ],
+    "publicar_em": "2026-12-16T09:00:00-03:00",
+    "status": "cancelado"
+  },
+  {
+    "id": "2026-12-16-b-tarefas",
+    "tipo": "CARROSSEL",
+    "estilo": "E1",
+    "legenda": "Minha lista de tarefas estava uma bagunça. Eu colei na IA. 👀\n\nO pedido (copie e troque o que está entre colchetes):\n\"Tenho estas tarefas: [mercado, responder e-mails, estudar 1 hora, lavar o carro, ligar para o eletricista]. Tenho [4 horas] livres, das [14h às 18h]. Monte um plano com horário, na ordem certa, e diga o que deixar para amanhã.\"\n\nO plano que o Claude devolveu quando testei:\n• 14h00 Ligar para o eletricista (horário comercial)\n• 14h10 Responder e-mails\n• 14h40 Estudar 1 hora\n• 15h40 Mercado\n• 16h40 Lavar o carro\nCoube tudo e ainda sobrou folga.\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual tarefa você mais enrola? Conta nos comentários. 👇\nSalve para usar hoje.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #produtividade #organizacao #dicasdeia #ianodiaadia #chatgpt",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-tarefas/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-tarefas/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-tarefas/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-tarefas/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-tarefas/slide5.jpg"
+    ],
+    "publicar_em": "2026-12-16T12:30:00-03:00",
+    "status": "cancelado"
+  },
+  {
+    "id": "2026-12-16-c-trabalho",
+    "tipo": "CARROSSEL",
+    "estilo": "E3",
+    "legenda": "Cinco pedidos. Você vai usar um deles ainda hoje. 💼\n\n1. Resumir: \"Resuma o texto abaixo em [5] tópicos curtos. Depois diga qual é a ação mais importante. Texto: [cole aqui]\"\n\n2. E-mail: \"Escreva um e-mail [curto e educado] para [o cliente] pedindo [resposta até sexta]. Tom: [firme, sem ser grosso].\"\n\n3. Melhorar texto: \"Melhore o texto abaixo: deixe mais claro e mais curto, sem mudar o sentido. Mostre o que você alterou. Texto: [cole aqui]\"\n\n4. Reunião: \"Vou ter uma reunião sobre [assunto] com [pessoa]. Liste [5] perguntas que devo fazer e [3] pontos que devo levar.\"\n\n5. Termo difícil: \"Explique [termo] como se eu fosse leigo. Use um exemplo do trabalho e no máximo [4] linhas.\"\n\nTroque o que está entre colchetes. Funciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual você vai testar primeiro? Conta o número nos comentários. 👇\nSalve para usar no trabalho.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #prompts #produtividade #trabalho #dicasdeia #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/c-trabalho/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/c-trabalho/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/c-trabalho/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/c-trabalho/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/c-trabalho/slide5.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/c-trabalho/slide6.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/c-trabalho/slide7.jpg"
+    ],
+    "publicar_em": "2026-12-16T15:30:00-03:00",
+    "status": "cancelado"
+  },
+  {
+    "id": "2026-12-16-d-nuvem-reels",
+    "tipo": "REELS",
+    "estilo": "E5",
+    "legenda": "Disseram que minhas fotos estão na nuvem. Eu fingi que entendi. 😅\n\nO pedido (copie e troque o que está entre colchetes):\n\"Explique o que é [a nuvem] como se eu tivesse [10 anos]. Use um exemplo do dia a dia e no máximo [4 linhas].\"\n\nO que o Claude respondeu quando testei:\n• Nuvem é um armário gigante na internet\n• Em vez de guardar as fotos só no celular, você guarda lá\n• Se o celular quebrar, as fotos continuam lá\n• E você abre em qualquer aparelho\n\nTroque [a nuvem] por qualquer palavra que você fingiu entender. Funciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual palavra você fingiu entender? Conta nos comentários. 👇\nSalve para usar.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #nuvem #dicasdeia #ianodiaadia #chatgpt #tecnologia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/d-nuvem-reels/reels.mp4"
+    ],
+    "publicar_em": "2026-12-16T19:30:00-03:00",
+    "status": "cancelado"
+  },
+  {
+    "id": "2026-12-16-e-voz",
+    "tipo": "CARROSSEL",
+    "estilo": "E6",
+    "legenda": "Você pode estar digitando à toa. 🎙️\n\nO Claude ganhou um jeito novo de conversar, e muda o seu dia se você usa IA no computador. Passa os slides →\n\nVocê prefere falar ou digitar com a IA? Conta nos comentários. 👇\n\nÉ versão de teste: pode mudar e nem todo plano tem.\n\nFonte: claude.com/changelog (15/12/2026)\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #claude #novidade #ianodiaadia #dicasdeia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/e-voz/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/e-voz/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/e-voz/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/e-voz/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/e-voz/slide5.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/e-voz/slide6.jpg"
+    ],
+    "publicar_em": "2026-12-16T21:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-16-a-geminilive",
+    "tipo": "CARROSSEL",
+    "estilo": "E6",
+    "legenda": "Eu bloqueei o celular. A IA continuou trabalhando. 📱\n\nO Google mudou uma coisa no Gemini que quase ninguém percebeu. Passa os slides até o fim para ver o que ele faz agora →\n\nVocê deixaria a IA cuidar de várias tarefas por você? Conta nos comentários: sim ou não? 👇\n\nFonte: blog.google (14/12/2026)\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #gemini #google #novidade #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-geminilive/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-geminilive/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-geminilive/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-geminilive/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/a-geminilive/slide5.jpg"
+    ],
+    "publicar_em": "2026-12-16T09:00:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-16-b-siri",
+    "tipo": "CARROSSEL",
+    "estilo": "E4",
+    "legenda": "A Siri passou a fazer o que você sempre pediu. 🍎\n\nSão 3 coisas novas, e uma delas resolve aquela caixa de e-mail lotada. Passa os slides →\n\nQual você usaria primeiro? 1, 2 ou 3? Conta o número nos comentários. 👇\n\nEstá em teste (beta) e depende do aparelho e do idioma.\n\nFonte: apple.com/newsroom (14/12/2026)\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #siri #apple #novidade #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-siri/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-siri/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-siri/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-siri/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/b-siri/slide5.jpg"
+    ],
+    "publicar_em": "2026-12-16T12:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-16-c-skydive-reels",
+    "tipo": "REELS",
+    "estilo": "E5",
+    "legenda": "Eu só falei uma frase. E o computador começou a trabalhar sozinho. 🖥️\n\nAssiste até o fim para ver o que aconteceu na tela.\n\nIsso é ajuda ou é assustador? Conta nos comentários: ajuda ou medo? 👇\n\nFonte: openai.com (14/12/2026)\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #novidade #ianodiaadia #dicasdeia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/c-skydive-reels/reels.mp4"
+    ],
+    "publicar_em": "2026-12-16T15:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-16-d-jogo",
+    "tipo": "CARROSSEL",
+    "estilo": "E7",
+    "legenda": "Uma destas novidades de IA é mentira. Duvido você achar. 🕵️\n\n1. O Gemini Live continua trabalhando depois que você bloqueia a tela\n2. A Siri limpa a sua caixa de e-mail quando você pede\n3. O ChatGPT agora vem com um robô que lava a louça\n4. O ChatGPT no Mac pode clicar e digitar no seu lugar\n\nQual é a mentira? Conta o número nos comentários antes de ver a resposta. 👇\n\nResposta no último slide.\n\nFontes: blog.google, apple.com/newsroom e openai.com (14/12/2026)\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #verdadeoumentira #novidade #ianodiaadia #dicasdeia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/d-jogo/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/d-jogo/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/d-jogo/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/d-jogo/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/d-jogo/slide5.jpg"
+    ],
+    "publicar_em": "2026-12-16T19:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-16-g-gato-lua-reels",
+    "tipo": "REELS",
+    "estilo": "E5",
+    "legenda": "🎬 Escrevi uma frase. Olha o que saiu.\n\nAssiste até o fim para descobrir qual IA fez esse vídeo 🤯.\n\nQual você pediria? Gato ou cachorro? Comenta 1 ou 2 👇\n\nMe segue para ver uma novidade de IA por dia.\n\n#inteligenciaartificial #iabrasil #google #videocomia #novidade #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/g-gato-lua-reels/reels.mp4"
+    ],
+    "publicar_em": "2026-12-16T17:00:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-16-h-ranking-ferramentas",
+    "tipo": "REELS",
+    "estilo": "E7",
+    "legenda": "8 ferramentas grátis de IA para quem edita vídeo e posts, em ordem de estrelas no GitHub 👇\n\nDo 8º ao 1º. Qual você testaria primeiro? Comenta o número.\n\nEstrelas lidas em 16/12/2026 (mudam todo dia). Remotion: grátis para quem trabalha sozinho ou em equipe de até 3 pessoas.\n\nAmanhã tem a parte 2. Manda para quem edita com você. Siga @andre_costa.ia para uma novidade de IA por dia.\n\n#inteligenciaartificial #iabrasil #edicaodevideo #criadordeconteudo #ferramentasgratis #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-16-lab/h-ranking-ferramentas/reels.mp4"
+    ],
+    "publicar_em": "2026-12-16T20:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-17-a-ranking-parte2",
+    "tipo": "REELS",
+    "estilo": "E7",
+    "legenda": "PARTE 2: mais 5 ferramentas grátis de IA para quem edita vídeo e posts, em ordem de estrelas no GitHub 👇\n\nDo 5º ao 1º. Qual você testaria primeiro? Comenta o número.\n\nEstrelas lidas em 16/12/2026 (mudam todo dia). Quem perdeu a parte 1 está no perfil.\n\nManda para quem edita com você. Siga @andre_costa.ia para uma novidade de IA por dia.\n\n#inteligenciaartificial #iabrasil #edicaodevideo #criadordeconteudo #ferramentasgratis #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/a-ranking-parte2/reels.mp4"
+    ],
+    "publicar_em": "2026-12-17T20:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-17-a-geminiagent",
+    "tipo": "CARROSSEL",
+    "estilo": "E6",
+    "legenda": "E se a IA te avisasse da fatura antes de você esquecer? 🔔\n\nO Google lançou a aba Agent no app Gemini: ela cuida de tarefas do dia a dia em uma conversa só e trabalha em segundo plano.\n\n3 coisas que ela faz:\n1. Manda um resumo toda manhã com prioridades e conflitos de agenda\n2. Avisa só quando importa: fatura não paga, e-mail urgente\n3. Rascunha respostas no Gmail e põe prazos na agenda\n\nVocê confirma antes de ela enviar mensagem ou comprar.\n\nAtenção: por enquanto é grátis só nos EUA, Canadá, Austrália e Coreia do Sul (mais países no começo do ano que vem). O Google chama de experimental.\n\nVocê deixaria uma IA avisar do seu dia? SIM ou NÃO? 👇 Manda para quem esquece prazo.\n\nFonte: blog.google (Gemini Agent, dez/2026)\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #ianodiaadia #gemini #google #novidade",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/a-geminiagent/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/a-geminiagent/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/a-geminiagent/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/a-geminiagent/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/a-geminiagent/slide5.jpg"
+    ],
+    "publicar_em": "2026-12-17T09:00:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-17-b-pedidos-edicao",
+    "tipo": "CARROSSEL",
+    "estilo": "E3",
+    "legenda": "Cinco frases. Uma tarde de edição a menos. ✂️\n\nPedidos prontos para quem edita vídeo e faz posts. Copie, troque o que está entre [ ] e cole no Claude, no ChatGPT ou no Gemini:\n\n1. Achar os cortes: \"Segue a transcrição do meu vídeo sobre [tema]. Marque os 5 melhores trechos para Reels de até 30 segundos. Dê início, fim e um gancho de até 8 palavras para cada um.\"\n2. Legenda: \"Escreva 3 legendas para um Reels sobre [tema] para [público]. Até 3 linhas, tom leve e uma pergunta no final.\"\n3. Capa: \"Dê 10 opções de texto de capa sobre [tema], com até 6 palavras, sem entregar a resposta.\"\n4. Roteiro: \"Roteiro de 30 segundos sobre [tema] para [público]. Frases de até 8 palavras, gancho nos 2 primeiros segundos e uma cena sugerida a cada frase.\"\n5. Revisão: \"Releia o texto abaixo. Aponte erros de português, frases longas e qualquer nome ou número que eu preciso conferir.\"\n\nA IA pode errar nomes e números. Confira sempre.\n\nQual você usaria primeiro? Comenta o número 👇 Manda para quem edita com você.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #ianodiaadia #edicaodevideo #criadordeconteudo #prompts",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/b-pedidos-edicao/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/b-pedidos-edicao/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/b-pedidos-edicao/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/b-pedidos-edicao/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/b-pedidos-edicao/slide5.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/b-pedidos-edicao/slide6.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/b-pedidos-edicao/slide7.jpg"
+    ],
+    "publicar_em": "2026-12-17T12:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-17-c-chatgpt-sites",
+    "tipo": "CARROSSEL",
+    "estilo": "E6",
+    "legenda": "Dá para pedir um site no mesmo lugar onde você faz uma pergunta. 🌐\n\nEm 14/12 a OpenAI juntou as abas Chat e Work no ChatGPT. Na mesma conversa você pede slides, edita arquivos e cria sites.\n\n3 coisas na mesma conversa:\n1. Slides prontos a partir de uma ideia\n2. Um site ou app interativo (recurso Sites), com link para compartilhar\n3. Tarefa na web com o navegador do próprio ChatGPT\n\nAtenção: chegou para Plus, Pro e Business. O Sites está em beta público (teste). Tarefas grandes gastam mais do seu limite de uso.\n\nO que você pediria primeiro? 1, 2 ou 3? Conta o número nos comentários 👇\n\nFonte: openai.com (atualização de 14/12/2026)\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #ianodiaadia #chatgpt #openai #novidade",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/c-chatgpt-sites/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/c-chatgpt-sites/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/c-chatgpt-sites/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/c-chatgpt-sites/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/c-chatgpt-sites/slide5.jpg"
+    ],
+    "publicar_em": "2026-12-17T15:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-17-d-loja-avaliacao",
+    "tipo": "CARROSSEL",
+    "estilo": "E8",
+    "legenda": "Cliente deixou 2 estrelas. O que você responde? ⭐⭐\n\nTestei um pedido de verdade com a IA. Exemplo inventado: “Demorou 10 dias e veio com a caixa amassada.”\n\nO pedido: \"Responda esta avaliação de 2 estrelas. Tom educado, 3 frases, peça desculpa sem culpar o cliente, ofereça troca e não prometa prazo.\"\n\nA resposta saiu pronta, educada e curta (está no carrossel).\n\nO detalhe que evita erro: leia antes de postar e tire o que não é verdade na sua loja. A IA não conhece a sua política de troca.\n\nVocê já respondeu avaliação assim? SIM ou NÃO? 👇 Manda para quem tem loja.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #ianodiaadia #pequenaempresa #atendimento #empreendedorismo",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/d-loja-avaliacao/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/d-loja-avaliacao/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/d-loja-avaliacao/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/d-loja-avaliacao/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/d-loja-avaliacao/slide5.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/d-loja-avaliacao/slide6.jpg"
+    ],
+    "publicar_em": "2026-12-17T19:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-17-e-mitos-edicao",
+    "tipo": "CARROSSEL",
+    "estilo": "E7",
+    "legenda": "3 frases sobre IA. Qual você ainda acreditava? 🤔\n\n1. “Se o pedido for bom, a IA nunca erra.” MITO. Erra sim. Nomes, números e datas precisam de conferência antes de postar.\n2. “Para usar IA eu preciso saber inglês.” MITO. Claude, ChatGPT e Gemini entendem e respondem em português.\n3. “Dá para começar sem pagar.” VERDADE. Os três têm plano grátis, com limite de uso.\n\nQual mito você ainda acreditava? Comenta 1, 2 ou 3 👇 Manda para quem diz que IA é difícil.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #ianodiaadia #mitoouverdade #chatgpt #claude #gemini",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/e-mitos-edicao/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/e-mitos-edicao/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/e-mitos-edicao/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/e-mitos-edicao/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-lab/e-mitos-edicao/slide5.jpg"
+    ],
+    "publicar_em": "2026-12-17T21:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-18-c-midjourney-v9",
+    "tipo": "CARROSSEL",
+    "estilo": "E6",
+    "legenda": "A imagem já aparece antes de você apertar enter. 🎨\n\nDesde 9/12 o Midjourney V9 é a versão padrão. E o site mostra uma prévia da imagem enquanto você digita o pedido.\n\n4 coisas do V9:\n1. Prévia ao vivo ao lado do pedido\n2. Texto e parágrafos dentro da imagem\n3. Entende pedidos mais longos e complexos\n4. Upscale em 4K com um botão\n\nTem também o modo Thinking para pedidos difíceis.\n\nA prévia vale para V9 e V8.2 e dá para desligar em Settings > Preview.\n\nVocê testaria a prévia ao vivo? SIM ou NÃO? 👇 Manda para quem cria imagem.\n\nFonte: midjourney.com/updates (9/12 e 16/12/2026)\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #midjourney #novidade #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/c-midjourney-v9/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/c-midjourney-v9/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/c-midjourney-v9/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/c-midjourney-v9/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/c-midjourney-v9/slide5.jpg"
+    ],
+    "publicar_em": "2026-12-18T15:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-18-a-merge-world-reels",
+    "tipo": "REELS",
+    "estilo": "E7",
+    "legenda": "Eu fiz um jogo numa conversa com a IA. Sem saber programar. 🎮\n\nCada peça que você junta constrói um pedacinho do seu mundo: começa numa fazenda, vira vila, cidade e chega a um planeta.\n\nQuem criou o jogo foi o Claude, em poucos minutos. Ainda estou testando e ajustando.\n\nVocê jogaria? Comenta SIM ou NÃO 👇\n\nSiga @andre_costa.ia que eu mostro quando ele estiver no ar.\n\n#inteligenciaartificial #iabrasil #ianodiaadia #criarjogos #jogosonline #claude",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-merge-world/reels.mp4"
+    ],
+    "publicar_em": "2026-12-18T12:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-17-stories-a",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-stories/a-1110-chamada-pedidos.jpg"
+    ],
+    "publicar_em": "2026-12-17T11:10:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-17-stories-b",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-stories/b-1410-enquete-legenda.jpg"
+    ],
+    "publicar_em": "2026-12-17T14:10:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-17-stories-c",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-17-stories/c-2040-chamada-ranking.jpg"
+    ],
+    "publicar_em": "2026-12-17T20:40:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-18-reapro-ferramentas-reels",
+    "tipo": "REELS",
+    "estilo": "REAPRO-E7",
+    "legenda": "Do roteiro ao Reels, 5 ferramentas grátis de IA para quem edita 👇\n\nDo 5º ao 1º. O 1º é o que mais me surpreendeu.\n\nQual você testaria primeiro? Comenta o nome.\n\nManda para o seu editor. Me segue para mais ferramentas.\n\nSobre os limites do grátis: CapCut, Canva, Edits e Google Vids mudam as regras do plano gratuito; confira no app antes de contar com isso.\n\n#inteligenciaartificial #iabrasil #ferramentasgratis #edicaodevideo #capcut #canva #socialmedia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-reapro-ferramentas-reels/reels.mp4"
+    ],
+    "publicar_em": "2026-12-18T17:00:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-18-chatgpt-63-oito-poderes",
+    "tipo": "REELS",
+    "estilo": "E7",
+    "legenda": "O ChatGPT ganhou oito poderes novos nos últimos dias (GPT-6.3 Astra). Do 8º ao 1º. O 1º é o que mais muda para quem edita vídeo.\n\nQual você testaria primeiro? A) vídeo e áudio B) modo persistente. Comenta A ou B.\n\nManda para o seu editor. Me segue para mais novidades de IA.\n\nObs.: o modelo novo está nos planos pagos do ChatGPT; confira no app.\n\n#inteligenciaartificial #iabrasil #chatgpt #edicaodevideo #novidadesia #socialmedia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-chatgpt-63-oito-poderes/reels.mp4"
+    ],
+    "publicar_em": "2026-12-18T09:00:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-18-d-legenda-fraco-bom",
+    "tipo": "CARROSSEL",
+    "estilo": "E4",
+    "legenda": "Mesma IA. Dois pedidos. Só uma legenda você posta. ✍️\n\nPedido fraco: \"Escreve uma legenda para o meu Reels.\"\nVoltou: \"Confira nosso novo Reels! Não perca! #reels #viral\"\n\nPedido bom (troque o que está entre colchetes):\n\"Escreva 3 legendas para um Reels de [loja de bolo de pote] que mostra [o bolo sendo montado]. Público: [mães da cidade]. Tom: [simples e animado]. Cada uma com até 3 linhas, começo que prenda e uma pergunta no final.\"\n\nO que o Claude devolveu quando testei:\n1. Bolo de pote em 20 segundos. Qual camada vem primeiro?\n2. Ninguém resiste à última colherada. Já pegou o pote do outro?\n3. A sobremesa da festa está resolvida. Marca quem precisa ver.\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual você postaria? Comenta 1, 2 ou 3. 👇\nManda para quem edita seus Reels.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #socialmedia #legenda #criadordeconteudo #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/d-legenda-fraco-bom/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/d-legenda-fraco-bom/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/d-legenda-fraco-bom/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/d-legenda-fraco-bom/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/d-legenda-fraco-bom/slide5.jpg"
+    ],
+    "publicar_em": "2026-12-18T19:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-18-e-inicios-reels",
+    "tipo": "CARROSSEL",
+    "estilo": "E1",
+    "legenda": "Eu tinha um Reels pronto e nenhum começo bom. Pedi 5 para a IA. 🎬\n\nO pedido (troque o que está entre colchetes):\n\"Tenho um Reels sobre [dicas de edição no celular]. Dê 5 inícios de até 8 palavras, cada um de um tipo: pergunta, erro comum, número, curiosidade e desafio. Não entregue a resposta no começo.\"\n\nO que o Claude devolveu quando testei:\n1. Você corta o vídeo antes de ver isso?\n2. O erro que deixa seu Reels amador.\n3. 3 cortes. Um vídeo bem melhor.\n4. Eu editava assim. Até descobrir isso.\n5. Só um corte muda tudo. Qual?\n\nO detalhe: peça tipos diferentes de começo. Se pedir só \"um início\", ela entrega o mais comum.\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual você usaria? Comenta o número. 👇\nManda para quem edita Reels.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #edicaodevideo #reels #criadordeconteudo #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/e-inicios-reels/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/e-inicios-reels/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/e-inicios-reels/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/e-inicios-reels/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-lab/e-inicios-reels/slide5.jpg"
+    ],
+    "publicar_em": "2026-12-18T21:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-18-stories-a",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-stories/a-1110-bastidor-jogo.jpg"
+    ],
+    "publicar_em": "2026-12-18T11:10:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-18-stories-b",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-stories/b-1410-pergunta-tarefa.jpg"
+    ],
+    "publicar_em": "2026-12-18T14:10:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-18-stories-c",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-18-stories/c-2040-chamada-inicios.jpg"
+    ],
+    "publicar_em": "2026-12-18T20:40:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-19-reapro-pedidos-edicao",
+    "tipo": "REELS",
+    "estilo": "REAPRO-E7",
+    "legenda": "Você edita Reels? Antes de abrir o editor, peça isto à IA.\n5 pedidos para colar no Claude, ChatGPT ou Gemini: briefing sem furo, cenas por frase, melhores trechos, roteiro enxuto e legenda pronta.\nTestei os pedidos com textos de exemplo; o resultado muda conforme o seu material.\nQual você testa primeiro? Comenta o número.\nManda para o seu editor.\n#edicaodevideo #reels #inteligenciaartificial #criadordeconteudo #socialmedia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-reapro/pedidos-edicao.mp4"
+    ],
+    "publicar_em": "2026-12-19T17:00:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-19-ranking-parte1-v2",
+    "tipo": "REELS",
+    "estilo": "E7",
+    "legenda": "PARTE 1: 8 ferramentas grátis de IA para quem edita vídeo e posts, em ordem de estrelas no GitHub 👇\n\nDo 8º ao 1º. Qual você testaria primeiro? A parte 2 já está no perfil.\n\nQuer o guia com as 13 ferramentas e o pedido pronto para colar em cada uma? Comenta FERRAMENTAS que eu te mando no direct.\n\nEstrelas lidas em 16/12/2026 (mudam todo dia). Remotion: grátis para quem trabalha sozinho ou em equipe de até 3 pessoas.\n\n#inteligenciaartificial #iabrasil #edicaodevideo #criadordeconteudo #ferramentasgratis #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/ranking-parte1-v2/reels.mp4"
+    ],
+    "publicar_em": "2026-12-19T20:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-19-a-calendario-semana",
+    "tipo": "CARROSSEL",
+    "estilo": "E3",
+    "legenda": "Cinco dias de posts. Um pedido só. 📅\n\nO pedido (troque o que está entre colchetes):\n\"Sou social media de uma [doceria]. Monte um calendário de 5 dias para o [Natal], com 1 ideia por dia, o formato (Reels, carrossel ou Stories) e uma frase de abertura de até 8 palavras. Não repita o formato em dois dias seguidos.\"\n\nO que o Claude devolveu quando testei:\nSeg · Reels: Quem escolhe o sabor da ceia?\nTer · Carrossel: 3 sobremesas que acabam primeiro\nQua · Stories: Enquete: pavê ou mousse?\nQui · Reels: O erro na encomenda de Natal\nSex · Carrossel: Última chamada para encomendar\n\nO detalhe: a regra \"não repita o formato\" evita a semana toda igual. O resultado muda conforme o seu negócio; revise antes de usar.\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual dia você trocaria? Comenta o dia. 👇\nManda para quem cuida das redes de uma loja.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #socialmedia #criadordeconteudo #planejamentodeconteudo #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/a-calendario-semana/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/a-calendario-semana/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/a-calendario-semana/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/a-calendario-semana/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/a-calendario-semana/slide5.jpg"
+    ],
+    "publicar_em": "2026-12-19T09:00:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-19-b-mensagem-clientes",
+    "tipo": "REELS",
+    "estilo": "E8",
+    "legenda": "Fim de ano. Mesma mensagem para todo cliente? 🎄\n\nO pedido (troque o que está entre colchetes):\n\"Sou dono de uma [barbearia]. Escreva 3 mensagens de fim de ano para WhatsApp: uma para cliente fiel, uma para quem não aparece há 3 meses e uma para quem veio só uma vez. Até 3 linhas cada, tom simpático, sem prometer desconto.\"\n\nO Claude devolveu 3 mensagens diferentes quando testei. Estão no vídeo.\n\nO detalhe: dividir os clientes em grupos deixa a mensagem mais pessoal. Troque o nome e ajuste o texto antes de enviar.\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual você mandaria primeiro? Comenta 1, 2 ou 3. 👇\nManda para quem tem um negócio.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #pequenasempresas #empreendedorismo #whatsappbusiness #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/b-mensagem-clientes/reels.mp4"
+    ],
+    "publicar_em": "2026-12-19T12:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-19-c-briefing-confuso",
+    "tipo": "REELS",
+    "estilo": "E5",
+    "legenda": "O cliente mandou isto: \"Quero tipo aquele vídeo de ontem, mas mais clean. Pode botar a música que eu gosto. Ah, e o logo maior, mas não muito. Pra sexta, se der.\" 😅\n\nO pedido:\n\"Transforme esta mensagem de cliente em uma lista de tarefas e uma lista de dúvidas que preciso perguntar antes de começar: [cole a mensagem].\"\n\nO Claude devolveu quando testei:\nTarefas: usar o vídeo de ontem como base; deixar o visual mais limpo; aumentar um pouco o logo; entregar até sexta.\nDúvidas: qual música? quanto maior o logo? o que tirar para ficar clean?\n\nO detalhe: pedir as dúvidas junto evita refazer o trabalho depois.\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nJá recebeu uma mensagem assim? Comenta SIM. 👇\nManda para quem edita para cliente.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #edicaodevideo #socialmedia #freelancer #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/c-briefing-confuso/reels.mp4"
+    ],
+    "publicar_em": "2026-12-19T15:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-19-d-descricao-produto",
+    "tipo": "REELS",
+    "estilo": "E4",
+    "legenda": "Mesma bolsa. Dois pedidos. Só um vende. 👜\n\nPedido fraco: \"Escreva a descrição de uma bolsa.\" Resposta típica: texto genérico, que serve para qualquer bolsa.\n\nPedido bom (troque o que está entre colchetes):\n\"Sou artesã. Escreva a descrição de uma [bolsa de crochê azul, 30 cm, feita à mão, pode lavar à mão]. Até 4 linhas, tom simpático, sem exagero. Termine chamando para o direct.\"\n\nO que o Claude devolveu quando testei o pedido bom:\n\"Bolsa de crochê azul, feita à mão, com 30 cm. Cabe celular, carteira e chaves. Dá para lavar à mão sem medo. Quer a sua? Chama no direct.\"\n\nO detalhe: quanto mais dado real do produto, menos texto genérico.\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual você postaria? Comenta FRACO ou BOM. 👇\nManda para quem vende pela internet.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #pequenasempresas #artesanato #vendasonline #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/d-descricao-produto/reels.mp4"
+    ],
+    "publicar_em": "2026-12-19T19:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-19-e-mitos-pedidos",
+    "tipo": "REELS",
+    "estilo": "E7",
+    "legenda": "3 frases sobre pedir à IA. Quantas são mito? 🤔\n\n1. \"Pedido longo sempre dá resposta melhor.\" Mito: pedido claro, com contexto e formato, ajuda; comprido e confuso atrapalha.\n2. \"Pedir o formato da resposta ajuda.\" Verdade: \"em 5 itens\", \"em 4 linhas\", \"em tabela\".\n3. \"A IA sempre avisa quando não sabe.\" Mito: ela pode errar com segurança. Confira nomes, datas e números.\n\nQual você acreditava? Comenta 1, 2 ou 3. 👇\nManda para quem usa IA no trabalho.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #claude #criadordeconteudo #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-lab/e-mitos-pedidos/reels.mp4"
+    ],
+    "publicar_em": "2026-12-19T21:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-19-equipe-de-ias",
+    "tipo": "REELS",
+    "estilo": "E1",
+    "legenda": "Eu não edito mais esse perfil sozinho. Tenho uma equipe… e ninguém ali é gente. 🤖\n\nSão várias IAs, cada uma com uma função: o Espião vê o que está bombando, o Roteirista escreve, o Revisor confere os erros e o Publicador posta. Eu só aprovo. Isso se chama multiagentes.\n\nQuem edita vídeo e posts já pode usar isso.\n\nQual tarefa sua você passaria para uma IA? Conta nos comentários. 👇\nManda para quem edita vídeo e posts.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #agentesdeia #edicaodevideo #socialmedia #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-equipe-de-ias/reels.mp4"
+    ],
+    "publicar_em": "2026-12-19T18:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-19-stories-a",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-stories/a-1110-chamada-mensagem-clientes.jpg"
+    ],
+    "publicar_em": "2026-12-19T11:10:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-19-stories-b",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-stories/b-1410-enquete-legenda.jpg"
+    ],
+    "publicar_em": "2026-12-19T14:10:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-19-stories-c",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-19-stories/c-2040-mito-pedido-longo.jpg"
+    ],
+    "publicar_em": "2026-12-19T20:40:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-20-reapro-melhorar-reel",
+    "tipo": "REELS",
+    "estilo": "REAPRO-E7",
+    "legenda": "Vai postar outro Reel? 5 pedidos para colar na IA sobre o último. 🎬\n\nContagem do 5º ao 1º. Testei com um roteiro de exemplo; o resultado muda com o seu texto.\n5º Gancho novo · 4º Texto da capa · 3º Onde cortar · 2º Legenda com pergunta · 1º Reel parecido\n\nQual você testa primeiro? Comenta 1, 2, 3, 4 ou 5. 👇\nManda para quem posta Reels.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #claude #criadordeconteudo #ediçãodevideo",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-reapro/melhorar-reel/reels.mp4"
+    ],
+    "publicar_em": "2026-12-20T17:00:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-20-a-roteiro-reels",
+    "tipo": "CARROSSEL",
+    "estilo": "E1",
+    "legenda": "Escrevi duas linhas. Voltou um Reels de 30 segundos no papel. 🎬\n\nO pedido (troque o que está entre colchetes):\n\"Sou [confeiteira]. Escreva um roteiro de Reels de 30 segundos com 3 cenas. Para cada cena: o que aparece, o que eu falo e o texto na tela. Gancho nos 2 primeiros segundos.\"\n\nTestei no Claude e as 3 cenas estão nos slides.\n\nO detalhe: a IA escreve o rascunho. O que você filma e o jeito de falar continuam sendo seus.\n\nFunciona no ChatGPT, Gemini, Claude e Meta AI.\n\nQual cena você filmaria primeiro? Comenta 1, 2 ou 3. 👇\nManda para quem faz Reels.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #criadordeconteudo #reels #ianodiaadia #edicaodevideo",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-lab/a-roteiro-reels/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-lab/a-roteiro-reels/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-lab/a-roteiro-reels/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-lab/a-roteiro-reels/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-lab/a-roteiro-reels/slide5.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-lab/a-roteiro-reels/slide6.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-lab/a-roteiro-reels/slide7.jpg"
+    ],
+    "publicar_em": "2026-12-20T09:00:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-20-b-cortes-transcricao",
+    "tipo": "REELS",
+    "estilo": "E5",
+    "legenda": "Gravei 3 minutos. Quais 20 segundos valem? ✂️\n\nO pedido (cole a transcrição no lugar de [ ]):\n\"Esta é a transcrição de um vídeo, com os tempos. Escolha os 3 melhores trechos de 20 a 30 segundos para Reels. Diga início e fim de cada um e escreva um título de até 6 palavras. [cole a transcrição]\"\n\nTestei no Claude com uma transcrição de exemplo. O resultado muda com o seu texto.\n\nO detalhe: a IA lê o texto, não vê o vídeo. Confira os tempos na linha do tempo antes de cortar.\n\nVocê cortaria assim? Conta nos comentários. 👇\nManda para o amigo editor.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #claude #criadordeconteudo #ianodiaadia #edicaodevideo",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-lab/b-cortes-transcricao/reels.mp4"
+    ],
+    "publicar_em": "2026-12-20T12:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-20-c-um-post-tres-redes",
+    "tipo": "REELS",
+    "estilo": "E2",
+    "legenda": "Um post. Três redes. Três jeitos de falar. 📲\n\nO pedido (troque o que está entre [ ]):\n\"Tenho este post: [Lancei a coleção de velas de Natal]. Reescreva para 3 redes: Instagram (até 3 linhas, emoji leve), LinkedIn (tom profissional, 4 linhas) e X (até 240 caracteres).\"\n\nTestei no Claude e as 3 versões estão no vídeo.\n\nO detalhe: revise antes de postar. Nome, preço e prazo são seus.\n\nQual versão você postaria? Conta nos comentários. 👇\nManda para quem posta em várias redes.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #claude #criadordeconteudo #ianodiaadia #socialmedia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-lab/c-um-post-tres-redes/reels.mp4"
+    ],
+    "publicar_em": "2026-12-20T15:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-20-d-especialidade-ias",
+    "tipo": "REELS",
+    "estilo": "E7",
+    "legenda": "Eu usava uma IA para tudo. Era o erro. 🎯\n\nSegundo comparações de 2026, cada IA tem a sua especialidade:\nClaude: texto e código\nChatGPT: pesquisa longa e imagem\nGemini: imagem e arquivos grandes\nElevenLabs: voz\nVeo (Google): vídeo\n\nIsso muda rápido e varia entre as comparações. Teste com o seu trabalho.\n\nQual dessas você ainda não usa? Conta nos comentários. 👇\nManda para um colega que edita.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #claude #criadordeconteudo #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-lab/d-especialidade-ias/reels.mp4"
+    ],
+    "publicar_em": "2026-12-20T19:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-20-e-anotacoes-reuniao",
+    "tipo": "REELS",
+    "estilo": "E8",
+    "legenda": "Saí da reunião com isto. E agora? 📝\n\nO pedido (cole as anotações no lugar de [ ]):\n\"Estas são as anotações da conversa com um cliente: [cole aqui]. Organize em: o que ficou combinado, quem faz o quê e o que ainda preciso perguntar.\"\n\nTestei no Claude com anotações de exemplo. A IA apontou o que as anotações não diziam, como o prazo do dia 10.\n\nConfira tudo com o cliente antes de agir.\n\nJá saiu de reunião sem saber o próximo passo? Conta nos comentários. 👇\nManda para quem atende cliente.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #claude #criadordeconteudo #ianodiaadia #pequenasempresas",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-lab/e-anotacoes-reuniao/reels.mp4"
+    ],
+    "publicar_em": "2026-12-20T21:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-21-premiere-estica",
+    "tipo": "REELS",
+    "estilo": "E7",
+    "legenda": "Faltou 1 segundo de vídeo? O Premiere agora ajuda com IA. 🎬\n\n3 recursos para quem já edita:\n1️⃣ Extensão generativa: estica o clipe em até 2 segundos\n2️⃣ Máscara de objeto: clica e a IA recorta e acompanha\n3️⃣ Busca no vídeo: escreva o que procura e ache o trecho\n\nQual dessas você já usaria? Conta aqui embaixo 👇\nManda para quem edita vídeo.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#premierepro #edicaodevideo #inteligenciaartificial #iabrasil #editordevideo #reels",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-21-premiere-estica/reels.mp4"
+    ],
+    "publicar_em": "2026-12-21T12:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-20-ranking-parte3",
+    "tipo": "REELS",
+    "estilo": "E7",
+    "legenda": "PARTE 3: mais 6 ferramentas grátis de IA para quem edita vídeo e posts, em ordem de estrelas no GitHub 👇\n\n6º Auto-Editor: corta os silêncios do vídeo\n5º MoviePy: edita vídeo com código\n4º CosyVoice: cria voz a partir de texto\n3º rembg: tira o fundo de imagens\n2º WhisperX: legenda palavra por palavra\n1º ... só vendo o vídeo até o fim\n\nQual você testaria primeiro? Comenta EXTRAS que eu te mando o guia com o pedido pronto para cada uma.\nManda para o seu editor. As partes 1 e 2 estão no perfil.\n\n(Estrelas lidas em 20/12/2026; mudam todo dia.)\n\n#inteligenciaartificial #iabrasil #edicaodevideo #criadordeconteudo #ferramentasgratis #ianodiaadia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-ranking-parte3/reels.mp4"
+    ],
+    "publicar_em": "2026-12-20T20:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-20-stories-a",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-stories/a-1110-chamada-cortes-transcricao.jpg"
+    ],
+    "publicar_em": "2026-12-20T11:10:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-20-stories-b",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-stories/b-1410-pergunta-tarefa-edicao.jpg"
+    ],
+    "publicar_em": "2026-12-20T14:10:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-20-stories-c",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-20-stories/c-2040-chamada-ranking-parte3.jpg"
+    ],
+    "publicar_em": "2026-12-20T20:40:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-21-reapro-pedidos-cliente",
+    "tipo": "REELS",
+    "estilo": "REAPRO-E7",
+    "legenda": "Vai entregar post para cliente? 5 pedidos para colar na IA antes. 📋\n\nContagem do 5º ao 1º. São sugestões de pedido; o resultado muda com o seu texto.\n5º Erros no texto · 4º Texto da arte · 3º Dúvida do cliente · 2º Hashtags certas · 1º Respostas prontas\n\nQual você testa primeiro? Comenta 1, 2, 3, 4 ou 5. 👇\nManda para quem faz post para cliente.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #claude #socialmedia #criadordeconteudo",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-21-reapro/pedidos-cliente/reels.mp4"
+    ],
+    "publicar_em": "2026-12-21T17:00:00-03:00",
+    "status": "aprovado"
+  }
 ]
