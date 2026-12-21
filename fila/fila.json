@@ -889,5 +889,16 @@
     ],
     "publicar_em": "2026-12-21T20:40:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2026-12-21-reapro-pedidos-edicao",
+    "tipo": "REELS",
+    "estilo": "REAPRO-E7",
+    "legenda": "Vídeo bruto na timeline? 5 pedidos para colar na IA antes de cortar. ✂️\n\nContagem do 5º ao 1º. São sugestões de pedido; o resultado muda com a sua transcrição.\n5º Frases repetidas · 4º Primeira frase · 3º Frase da capa · 2º Título e descrição · 1º Ordem dos cortes\n\nQual você testa primeiro? Comenta 1, 2, 3, 4 ou 5. 👇\nManda para o seu editor.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #claude #ediçãodevideo #criadordeconteudo",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-21-reapro/pedidos-edicao/reels.mp4"
+    ],
+    "publicar_em": "2026-12-21T18:30:00-03:00",
+    "status": "aprovado"
   }
 ]
