@@ -773,5 +773,66 @@
     ],
     "publicar_em": "2026-12-21T17:00:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2026-12-22-a-legenda-padaria",
+    "tipo": "CARROSSEL",
+    "estilo": "E4",
+    "legenda": "Pedi uma legenda para a padaria. Veio igual a de todo mundo. 🥖\n\nAí troquei só o pedido. Veja a diferença nos slides.\n\nO pedido que funcionou (troque o que está entre [ ]):\n\"Escreva uma legenda de Instagram para [Padaria da Rita]. Novidade: [pão de queijo quentinho]. Quando: [todo dia às 16h]. Tom simpático, até 3 linhas, no máximo 2 emojis. Termine com uma pergunta.\"\n\nTestei no Claude e as duas respostas estão aqui, sem edição.\n\nO detalhe: revise antes de postar. Preço e horário são seus.\n\nQual das duas você postaria? Conta nos comentários. 👇\nManda para quem faz post para cliente.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #claude #criadordeconteudo #ianodiaadia #socialmedia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-22-lab/a-legenda-padaria/slide1.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-22-lab/a-legenda-padaria/slide2.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-22-lab/a-legenda-padaria/slide3.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-22-lab/a-legenda-padaria/slide4.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-22-lab/a-legenda-padaria/slide5.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-22-lab/a-legenda-padaria/slide6.jpg",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-22-lab/a-legenda-padaria/slide7.jpg"
+    ],
+    "publicar_em": "2026-12-22T09:00:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-22-b-feedback-cliente",
+    "tipo": "REELS",
+    "estilo": "E1",
+    "legenda": "O cliente mandou só isto: \"Tá sem energia.\" 😅\n\nPedi ajuda à IA para traduzir. Testei no Claude e a resposta está no vídeo, sem edição.\n\nO pedido (troque o que está entre [ ]):\n\"Cliente de vídeo disse: [cole a frase do cliente]. Traduza em 3 mudanças concretas de edição que eu possa testar.\"\n\nO detalhe: peça também uma pergunta para fazer ao cliente. \"Energia\" pode ser ritmo ou cor.\n\nQual feedback de cliente você nunca entendeu? Conta nos comentários. 👇\nManda para quem edita para cliente.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #claude #criadordeconteudo #ianodiaadia #socialmedia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-22-lab/b-feedback-cliente/reels.mp4"
+    ],
+    "publicar_em": "2026-12-22T12:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-22-c-mito-tom",
+    "tipo": "REELS",
+    "estilo": "E7",
+    "legenda": "Mito ou verdade: toda legenda da IA tem o mesmo tom? 🤔\n\nVerdade, se você não mostrar como você escreve. Com 3 frases suas no pedido, o tom muda. Testei no Claude e o resultado está no vídeo, sem edição.\n\nO pedido (troque o que está entre [ ]):\n\"Escreva uma legenda no meu jeito sobre [assunto]. Meus textos: [frase 1] / [frase 2] / [frase 3].\"\n\nO detalhe: revise. A IA copia o tom, não conhece a sua vida.\n\nTeste com 3 frases suas e conta aqui como ficou. 👇\nManda para quem escreve legenda.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #claude #criadordeconteudo #ianodiaadia #socialmedia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-22-lab/c-mito-tom/reels.mp4"
+    ],
+    "publicar_em": "2026-12-22T15:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-22-d-ranking-5-tarefas",
+    "tipo": "REELS",
+    "estilo": "E3",
+    "legenda": "Cinco tarefas chatas que a IA faz por quem cria conteúdo. Só uma vale ouro. 🏆\n\n5. Transformar o pedido do cliente numa lista\n4. Adaptar uma legenda para três redes\n3. Achar erro de português antes de postar\n2. Tirar os melhores trechos de uma transcrição\n1. Planejar a semana inteira de posts (veja no vídeo)\n\nRevise sempre antes de publicar: o que sai é rascunho.\n\nQual você passaria para a IA primeiro? Conta nos comentários. 👇\nManda para quem faz post todo dia.\n\nAmanhã tem outro ranking. Siga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #chatgpt #claude #criadordeconteudo #ianodiaadia #socialmedia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-22-lab/d-ranking-5-tarefas/reels.mp4"
+    ],
+    "publicar_em": "2026-12-22T19:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-22-e-aviso-natal",
+    "tipo": "REELS",
+    "estilo": "E8",
+    "legenda": "A mesma pergunta, 30 vezes por dia: \"Abre no Natal?\" 🎄\n\nDá para avisar antes. Testei no Claude e o aviso pronto está no vídeo, sem edição. Os horários são de exemplo.\n\nO pedido (troque o que está entre [ ]):\n\"Sou dono(a) de [tipo de loja]. Escreva um aviso curto para WhatsApp com estes horários: [datas e horas].\"\n\nPeça mais 2 versões: status e vitrine.\n\nO detalhe: confira as datas. Quem confirma é você, não a IA.\n\nSua loja já avisou o horário de fim de ano? Conta nos comentários. 👇\nManda para quem tem loja.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #claude #pequenaempresa #empreendedorismo #ianodiaadia #natal",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-22-lab/e-aviso-natal/reels.mp4"
+    ],
+    "publicar_em": "2026-12-22T21:30:00-03:00",
+    "status": "aprovado"
   }
 ]
