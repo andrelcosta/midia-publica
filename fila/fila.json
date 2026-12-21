@@ -856,5 +856,38 @@
     ],
     "publicar_em": "2026-12-21T15:45:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2026-12-21-stories-a",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-21-stories/a-1110-bastidor-fila-noite.jpg"
+    ],
+    "publicar_em": "2026-12-21T11:10:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-21-stories-b",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-21-stories/b-1410-enquete-capcut-canva.jpg"
+    ],
+    "publicar_em": "2026-12-21T14:10:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-21-stories-c",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-21-stories/c-2040-mito-ia-editar.jpg"
+    ],
+    "publicar_em": "2026-12-21T20:40:00-03:00",
+    "status": "aprovado"
   }
 ]
