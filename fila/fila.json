@@ -834,5 +834,27 @@
     ],
     "publicar_em": "2026-12-22T21:30:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2026-12-21-jogo3d-parte1",
+    "tipo": "REELS",
+    "estilo": "E7",
+    "legenda": "O Claude faz jogo 3D. Mas fica bem melhor com estas 5 peças grátis. 🎮\n\nParte 1 de 2, do 5º ao 1º: Recast, Voxel Tools, Effekseer, Terrain3D e Jolt Physics. Peça aqui é uma ferramenta pronta de código aberto, que você encaixa no jogo.\n\nA parte 2 já está no perfil. Manda para quem quer fazer um jogo. 👇\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #claude #gamedev #jogos3d #ferramentasgratis",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-21-jogo3d/parte1/reels.mp4"
+    ],
+    "publicar_em": "2026-12-21T15:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-21-jogo3d-parte2",
+    "tipo": "REELS",
+    "estilo": "E7",
+    "legenda": "Seu jogo 3D está feio? Faltam estas 5 peças grátis. 🎨\n\nParte 2 de 2, do 5º ao 1º: FastNoise, Meshoptimizer, Ozz Animation, Material Maker e Wicked Engine. Com a parte 1, são 10 ferramentas de código aberto.\n\nManda para quem quer fazer um jogo. 👇\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #claude #gamedev #jogos3d #ferramentasgratis",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-21-jogo3d/parte2/reels.mp4"
+    ],
+    "publicar_em": "2026-12-21T15:45:00-03:00",
+    "status": "aprovado"
   }
 ]
