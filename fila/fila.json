@@ -977,5 +977,16 @@
     ],
     "publicar_em": "2026-12-22T17:00:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2026-12-22-7-ferramentas-github",
+    "tipo": "REELS",
+    "estilo": "RANKING",
+    "legenda": "Quanto tempo você perde por semana repetindo as mesmas tarefas de edição e de postagem? ⏱️\n\n7 ferramentas grátis do GitHub, do 7º ao 1º, para cortar esse trabalho: Pipecat, Postiz, crewAI, AnythingLLM, Cline, Browser Use e Firecrawl. Todas grátis para instalar; Postiz, Browser Use e Firecrawl também têm versão paga na nuvem. Estrelas do GitHub em 22/12/2026.\n\nQual você testa primeiro? Comenta aí 👇\nManda para quem edita vídeo e posta todo dia. Siga @andre_costa.ia.\n\n#ferramentasgratis #github #automacao #inteligenciaartificial #iabrasil #criadordeconteudo #edicaodevideo",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-22-7-ferramentas/reels.mp4"
+    ],
+    "publicar_em": "2026-12-22T19:30:00-03:00",
+    "status": "aprovado"
   }
 ]
