@@ -966,5 +966,16 @@
     ],
     "publicar_em": "2026-12-22T20:40:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2026-12-22-reapro-pedidos-jogo",
+    "tipo": "REELS",
+    "estilo": "REAPRO-E7",
+    "legenda": "O Claude faz jogo 3D. Mas só se você pedir assim. 🎮\n\nDo 5º ao 1º: 5 pedidos para colar no Claude e criar seu jogo, da ideia até corrigir erro. São sugestões para testar.\n\nQual você pede primeiro? Comenta de 1 a 5 👇\nManda para quem quer fazer um jogo. Siga @andre_costa.ia.\n\n#gamedev #jogos3d #claude #inteligenciaartificial #iabrasil #criadordeconteudo",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-22-reapro/pedidos-jogo/reels.mp4"
+    ],
+    "publicar_em": "2026-12-22T17:00:00-03:00",
+    "status": "aprovado"
   }
 ]
