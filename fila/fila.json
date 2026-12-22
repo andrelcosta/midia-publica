@@ -900,5 +900,27 @@
     ],
     "publicar_em": "2026-12-21T18:30:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2026-12-23-empresas-agentes",
+    "tipo": "REELS",
+    "estilo": "E7",
+    "legenda": "Um plano só, dez funcionários 👇\nVocê não precisa pagar uma IA para cada coisa. Dá para criar estes 10 agentes dentro da IA que você já usa (ChatGPT, Gemini ou Claude), até no plano grátis:\n\n10. Atendente: responde seus clientes\n9. Financeiro: organiza contas a pagar e a receber\n8. Vendedor: monta orçamento e proposta\n7. Marketing: faz os posts da semana\n6. RH: analisa currículos e prepara a entrevista\n5. Secretário: organiza a agenda\n4. E-mail: resume a caixa e escreve respostas\n3. Leitor de contratos: explica antes de você assinar\n2. Pesquisador: compara a concorrência\n1. Gerente: junta os números e diz o que fazer na semana\n\nComenta EMPRESA que eu te mando o PDF com as instruções prontas de cada agente 👇\nSalva para usar depois e segue @andre_costa.ia.\n\n#inteligenciaartificial #chatgpt #gemini #claude #empreendedorismo #pequenasempresas #agentesdeia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-empresas/agentes/reels.mp4"
+    ],
+    "publicar_em": "2026-12-23T12:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-23-empresas-ferramentas",
+    "tipo": "REELS",
+    "estilo": "E7",
+    "legenda": "10 ferramentas grátis que todo empresário precisa conhecer 👇\n\n10. Busca CEP (Correios): acha qualquer endereço\n9. Consulta CNPJ (Receita Federal): veja se a empresa está ativa e quem são os sócios\n8. Registrato (Banco Central): empréstimos, contas e chaves Pix no nome da empresa\n7. Assinatura gov.br: assina documentos pelo celular\n6. Emissor Nacional de NFS-e: nota fiscal de serviço grátis\n5. Perfil da Empresa no Google: apareça no Google Maps\n4. WhatsApp Business: respostas prontas e mensagem de ausência\n3. RD Station CRM: organiza clientes e vendas (plano grátis)\n2. Empresaqui: acha empresas por ramo e cidade (20 pesquisas grátis)\n1. Econodata: lista de empresas por ramo e cidade, com endereço (busca grátis)\n\nConferido em dezembro de 2026. Algumas pedem conta gov.br prata ou ouro.\nQual você não conhecia? Comenta aqui 👇\nSalva para usar depois e segue @andre_costa.ia.\n\n#empreendedorismo #mei #pequenasempresas #ferramentasgratis #vendas #gestao",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-empresas/ferramentas/reels.mp4"
+    ],
+    "publicar_em": "2026-12-23T19:30:00-03:00",
+    "status": "aprovado"
   }
 ]
