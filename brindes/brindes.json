@@ -27,6 +27,13 @@
   "ativo": true
  },
  {
+  "palavra": "EMPRESA",
+  "titulo": "PDF com 10 agentes de IA grátis para empresas",
+  "mensagem": "Oi! Obrigado por comentar. Aqui está o PDF com os 10 agentes de IA que você cria de graça no ChatGPT, Gemini ou Claude, com as instruções prontas para colar. Se testar algum, me conta!\n\n{link}",
+  "link": "https://n8n-termometro.duckdns.org/webhook/material?f=10-agentes-empresa",
+  "ativo": true
+ },
+ {
   "palavra": "NOITE",
   "titulo": "\"A noite completa\"",
   "mensagem": "Oi! Obrigado por comentar. Aqui está \"A noite completa\", o pedido inteiro, com a última frase que é o segredo. É só copiar, colar na sua IA e trocar o que está entre colchetes. Se der certo, me conta!\n\n{link}",
