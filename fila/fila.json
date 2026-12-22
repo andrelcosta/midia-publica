@@ -922,5 +922,16 @@
     ],
     "publicar_em": "2026-12-23T19:30:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2026-12-23-jogo3d-parte3",
+    "tipo": "REELS",
+    "estilo": "E7",
+    "legenda": "O jogo que o Claude fez estava perfeito... e mudo. 🔊\n\nParte 3, do 5º ao 1º: jsfxr, Steam Audio, miniaudio, LMMS e Tone.js. Todas grátis e de código aberto, para dar som ao seu jogo.\n\nQual você testa primeiro? Comenta de 1 a 5 👇\n\nManda para quem quer fazer um jogo. Siga @andre_costa.ia para IA explicada de um jeito simples.\n\n#gamedev #jogos3d #ferramentasgratis #inteligenciaartificial #iabrasil #claude",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-22-jogo3d/parte3/reels.mp4"
+    ],
+    "publicar_em": "2026-12-23T15:30:00-03:00",
+    "status": "aprovado"
   }
 ]
