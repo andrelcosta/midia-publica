@@ -1,0 +1,17 @@
+[
+  {
+    "id": "2026-12-23-carrossel-loop-teste",
+    "tipo": "CARROSSEL",
+    "estilo": "ranking-loop",
+    "legenda": "Pare de fazer tudo na mão.\n\n3 ferramentas de código aberto que trabalham no seu lugar:\n\n3. Cline: uma IA que escreve e corrige código dentro do VS Code.\n2. Browser Use: a IA abre o navegador e faz a tarefa no seu lugar.\n1. Firecrawl: lê qualquer site e entrega os dados prontos para a IA.\n\nCódigo aberto é grátis para instalar. Algumas têm nuvem paga, que é opcional.\n\nQual dessas você testaria primeiro? Comenta 1, 2 ou 3. 👇\nSalva o post para testar depois.\n\n#inteligenciaartificial #iabrasil #github #automacao #produtividade #ferramentasgratis #ia #tecnologia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-carrossel-loop/slide1.mp4",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-carrossel-loop/slide2.mp4",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-carrossel-loop/slide3.mp4",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-carrossel-loop/slide4.mp4",
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-carrossel-loop/slide5.png"
+    ],
+    "publicar_em": "2026-12-22T20:00:00-03:00",
+    "status": "aguardando"
+  }
+]
