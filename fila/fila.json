@@ -1005,5 +1005,16 @@
   ],
   "publicar_em": "2026-12-23T09:00:00-03:00",
   "status": "aguardando"
+ },
+ {
+  "id": "2026-12-23-claude-5-6",
+  "tipo": "REELS",
+  "estilo": "RANKING",
+  "legenda": "Ficou de graça e quase ninguém viu 👀\n\nO Claude que você usa de graça ficou mais inteligente. Chegaram o Sonnet 5.6 e o Opus 5.6 (o Sonnet 5.6 agora é o padrão no plano grátis; o Opus 5.6 é nos planos pagos).\n\n3️⃣ Acha erro em documento: 94% dos erros escondidos numa auditoria de 540 páginas (o anterior achou 65%)\n2️⃣ Mexe em slides sem errar: 1.048 edições, nenhum erro (o anterior errou 44)\n1️⃣ Cria modelos 3D (3D Builds) para construir ou imprimir\n\nQual você vai testar primeiro? Comenta 1, 2 ou 3 👇\n\nFonte: anthropic.com, 21/12/2026 (testes da própria Anthropic).\nManda para quem usa IA no trabalho. Siga @andre_costa.ia.\n\n#claude #inteligenciaartificial #iabrasil #novidades #chatgpt #criadordeconteudo",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-claude-5-6/reels.mp4"
+  ],
+  "publicar_em": "2026-12-23T10:30:00-03:00",
+  "status": "aprovado"
  }
 ]
