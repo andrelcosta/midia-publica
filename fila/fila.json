@@ -1043,5 +1043,16 @@
     ],
     "publicar_em": "2026-12-23T17:00:00-03:00",
     "status": "pendente"
+  },
+  {
+    "id": "2026-12-24-desenho-vira-jogo",
+    "tipo": "REELS",
+    "estilo": "NOVIDADE",
+    "legenda": "Você tem uma ideia de jogo que nunca saiu do papel? 🎮\n\nO Google Labs lançou o Pillowfort: você manda um desenho (ou só descreve a ideia) e ele cria um jogo 2D ou 3D que roda no navegador. Dá para pausar, rabiscar em cima e pedir ajuste.\n\n⚠️ No Brasil ainda é lista de espera, e só para maiores de 18 anos. Grátis por enquanto, com limite semanal.\n(As imagens do vídeo são ilustrações de exemplo, feitas por mim com IA.)\n\nSe você pudesse desenhar um jogo agora, qual seria? Conta aqui nos comentários! 👇\n\n#ia #inteligenciaartificial #google #games #gamedev",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-24-desenho-vira-jogo/reels.mp4"
+    ],
+    "publicar_em": "2026-12-24T12:30:00-03:00",
+    "status": "aprovado"
   }
 ]
