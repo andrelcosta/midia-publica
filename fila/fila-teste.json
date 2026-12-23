@@ -1,17 +1,34 @@
 [
-  {
-    "id": "2026-12-23-carrossel-loop-teste",
-    "tipo": "CARROSSEL",
-    "estilo": "ranking-loop",
-    "legenda": "Pare de fazer tudo na mão.\n\n3 ferramentas de código aberto que trabalham no seu lugar:\n\n3. Cline: uma IA que escreve e corrige código dentro do VS Code.\n2. Browser Use: a IA abre o navegador e faz a tarefa no seu lugar.\n1. Firecrawl: lê qualquer site e entrega os dados prontos para a IA.\n\nCódigo aberto é grátis para instalar. Algumas têm nuvem paga, que é opcional.\n\nQual dessas você testaria primeiro? Comenta 1, 2 ou 3. 👇\nSalva o post para testar depois.\n\n#inteligenciaartificial #iabrasil #github #automacao #produtividade #ferramentasgratis #ia #tecnologia",
-    "links": [
-      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-carrossel-loop/slide1.mp4",
-      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-carrossel-loop/slide2.mp4",
-      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-carrossel-loop/slide3.mp4",
-      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-carrossel-loop/slide4.mp4",
-      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-carrossel-loop/slide5.png"
-    ],
-    "publicar_em": "2026-12-22T20:00:00-03:00",
-    "status": "aprovado"
-  }
+ {
+  "id": "2026-12-23-carrossel-loop-teste",
+  "tipo": "CARROSSEL",
+  "estilo": "ranking-loop",
+  "legenda": "Pare de fazer tudo na mão.\n\n3 ferramentas de código aberto que trabalham no seu lugar:\n\n3. Cline: uma IA que escreve e corrige código dentro do VS Code.\n2. Browser Use: a IA abre o navegador e faz a tarefa no seu lugar.\n1. Firecrawl: lê qualquer site e entrega os dados prontos para a IA.\n\nCódigo aberto é grátis para instalar. Algumas têm nuvem paga, que é opcional.\n\nQual dessas você testaria primeiro? Comenta 1, 2 ou 3. 👇\nSalva o post para testar depois.\n\n#inteligenciaartificial #iabrasil #github #automacao #produtividade #ferramentasgratis #ia #tecnologia",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-carrossel-loop/slide1.mp4",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-carrossel-loop/slide2.mp4",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-carrossel-loop/slide3.mp4",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-carrossel-loop/slide4.mp4",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-carrossel-loop/slide5.png"
+  ],
+  "publicar_em": "2026-12-22T20:00:00-03:00",
+  "status": "aprovado"
+ },
+ {
+  "id": "2026-12-23-a-novidades-semana",
+  "tipo": "CARROSSEL",
+  "estilo": "ranking-loop",
+  "legenda": "Trocar 1 número na animação e renderizar tudo de novo? 😅\n\n5 novidades do Claude desta semana, do 5º ao 1º (changelog oficial, claude.com/changelog, conferido em 22/12/2026):\n5. Envia e busca arquivos nos seus apps conectados\n4. Login salvo nas tarefas de navegador (beta)\n3. Ditado em outros apps do computador (beta)\n2. Tradução em voz alta ao vivo (beta)\n1. Claude Motion: anima gráficos, texto e imagens e muda qualquer palavra, número ou tempo (planos Team e Enterprise)\n\nQual você testa primeiro? Comenta 1, 2, 3, 4 ou 5 👇\nManda para quem edita e cria conteúdo.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #claude #novidadesia #motiongraphics #criadordeconteudo #edicaodevideo\n",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-lab/a-novidades-semana/slide1.jpg",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-lab/a-novidades-semana/slide2.mp4",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-lab/a-novidades-semana/slide3.mp4",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-lab/a-novidades-semana/slide4.mp4",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-lab/a-novidades-semana/slide5.mp4",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-lab/a-novidades-semana/slide6.mp4",
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-lab/a-novidades-semana/slide7.jpg"
+  ],
+  "publicar_em": "2026-12-23T09:00:00-03:00",
+  "status": "aguardando"
+ }
 ]

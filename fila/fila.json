@@ -990,23 +990,6 @@
   "status": "aprovado"
  },
  {
-  "id": "2026-12-23-a-novidades-semana",
-  "tipo": "CARROSSEL",
-  "estilo": "E6-RANKING",
-  "legenda": "Trocar 1 número na animação e renderizar tudo de novo? 😅\n\n5 novidades do Claude desta semana, do 5º ao 1º (changelog oficial, claude.com/changelog, conferido em 22/12/2026):\n5. Envia e busca arquivos nos seus apps conectados\n4. Login salvo nas tarefas de navegador (beta)\n3. Ditado em outros apps do computador (beta)\n2. Tradução em voz alta ao vivo (beta)\n1. Claude Motion: anima gráficos, texto e imagens e muda qualquer palavra, número ou tempo (planos Team e Enterprise)\n\nQual você testa primeiro? Comenta 1, 2, 3, 4 ou 5 👇\nManda para quem edita e cria conteúdo.\n\nSiga @andre_costa.ia para IA explicada de um jeito simples.\n\n#inteligenciaartificial #iabrasil #claude #novidadesia #motiongraphics #criadordeconteudo #edicaodevideo\n",
-  "links": [
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-lab/a-novidades-semana/slide1.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-lab/a-novidades-semana/slide2.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-lab/a-novidades-semana/slide3.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-lab/a-novidades-semana/slide4.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-lab/a-novidades-semana/slide5.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-lab/a-novidades-semana/slide6.jpg",
-   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-lab/a-novidades-semana/slide7.jpg"
-  ],
-  "publicar_em": "2026-12-23T09:00:00-03:00",
-  "status": "aguardando"
- },
- {
   "id": "2026-12-23-claude-5-6",
   "tipo": "REELS",
   "estilo": "RANKING",
