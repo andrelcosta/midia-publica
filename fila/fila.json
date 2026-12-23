@@ -999,5 +999,38 @@
   ],
   "publicar_em": "2026-12-23T10:30:00-03:00",
   "status": "aprovado"
+ },
+ {
+  "id": "2026-12-23-stories-a",
+  "tipo": "STORY",
+  "estilo": "STORY",
+  "legenda": "",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-stories/a-1110-mito-claude-gratis.jpg"
+  ],
+  "publicar_em": "2026-12-23T11:10:00-03:00",
+  "status": "aprovado"
+ },
+ {
+  "id": "2026-12-23-stories-b",
+  "tipo": "STORY",
+  "estilo": "STORY",
+  "legenda": "",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-stories/b-1410-enquete-ia-ideia-ou-execucao.jpg"
+  ],
+  "publicar_em": "2026-12-23T14:10:00-03:00",
+  "status": "aprovado"
+ },
+ {
+  "id": "2026-12-23-stories-c",
+  "tipo": "STORY",
+  "estilo": "STORY",
+  "legenda": "",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-23-stories/c-2040-pergunta-ferramentas-empresarios.jpg"
+  ],
+  "publicar_em": "2026-12-23T20:40:00-03:00",
+  "status": "aprovado"
  }
 ]
