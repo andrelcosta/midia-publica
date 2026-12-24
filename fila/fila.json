@@ -1126,5 +1126,16 @@
   ],
   "publicar_em": "2026-12-24T17:00:00-03:00",
   "status": "pendente"
+ },
+ {
+  "id": "2026-12-24-reel-feliz-natal",
+  "tipo": "REELS",
+  "estilo": "NATAL",
+  "legenda": "Feliz Natal! 🎄 E obrigado por cada visualização.\n\nPara não mandar a mesma mensagem de todo mundo, copie e cole numa IA:\n\"Escreva uma mensagem curta para minha mãe, citando uma lembrança nossa: ____\"\n\nPara a foto: \"Coloque um cenário de Natal e mantenha meu rosto igual.\"\n\nComenta FELIZ NATAL 👇 e segue o perfil.\n\n#natal #feliznatal #inteligenciaartificial #ia #dicasdeia\n\nFotos (CC BY 2.0): amanderson2, Mikey, Stephan Kiessling, Michael Bentley, Ty Nigh, Daniel Novta, asteegabo, Forsaken Fotos, guido1515",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-24-reel-feliz-natal/reels.mp4"
+  ],
+  "publicar_em": "2026-12-24T15:55:00-03:00",
+  "status": "aprovado"
  }
 ]
