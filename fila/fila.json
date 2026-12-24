@@ -1082,5 +1082,38 @@
   ],
   "publicar_em": "2026-12-24T15:30:00-03:00",
   "status": "pendente"
+ },
+ {
+  "id": "2026-12-24-stories-a",
+  "tipo": "STORY",
+  "estilo": "STORY",
+  "legenda": "",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-24-stories/a-1110-chamada-desenho.jpg"
+  ],
+  "publicar_em": "2026-12-24T11:10:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "2026-12-24-stories-b",
+  "tipo": "STORY",
+  "estilo": "STORY",
+  "legenda": "",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-24-stories/b-1410-pergunta-heroi.jpg"
+  ],
+  "publicar_em": "2026-12-24T14:10:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "2026-12-24-stories-c",
+  "tipo": "STORY",
+  "estilo": "STORY",
+  "legenda": "",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-24-stories/c-2040-verdade-mito-pillowfort.jpg"
+  ],
+  "publicar_em": "2026-12-24T20:40:00-03:00",
+  "status": "pendente"
  }
 ]
