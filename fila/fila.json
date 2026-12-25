@@ -1203,5 +1203,16 @@
   ],
   "publicar_em": "2026-12-25T20:40:00-03:00",
   "status": "pendente"
+ },
+ {
+  "id": "2026-12-25-reapro-menu-jogo",
+  "tipo": "REELS",
+  "estilo": "REAPRO-RANKING",
+  "legenda": "Seu jogo é bom, mas o menu parece amador? 🎮\n\n5 peças grátis para consertar:\n5. augmented-ui: botões de ficção (jogo no navegador)\n4. Fontes Luckiest Guy e Press Start 2P: título com cara de jogo\n3. NES.css: menu de videogame antigo (jogo no navegador)\n2. RPGUI: janelas de RPG (jogo no navegador)\n1. Game Icons (game-icons.net): mais de 4.000 ícones, grátis citando os autores\n\nSalva para quando for fazer o menu.\nSeu jogo seria de quê: corrida, terror ou aventura? 👇\n\n#jogos #gamedev #desenvolvimentodejogos #ia",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-25-reapro/menu-jogo/reels.mp4"
+  ],
+  "publicar_em": "2026-12-25T17:00:00-03:00",
+  "status": "pendente"
  }
 ]
