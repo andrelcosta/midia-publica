@@ -1170,5 +1170,38 @@
   ],
   "publicar_em": "2026-12-25T12:30:00-03:00",
   "status": "pendente"
+ },
+ {
+  "id": "2026-12-25-stories-a",
+  "tipo": "STORY",
+  "estilo": "STORY",
+  "legenda": "",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-25-stories/a-1110-enquete-mensagem-natal.jpg"
+  ],
+  "publicar_em": "2026-12-25T11:10:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "2026-12-25-stories-b",
+  "tipo": "STORY",
+  "estilo": "STORY",
+  "legenda": "",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-25-stories/b-1410-mito-estilo.jpg"
+  ],
+  "publicar_em": "2026-12-25T14:10:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "2026-12-25-stories-c",
+  "tipo": "STORY",
+  "estilo": "STORY",
+  "legenda": "",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-25-stories/c-2040-pergunta-largar-2027.jpg"
+  ],
+  "publicar_em": "2026-12-25T20:40:00-03:00",
+  "status": "pendente"
  }
 ]
