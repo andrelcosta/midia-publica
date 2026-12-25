@@ -1148,5 +1148,27 @@
   ],
   "publicar_em": "2026-12-24T17:35:00-03:00",
   "status": "publicado"
+ },
+ {
+  "id": "2026-12-25-a-mensagem-cliente",
+  "tipo": "REELS",
+  "estilo": "E3",
+  "legenda": "Seu cliente percebe quando a mensagem foi copiada. 👀\n\n5 pedidos para a IA escrever a mensagem de fim de ano com a sua cara (testei no Claude, com uma cliente inventada):\n\n5. \"Antes de escrever, me faça 3 perguntas.\"\n4. \"Cite um momento real nosso.\"\n3. \"Corte gratidão, parceria e repleto de.\"\n2. \"Escreva como eu falo no WhatsApp.\"\n1. \"Leia como o cliente. Parece enviada para 200 pessoas? Refaça.\"\n\nNa prática: cole o pedido junto com o nome do cliente e um momento real.\n\nFunciona no ChatGPT, Claude, Gemini ou outra IA.\n\nQual você usaria hoje? Comenta de 1 a 5 👇\nManda para quem vai mandar mensagem a cliente.\n\nSiga @andre_costa.ia\n\n#inteligenciaartificial #iabrasil #chatgpt #claude #fimdeano #socialmedia #atendimentoaocliente #criadordeconteudo\n\nFotos (CC BY 2.0): Daniel Novta, amanderson2, Stephan Kiessling, Beau Giles, Cristian Bortes",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-25-lab/a-mensagem-cliente/reels.mp4"
+  ],
+  "publicar_em": "2026-12-25T19:30:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "2026-12-25-b-editar-seu-estilo",
+  "tipo": "REELS",
+  "estilo": "E5",
+  "legenda": "Você pede e a IA entrega o vídeo de todo mundo? 🎬\n\n4 coisas para ela editar do SEU jeito:\n\n4. Um guia do seu estilo (cores, letra, fundo)\n3. 3 referências de verdade\n2. Um roteiro de corte antes de editar\n1. A lista do que você já corrigiu\n\nNa prática: antes de mandar o vídeo, cole o guia e peça o roteiro de corte.\n\nQual dessas 4 você nunca fez? 👇\nSalva e manda para quem edita com você.\n\nSiga @andre_costa.ia\n\n#inteligenciaartificial #iabrasil #edicaodevideo #claude #chatgpt #socialmedia #criadordeconteudo #reels",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-25-lab/b-editar-seu-estilo/reels.mp4"
+  ],
+  "publicar_em": "2026-12-25T12:30:00-03:00",
+  "status": "pendente"
  }
 ]
