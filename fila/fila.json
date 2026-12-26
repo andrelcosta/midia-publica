@@ -1224,7 +1224,7 @@
    "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-26-lab/a-enquete-tarefas/reels.mp4"
   ],
   "publicar_em": "2026-12-26T12:30:00-03:00",
-  "status": "pendente"
+  "status": "aprovado"
  },
  {
   "id": "2026-12-26-b-cenario-jogo",
@@ -1235,6 +1235,6 @@
    "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-26-lab/b-cenario-jogo/reels.mp4"
   ],
   "publicar_em": "2026-12-26T15:30:00-03:00",
-  "status": "pendente"
+  "status": "aprovado"
  }
 ]
