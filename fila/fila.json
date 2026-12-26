@@ -1236,5 +1236,38 @@
   ],
   "publicar_em": "2026-12-26T15:30:00-03:00",
   "status": "aprovado"
+ },
+ {
+  "id": "2026-12-26-stories-a",
+  "tipo": "STORY",
+  "estilo": "STORY",
+  "legenda": "",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-26-stories/a-1110-chamada-parte-chata.jpg"
+  ],
+  "publicar_em": "2026-12-26T11:10:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "2026-12-26-stories-b",
+  "tipo": "STORY",
+  "estilo": "STORY",
+  "legenda": "",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-26-stories/b-1410-enquete-jogo.jpg"
+  ],
+  "publicar_em": "2026-12-26T14:10:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "2026-12-26-stories-c",
+  "tipo": "STORY",
+  "estilo": "STORY",
+  "legenda": "",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-26-stories/c-2040-mito-pausas.jpg"
+  ],
+  "publicar_em": "2026-12-26T20:40:00-03:00",
+  "status": "pendente"
  }
 ]
