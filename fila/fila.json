@@ -1214,5 +1214,27 @@
   ],
   "publicar_em": "2026-12-25T17:00:00-03:00",
   "status": "pendente"
+ },
+ {
+  "id": "2026-12-26-a-enquete-tarefas",
+  "tipo": "REELS",
+  "estilo": "E5",
+  "legenda": "Tem uma parte do seu vídeo que você odeia fazer? 🎬\n\nQual você passaria para o computador:\n1. Legenda, palavra por palavra\n2. Corte de pausa (no exemplo usei o Auto-Editor, ferramenta grátis que corta silêncio)\n3. Capa: escolher o quadro e o título\n4. Roteiro, antes da tela em branco\n\nNa prática: comece pela que mais toma o seu tempo.\n\nComenta 1, 2, 3 ou 4 👇 e manda para quem edita com você.\nSiga @andre_costa.ia\n\n#inteligenciaartificial #iabrasil #edicaodevideo #reels #criadordeconteudo #socialmedia",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-26-lab/a-enquete-tarefas/reels.mp4"
+  ],
+  "publicar_em": "2026-12-26T12:30:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "2026-12-26-b-cenario-jogo",
+  "tipo": "REELS",
+  "estilo": "E3",
+  "legenda": "Seu jogo parece sempre o mesmo lugar vazio? 🌄\n\n5 peças grátis de código aberto para jogo no navegador:\n5. rot-js: mapas e masmorras novas a cada partida\n4. Sky, do three.js: céu com pôr do sol\n3. Water, do three.js: água com onda e reflexo\n2. EZ-Tree: árvores 3D\n1. simplex-noise: montanha, praia e lago\n\nNa prática: peça para a sua IA \"use o simplex-noise para criar o terreno\".\n\nSalva para depois. Qual você testaria primeiro? 👇\nSiga @andre_costa.ia\n\n#jogos #gamedev #desenvolvimentodejogos #inteligenciaartificial #iabrasil",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-26-lab/b-cenario-jogo/reels.mp4"
+  ],
+  "publicar_em": "2026-12-26T15:30:00-03:00",
+  "status": "pendente"
  }
 ]
