@@ -34,6 +34,13 @@
   "ativo": true
  },
  {
+  "palavra": "TESTE",
+  "titulo": "guia dos 3 sites para testar IA de graça",
+  "mensagem": "Oi! Obrigado por comentar. Aqui está o guia dos 3 sites para testar IA de graça antes de pagar, com um pedido pronto para colar em cada um. Se testar, me conta!\n\n{link}",
+  "link": "https://n8n-termometro.duckdns.org/webhook/material?f=guia-testar-ia-gratis",
+  "ativo": true
+ },
+ {
   "palavra": "NOITE",
   "titulo": "\"A noite completa\"",
   "mensagem": "Oi! Obrigado por comentar. Aqui está \"A noite completa\", o pedido inteiro, com a última frase que é o segredo. É só copiar, colar na sua IA e trocar o que está entre colchetes. Se der certo, me conta!\n\n{link}",
