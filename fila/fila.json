@@ -1280,5 +1280,16 @@
   ],
   "publicar_em": "2026-12-26T17:00:00-03:00",
   "status": "aprovado"
+ },
+ {
+  "id": "2026-12-26-c-3-sites-gratis",
+  "tipo": "REELS",
+  "estilo": "3D-CONTINUO",
+  "legenda": "Antes de pagar uma IA, teste aqui 👇\n\n3. Google AI Studio (aistudio.google.com): Gemini de graça para texto.\n2. Hugging Face Spaces (huggingface.co/spaces): imagem, vídeo e voz, com limite diário.\n1. Arena (arena.ai): compara duas IAs às cegas. Vídeo pede cadastro grátis.\n\nComenta TESTE que eu te mando o guia no direct (só quem me segue recebe).\nManda para quem vive pagando IA à toa.\n\n#inteligenciaartificial #iabrasil #criacaodeconteudo #videocomia",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-26-3-sites-gratis/reels.mp4"
+  ],
+  "publicar_em": "2026-12-26T19:30:00-03:00",
+  "status": "aprovado"
  }
 ]
