@@ -1269,5 +1269,16 @@
   ],
   "publicar_em": "2026-12-26T20:40:00-03:00",
   "status": "pendente"
+ },
+ {
+  "id": "2026-12-26-reapro-efeitos-jogo",
+  "tipo": "REELS",
+  "estilo": "REAPRO-RANKING",
+  "legenda": "Seu jogo não tem impacto nenhum? 💥\n\n5 efeitos grátis de código aberto para jogo no navegador:\n5. canvas-confetti: confete na vitória\n4. tsParticles: brasas e faíscas\n3. postprocessing: onda de choque no golpe\n2. Bloom do three.js: brilho neon\n1. three.quarks: explosão com fogo e fumaça\n\nQual falta no seu: explosão, brilho ou confete? Comenta!\nSegue para a próxima peça e manda para o amigo que quer fazer um jogo.\n\n#gamedev #jogosindie #threejs #criarjogos #desenvolvimentodejogos",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-26-reapro/efeitos-jogo/reels.mp4"
+  ],
+  "publicar_em": "2026-12-26T17:00:00-03:00",
+  "status": "pendente"
  }
 ]
