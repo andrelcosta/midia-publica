@@ -1313,5 +1313,38 @@
   ],
   "publicar_em": "2026-12-27T19:30:00-03:00",
   "status": "aprovado"
+ },
+ {
+  "id": "2026-12-27-stories-a",
+  "tipo": "STORY",
+  "estilo": "STORY",
+  "legenda": "",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-27-stories/a-1110-bastidor-salvos.jpg"
+  ],
+  "publicar_em": "2026-12-27T11:10:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "2026-12-27-stories-b",
+  "tipo": "STORY",
+  "estilo": "STORY",
+  "legenda": "",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-27-stories/b-1410-chamada-heroi-cubo.jpg"
+  ],
+  "publicar_em": "2026-12-27T14:10:00-03:00",
+  "status": "pendente"
+ },
+ {
+  "id": "2026-12-27-stories-c",
+  "tipo": "STORY",
+  "estilo": "STORY",
+  "legenda": "",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-27-stories/c-2040-chamada-quem-cortou.jpg"
+  ],
+  "publicar_em": "2026-12-27T20:40:00-03:00",
+  "status": "pendente"
  }
 ]
