@@ -1357,5 +1357,16 @@
   ],
   "publicar_em": "2026-12-27T17:00:00-03:00",
   "status": "aprovado"
+ },
+ {
+  "id": "2026-12-27-terreno-codex",
+  "tipo": "REELS",
+  "estilo": "RANKING",
+  "legenda": "Pediu um mapa pra IA e veio um monte de blocos sem graça? 🏔️\n\nDá pra melhorar sem pagar nada:\n\n3️⃣ Poly Haven: chão, pedra e grama com cara de foto. De graça, até pra jogo que você vai vender.\n2️⃣ Terrain3D: você esculpe a montanha e pinta o chão com o mouse.\n1️⃣ Godot AI: liga o Codex (a IA de programar do ChatGPT) dentro do Godot (programa que faz jogos). Você pede em português e ele mexe no projeto.\n\nE até a montanha o Codex cria sozinho (mais simples, mas funciona).\n\nExemplo de pedido: \"Coloque um lago e mude a luz para fim de tarde.\"\n\nDica: faça uma cópia do projeto antes de cada pedido. A IA também erra.\n\n👇 Escolha o mapa do seu jogo e comente: montanha, ilha ou cidade.\n➕ Segue @andre_costa.ia\n📤 Manda pra quem está criando um jogo\n💾 Salva para depois\n\n#inteligenciaartificial #iabrasil #chatgpt #codex #godot #criacaodejogos #gamedev",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-27-terreno-codex/reels.mp4"
+  ],
+  "publicar_em": "2026-12-27T18:15:00-03:00",
+  "status": "aprovado"
  }
 ]
