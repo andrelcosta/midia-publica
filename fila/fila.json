@@ -1302,5 +1302,16 @@
   ],
   "publicar_em": "2026-12-27T15:30:00-03:00",
   "status": "aprovado"
+ },
+ {
+  "id": "2026-12-27-c-funcoes-editor",
+  "tipo": "REELS",
+  "estilo": "RANKING",
+  "legenda": "Não fui eu que cortei. ✂️\n\n5 funções grátis que editam por você:\n5. Edits: legenda automática\n4. Edits: recorta você do fundo\n3. YouTube Create: limpa o ruído do áudio\n2. YouTube Create: marca as batidas da música\n1. Clipchamp: acha e tira pausas de mais de 3 segundos\n\nNa prática: rode o corte de pausas antes de começar a editar.\n\n👇 Qual você não conhecia: 1, 2, 3, 4 ou 5? Comenta!\n➕ Segue @andre_costa.ia\n📤 Manda para quem edita\n💾 Salva para depois\n\n#edicaodevideo #socialmedia #criadordeconteudo #reels #iabrasil",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-27-lab/c-funcoes-editor/reels.mp4"
+  ],
+  "publicar_em": "2026-12-27T19:30:00-03:00",
+  "status": "pendente"
  }
 ]
