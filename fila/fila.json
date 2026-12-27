@@ -1291,5 +1291,16 @@
   ],
   "publicar_em": "2026-12-26T19:30:00-03:00",
   "status": "publicado"
+ },
+ {
+  "id": "2026-12-27-b-personagens",
+  "tipo": "REELS",
+  "estilo": "JOGO",
+  "legenda": "Seu herói ainda é um cubo? 🎮\n\n5 personagens 3D grátis e animados para o seu jogo:\n5. Fox (raposa): anda, corre e olha em volta\n4. RobotExpressive: 14 animações\n3. KayKit Skeletons: inimigos esqueletos\n2. KayKit Adventurers: heróis de aventura\n1. Mixamo: anima o seu próprio boneco 3D (formato de gente, precisa de conta Adobe grátis)\n\nNa prática: baixe o KayKit, coloque o cavaleiro no seu jogo e peça à sua IA para ligar as animações de andar e atacar.\n\n👇 Comenta: seu jogo seria de corrida, terror ou aventura?\n➕ Segue @andre_costa.ia para a próxima peça\n📤 Manda para quem quer fazer um jogo\n💾 Salva para depois\n\nCréditos: KayKit por Kay Lousberg (CC0) · robô por Quaternius (CC0) · raposa por PixelMannen (CC0), animação por tomkranis e conversão por AsoboStudio e scurest (CC BY 4.0).\n\n#gamedev #jogosindie #criarjogos #desenvolvimentodejogos #iabrasil",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-27-lab/b-personagens/reels.mp4"
+  ],
+  "publicar_em": "2026-12-27T15:30:00-03:00",
+  "status": "pendente"
  }
 ]
