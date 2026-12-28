@@ -1368,5 +1368,16 @@
   ],
   "publicar_em": "2026-12-27T18:15:00-03:00",
   "status": "publicado"
+ },
+ {
+  "id": "2026-12-29-ilha-codex",
+  "tipo": "REELS",
+  "estilo": "JOGO",
+  "legenda": "De uma ilha em blocos pra uma ilha de cinema, sem pagar nada 🏝️\n\n1️⃣ Começa com blocos. É o rascunho.\n2️⃣ Areia e grama com cara de foto, do Poly Haven (site grátis de texturas).\n3️⃣ Levanta a ilha no Terrain3D (ferramenta grátis de terreno, dentro do Godot, um programa de fazer jogos).\n4️⃣ Praia, coqueiros e uma trilha até o topo.\n5️⃣ Pede o mar pro Codex (a IA de programar do ChatGPT), em português. Depois demos um acabamento na água.\n6️⃣ Pede o céu de fim de tarde. Também recebeu acabamento depois.\n\nExemplo de pedido: \"Coloque um mar tropical: turquesa no raso e espuma na praia.\"\n\n👇 Escolha a próxima e comente: montanha ou cidade.\n➕ Me segue pra ver a próxima\n📤 Manda pra quem está criando um jogo\n💾 Salva para depois\n\n#inteligenciaartificial #iabrasil #chatgpt #codex #godot #criacaodejogos #gamedev",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-29-ilha-codex/reels.mp4"
+  ],
+  "publicar_em": "2026-12-29T18:00:00-03:00",
+  "status": "aprovado"
  }
 ]
