@@ -1379,5 +1379,16 @@
   ],
   "publicar_em": "2026-12-29T18:00:00-03:00",
   "status": "aprovado"
+ },
+ {
+  "id": "2026-12-28-terror",
+  "tipo": "REELS",
+  "estilo": "JOGO",
+  "legenda": "Seu jogo de terror dá medo mesmo? 💀\n\n5 peças grátis para montar o seu cenário:\n5. Halloween Bits (KayKit): cemitério, lápide e cerca\n4. Fog do three.js: a neblina que esconde o perigo\n3. Dungeon Remastered (KayKit): corredor, tocha e barril\n2. Furniture Bits (KayKit): quarto abandonado\n1. KayKit Skeletons: monstros que levantam e andam\n\nNa prática: baixe no GitHub e peça para a sua IA: \"monte um corredor escuro com esses modelos, com neblina e tochas piscando\".\n\n👇 Fantasma, zumbi ou boneco? Comenta: o mais pedido vira a próxima lista\n➕ Me segue @andre_costa.ia\n📤 Manda pra quem está criando um jogo\n💾 Salva para depois\n\n#jogos #gamedev #jogodeterror #criacaodejogos #inteligenciaartificial #iabrasil",
+  "links": [
+   "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-28-terror/reels.mp4"
+  ],
+  "publicar_em": "2026-12-28T15:30:00-03:00",
+  "status": "pendente"
  }
 ]
