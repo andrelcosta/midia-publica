@@ -1434,5 +1434,16 @@
     ],
     "publicar_em": "2026-12-28T17:00:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2026-12-28-estilos",
+    "tipo": "REELS",
+    "estilo": "PEDIDOS",
+    "legenda": "Uma frase mudou tudo 🎬 3 estilos de vídeo para pedir ao Claude:\n3. \"Faça um vídeo vertical em estilo recorte de revista: fotos recortadas, fita adesiva, papel rasgado e título enorme, tudo entrando aos saltos.\"\n2. \"Faça um vídeo vertical em estilo fliperama: fundo preto, neon, pontos subindo e tudo pulando no ritmo.\"\n1. \"Faça um vídeo vertical em estilo lousa de giz: cada ideia se desenha sozinha, com setas e rabiscos.\"\nDepois do pedido, escreva o seu assunto.\n👇 Qual é a sua cara: 1, 2 ou 3?\n➕ Me segue @andre_costa.ia  📤 Manda pra quem edita  💾 Salva\n#inteligenciaartificial #iabrasil #claude #edicaodevideo #criadordeconteudo #socialmedia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-28-estilos/reels.mp4"
+    ],
+    "publicar_em": "2026-12-28T19:30:00-03:00",
+    "status": "aprovado"
   }
 ]
