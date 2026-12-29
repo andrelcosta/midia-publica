@@ -1456,5 +1456,16 @@
     ],
     "publicar_em": "2026-12-28T21:30:00-03:00",
     "status": "publicado"
+  },
+  {
+    "id": "2026-12-29-pecas-edicao",
+    "tipo": "REELS",
+    "estilo": "RANKING",
+    "legenda": "Olha as pausas sumindo. 3 peças grátis para edição: Whisper (legenda), HyperFrames (animação) e FFmpeg (corte). Precisa instalar. O que mais te cansa: legenda, corte ou animação? O mais votado vira vídeo. Salve, siga @andre_costa.ia e mande para quem edita. #edicaodevideo #reels #criadordeconteudo #inteligenciaartificial #ferramentasgratis",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-29-pecas-edicao/reels.mp4"
+    ],
+    "publicar_em": "2026-12-29T21:30:00-03:00",
+    "status": "aprovado"
   }
 ]
