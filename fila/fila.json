@@ -1500,5 +1500,16 @@
     ],
     "publicar_em": "2026-12-29T20:40:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2026-12-29-gratis-pegadinha",
+    "tipo": "REELS",
+    "estilo": "RANKING",
+    "legenda": "Olha a letra miúda. CapCut no ChatGPT (não apareceu no nosso teste no Brasil), MiniMax H3 (pede computador forte) e Antigravity (R$ 0 com cota semanal; Claude só no plano pago). Em qual você já caiu? Siga @andre_costa.ia e mande para quem vai instalar. #inteligenciaartificial #ferramentasgratis #edicaodevideo #reels #chatgpt",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-29-gratis-pegadinha/reels.mp4"
+    ],
+    "publicar_em": "2026-12-29T19:30:00-03:00",
+    "status": "aprovado"
   }
 ]
