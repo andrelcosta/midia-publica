@@ -1480,17 +1480,6 @@
     "status": "aprovado"
   },
   {
-    "id": "2026-12-29-stories-a",
-    "tipo": "STORY",
-    "estilo": "STORY",
-    "legenda": "",
-    "links": [
-      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-29-stories/a-1110-chamada-rio.jpg"
-    ],
-    "publicar_em": "2026-12-29T11:10:00-03:00",
-    "status": "pendente"
-  },
-  {
     "id": "2026-12-29-stories-b",
     "tipo": "STORY",
     "estilo": "STORY",
@@ -1499,7 +1488,7 @@
       "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-29-stories/b-1410-enquete-ceu.jpg"
     ],
     "publicar_em": "2026-12-29T14:10:00-03:00",
-    "status": "pendente"
+    "status": "aprovado"
   },
   {
     "id": "2026-12-29-stories-c",
@@ -1510,6 +1499,6 @@
       "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-29-stories/c-2040-chamada-edicao.jpg"
     ],
     "publicar_em": "2026-12-29T20:40:00-03:00",
-    "status": "pendente"
+    "status": "aprovado"
   }
 ]
