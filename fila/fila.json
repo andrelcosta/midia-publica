@@ -1511,5 +1511,16 @@
     ],
     "publicar_em": "2026-12-29T19:30:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2026-12-29-duelo",
+    "tipo": "REELS",
+    "estilo": "DUELO",
+    "legenda": "Esse monstro tem nome: Prazo ⏰\nFaísca é uma editora e a arma dela é a IA: criar a cena que falta e adiantar corte e legenda.\n\nQual parte da edição mais come o seu tempo? Comenta aqui 👇\nSegue @andre_costa.ia pro round 2 e manda para quem edita.\n\nCenas geradas com IA no Google Flow, narração com voz de IA.\n\n#inteligenciaartificial #edicaodevideo #reels #anime #ia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-29-duelo/reels.mp4"
+    ],
+    "publicar_em": "2026-12-29T15:30:00-03:00",
+    "status": "aprovado"
   }
 ]
