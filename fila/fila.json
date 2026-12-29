@@ -1522,5 +1522,16 @@
     ],
     "publicar_em": "2026-12-29T15:30:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2026-12-30-reapro-neve",
+    "tipo": "REELS",
+    "estilo": "REAPRO-RANKING",
+    "legenda": "Sua fase de neve parece só um chão branco? ❄️\n\n5 peças grátis:\n5. Kenney Holiday Kit (cabana e trenó)\n4. Quaternius Ultimate Nature Pack (árvores com neve)\n3. ambientCG Snow006 (chão)\n2. Poly Haven snowy_field (céu)\n1. Kenney Particle Pack (neve caindo)\n\nQual fase você quer depois: deserto, praia ou floresta?\nMe segue e manda pra quem faz jogo.\n\n#jogos #gamedev #criacaodejogos #indiedev #3d",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-30-reapro-neve/reels.mp4"
+    ],
+    "publicar_em": "2026-12-30T17:00:00-03:00",
+    "status": "aprovado"
   }
 ]
