@@ -1566,5 +1566,27 @@
     ],
     "publicar_em": "2026-12-30T20:40:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2026-12-30-gemini-pedido",
+    "tipo": "REELS",
+    "estilo": "ANTES-DEPOIS",
+    "legenda": "Pediu pagamento? Mudei o pedido. 🎬 Teste na minha conta grátis (1 vez cada), modo Tarefa do Gemini. Sai sem som, e o plano grátis tem limite. O pedido: \"Sem usar gerador de vídeo por IA: escreva um código que desenhe uma animação sobre o fundo do mar (vertical 9:16, 10 segundos, texto grande em português), rode no seu computador remoto e me entregue o arquivo MP4. Não ligue a internet e não aceite nada pago. Se não conseguir, me explique o motivo em português.\" Você assinaria ou tentaria assim? Salve, siga @andre_costa.ia e mande para quem faz vídeo.\n\n#inteligenciaartificial #iabrasil #gemini #edicaodevideo #criadordeconteudo",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-30-gemini-pedido/reels.mp4"
+    ],
+    "publicar_em": "2026-12-30T12:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2026-12-30-floresta",
+    "tipo": "REELS",
+    "estilo": "JOGO",
+    "legenda": "Pediu floresta e veio um monte de poste verde? 🌲 3 consertos no pedido. Qual faltava na sua: 1, 2 ou 3? Salve, siga @andre_costa.ia e mande para quem faz jogo.\n\n#inteligenciaartificial #iabrasil #gamedev #jogos3d #criadordeconteudo",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-30-floresta/reels.mp4"
+    ],
+    "publicar_em": "2026-12-30T15:30:00-03:00",
+    "status": "aprovado"
   }
 ]
