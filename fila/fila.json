@@ -1533,5 +1533,38 @@
     ],
     "publicar_em": "2026-12-30T17:00:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2026-12-30-stories-a",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-30-stories/a-1110-ilha-proxima.jpg"
+    ],
+    "publicar_em": "2026-12-30T11:10:00-03:00",
+    "status": "pendente"
+  },
+  {
+    "id": "2026-12-30-stories-b",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-30-stories/b-1410-chamada-neve.jpg"
+    ],
+    "publicar_em": "2026-12-30T14:10:00-03:00",
+    "status": "pendente"
+  },
+  {
+    "id": "2026-12-30-stories-c",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-30-stories/c-2040-mito-legenda.jpg"
+    ],
+    "publicar_em": "2026-12-30T20:40:00-03:00",
+    "status": "pendente"
   }
 ]
