@@ -1643,5 +1643,16 @@
     ],
     "publicar_em": "2026-12-31T17:00:00-03:00",
     "status": "publicado"
+  },
+  {
+    "id": "2026-12-31-legenda-robo",
+    "tipo": "REELS",
+    "estilo": "ANTES-DEPOIS",
+    "legenda": "A sua legenda de fim de ano parece igual à de todo mundo? 3 consertos no pedido:\n3) cole 3 textos seus e peça o mesmo jeito;\n2) proíba \"repleto\", \"realizações\" e \"conquistas\";\n1) peça para marcar o que qualquer loja escreveria, e corte.\n\nA padaria do exemplo é inventada.\nQual palavra entrega o robô? Salve, siga @andre_costa.ia e mande para quem posta hoje.\n#anonovo #legenda #socialmedia #criadordeconteudo #inteligenciaartificial",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-31-legenda-robo/reels.mp4"
+    ],
+    "publicar_em": "2026-12-31T21:30:00-03:00",
+    "status": "aprovado"
   }
 ]
