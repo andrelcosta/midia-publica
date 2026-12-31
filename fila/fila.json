@@ -1632,5 +1632,16 @@
     ],
     "publicar_em": "2026-12-31T20:40:00-03:00",
     "status": "pendente"
+  },
+  {
+    "id": "2026-12-31-reapro-rio",
+    "tipo": "REELS",
+    "estilo": "REAPRO-RANKING",
+    "legenda": "Pediu um rio pra IA e veio uma faixa azul? 🌊\n\nSalva os 3 pedidos:\n3. Cave o leito do rio no terreno: fundo no meio, raso nas beiradas, com pedras na margem.\n2. Faça a água correr, mais rápida onde o rio aperta, com espuma em volta das pedras.\n1. Deixe a água clara no raso, escura no fundo e refletindo o céu.\n\nO que sai pior no seu jogo: água, céu ou chão?\nMe segue e manda pra quem está fazendo um jogo.\n\n#jogos #gamedev #criacaodejogos #indiedev #ia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-31-reapro-rio/reels.mp4"
+    ],
+    "publicar_em": "2026-12-31T17:00:00-03:00",
+    "status": "pendente"
   }
 ]
