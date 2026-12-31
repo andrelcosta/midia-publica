@@ -1599,5 +1599,38 @@
     ],
     "publicar_em": "2026-12-30T19:30:00-03:00",
     "status": "publicado"
+  },
+  {
+    "id": "2026-12-31-stories-a",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-31-stories/a-1110-cartaz-virada.jpg"
+    ],
+    "publicar_em": "2026-12-31T11:10:00-03:00",
+    "status": "pendente"
+  },
+  {
+    "id": "2026-12-31-stories-b",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-31-stories/b-1410-enquete-floresta.jpg"
+    ],
+    "publicar_em": "2026-12-31T14:10:00-03:00",
+    "status": "pendente"
+  },
+  {
+    "id": "2026-12-31-stories-c",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-31-stories/c-2040-pergunta-2027.jpg"
+    ],
+    "publicar_em": "2026-12-31T20:40:00-03:00",
+    "status": "pendente"
   }
 ]
