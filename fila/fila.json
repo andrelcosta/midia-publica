@@ -1665,5 +1665,38 @@
     ],
     "publicar_em": "2027-01-01T12:30:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2027-01-01-stories-a",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2027-01-01-stories/a-1110-cidade-noite.jpg"
+    ],
+    "publicar_em": "2027-01-01T11:10:00-03:00",
+    "status": "pendente"
+  },
+  {
+    "id": "2027-01-01-stories-b",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2027-01-01-stories/b-1410-legenda-a-ou-b.jpg"
+    ],
+    "publicar_em": "2027-01-01T14:10:00-03:00",
+    "status": "pendente"
+  },
+  {
+    "id": "2027-01-01-stories-c",
+    "tipo": "STORY",
+    "estilo": "STORY",
+    "legenda": "",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2027-01-01-stories/c-2040-rio-salvos.jpg"
+    ],
+    "publicar_em": "2027-01-01T20:40:00-03:00",
+    "status": "pendente"
   }
 ]
