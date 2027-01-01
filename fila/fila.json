@@ -1654,5 +1654,16 @@
     ],
     "publicar_em": "2026-12-31T21:30:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2026-12-31-cidade-noite",
+    "tipo": "REELS",
+    "estilo": "JOGO",
+    "legenda": "Pediu noite no jogo e veio só escuro? 5 pacotes grátis do Kenney (licença CC0):\n5) City Kit Roads: ruas, semáforos e postes\n4) City Kit Commercial: prédios\n3) City Kit Suburban: casas\n2) Car Kit: carros\n1) Light Masks: a luz no chão\nAs janelas acesas foram um ajuste nosso na textura.\n\nPorto, fazenda ou castelo: qual vira a próxima lista? Salve, siga @andre_costa.ia e mande para quem faz jogo.\n#gamedev #jogoindie #criarjogos #assetsgratis #inteligenciaartificial",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2026-12-31-cidade-noite/reels.mp4"
+    ],
+    "publicar_em": "2027-01-01T12:30:00-03:00",
+    "status": "aprovado"
   }
 ]
