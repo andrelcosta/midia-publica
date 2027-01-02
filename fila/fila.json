@@ -1709,5 +1709,16 @@
     ],
     "publicar_em": "2027-01-02T17:00:00-03:00",
     "status": "pendente"
+  },
+  {
+    "id": "2027-01-02-5-programas",
+    "tipo": "REELS",
+    "estilo": "RANKING",
+    "legenda": "Salve: LosslessCut (cortar), Shotcut (editar), Audacity (áudio), Upscayl (aumentar foto), Subtitle Edit (legenda). Grátis no computador. Imagens: sites oficiais. O que mais trava você? Siga @andre_costa.ia #edicaodevideo #socialmedia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2027-01-02-lab/5-programas.mp4"
+    ],
+    "publicar_em": "2027-01-02T15:30:00-03:00",
+    "status": "aprovado"
   }
 ]
