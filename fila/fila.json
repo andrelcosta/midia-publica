@@ -1775,5 +1775,16 @@
     ],
     "publicar_em": "2027-01-03T17:00:00-03:00",
     "status": "pendente"
+  },
+  {
+    "id": "2027-01-03-kit-jogo3d",
+    "tipo": "REELS",
+    "estilo": "COMENTA-KIT",
+    "legenda": "Me segue e comenta KIT que eu te mando os 16 pacotes grátis para jogo 3D. Cenário, personagem, movimento, céu, efeito e som, com link oficial e o que é pago em cada um. O material chega no direct de quem segue.\n\n#gamedev #godot #jogos3d #criacaodejogos #indiedev",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2027-01-03-kit/reels.mp4"
+    ],
+    "publicar_em": "2027-01-03T19:30:00-03:00",
+    "status": "aprovado"
   }
 ]
