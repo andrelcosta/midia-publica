@@ -1709,5 +1709,27 @@
     ],
     "publicar_em": "2027-01-02T17:00:00-03:00",
     "status": "pendente"
+  },
+  {
+    "id": "2027-01-02-5-programas",
+    "tipo": "REELS",
+    "estilo": "RANKING",
+    "legenda": "Salve: LosslessCut (cortar), Shotcut (editar), Audacity (áudio), Upscayl (aumentar foto), Subtitle Edit (legenda). Grátis no computador. Imagens: sites oficiais. O que mais trava você? Siga @andre_costa.ia #edicaodevideo #socialmedia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2027-01-02-lab/5-programas.mp4"
+    ],
+    "publicar_em": "2027-01-02T15:30:00-03:00",
+    "status": "aprovado"
+  },
+  {
+    "id": "2027-01-01-7-posts",
+    "tipo": "REELS",
+    "estilo": "TESTE",
+    "legenda": "Copie: Sou editor de vídeo e quero clientes. Monte meu calendário de 2 a 8 de janeiro de 2027: 7 posts, cada um com dia, formato, primeira frase e o que gravar. Não invente resultado nem cliente. Siga @andre_costa.ia #socialmedia #edicaodevideo",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2027-01-02-lab/7-posts.mp4"
+    ],
+    "publicar_em": "2027-01-02T19:30:00-03:00",
+    "status": "aprovado"
   }
 ]
