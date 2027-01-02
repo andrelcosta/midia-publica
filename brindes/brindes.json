@@ -53,5 +53,12 @@
   "mensagem": "Oi! Obrigado por comentar. Aqui está \"A noite completa\", o pedido inteiro, com a última frase que é o segredo. É só copiar, colar na sua IA e trocar o que está entre colchetes. Se der certo, me conta!\n\n{link}",
   "link": "https://n8n-termometro.duckdns.org/webhook/material?f=a-noite-completa",
   "ativo": false
+ },
+ {
+  "palavra": "KIT",
+  "titulo": "kit com 16 pacotes grátis para jogo 3D",
+  "mensagem": "Oi! Obrigado por comentar. Aqui está o kit com os 16 pacotes grátis para o seu jogo 3D: link oficial de cada um, o que é de graça, o que é pago e os passos no Godot. Se montar o seu cenário, me manda um print!\n\n{link}",
+  "link": "https://n8n-termometro.duckdns.org/webhook/material?f=kit-jogo-3d-16-pacotes",
+  "ativo": true
  }
 ]
