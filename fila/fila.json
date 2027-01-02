@@ -1698,5 +1698,16 @@
     ],
     "publicar_em": "2027-01-01T20:40:00-03:00",
     "status": "pendente"
+  },
+  {
+    "id": "2027-01-02-reapro-caverna",
+    "tipo": "REELS",
+    "estilo": "REAPRO-RANKING",
+    "legenda": "Pediu uma caverna e veio um buraco preto? 🕳️\n\nSalva os 3 pedidos:\n3. Abra um túnel na rocha, com paredes irregulares, pontas de pedra no teto e no chão.\n2. Coloque tochas na parede, com luz quente que treme e sombra nas pedras.\n1. Abra um buraco no teto, com um raio de luz caindo num lago de água clara.\n\nQual cenário vem agora? Comenta uma palavra.\nMe segue e manda pra quem está fazendo um jogo.\n\n#jogos #gamedev #criacaodejogos #indiedev #ia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2027-01-02-reapro-caverna/reels.mp4"
+    ],
+    "publicar_em": "2027-01-02T17:00:00-03:00",
+    "status": "pendente"
   }
 ]
