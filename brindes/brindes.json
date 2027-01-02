@@ -67,5 +67,12 @@
   "mensagem": "Oi! Obrigado por comentar. Aqui está o kit com os 16 pacotes grátis para o seu jogo 3D: link oficial de cada um, o que é de graça, o que é pago e os passos no Godot. Se montar o seu cenário, me manda um print!\n\n{link}",
   "link": "https://n8n-termometro.duckdns.org/webhook/material?f=kit-jogo-3d-16-pacotes",
   "ativo": true
+ },
+ {
+  "palavra": "QUERO",
+  "titulo": "guia da pré-inscrição do curso de jogo 3D",
+  "mensagem": "Oi! Sua pré-inscrição está anotada (é grátis e sem compromisso). Aqui vai o guia, com 3 passos para destravar o seu jogo. Siga o @andre_costa.ia para não perder a abertura.\n\n{link}",
+  "link": "https://n8n-termometro.duckdns.org/webhook/material?f=pre-inscricao-curso-jogo-3d",
+  "ativo": true
  }
 ]
