@@ -1752,7 +1752,7 @@
       "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2027-01-02-stories/b-1410-verdade-ou-mito.jpg"
     ],
     "publicar_em": "2027-01-02T14:10:00-03:00",
-    "status": "pendente"
+    "status": "aprovado"
   },
   {
     "id": "2027-01-02-stories-c",
@@ -1763,6 +1763,6 @@
       "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2027-01-02-stories/c-2040-caverna.jpg"
     ],
     "publicar_em": "2027-01-02T20:40:00-03:00",
-    "status": "pendente"
+    "status": "aprovado"
   }
 ]
