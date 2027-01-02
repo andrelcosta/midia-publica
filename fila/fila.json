@@ -1786,5 +1786,16 @@
     ],
     "publicar_em": "2027-01-03T19:30:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2027-01-01-primeiro-jogo",
+    "tipo": "REELS",
+    "estilo": "JOGO",
+    "legenda": "Seu primeiro jogo pode ser assim. Pedidos para salvar: 1) Faça um jogo 3D em um arquivo só, onde um boneco corre e pega estrelas, com placar e tempo. 2) Use um boneco 3D grátis (KayKit Adventurers, no GitHub). 3) Transforme o cenário numa floresta com luz de fim de tarde e folhas no chão. Vá ajustando, um pedido de cada vez. O que teria no seu jogo? Comenta EFEITOS que eu te mando no direct o guia dos 7 efeitos (é grátis, só precisa seguir o perfil). Siga @andre_costa.ia #criarjogos #gamedev #ia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2027-01-02-lab/primeiro-jogo-3d.mp4"
+    ],
+    "publicar_em": "2027-01-02T21:30:00-03:00",
+    "status": "aprovado"
   }
 ]
