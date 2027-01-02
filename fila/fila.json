@@ -1764,5 +1764,16 @@
     ],
     "publicar_em": "2027-01-02T20:40:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2027-01-03-reapro-cachoeira",
+    "tipo": "REELS",
+    "estilo": "REAPRO-RANKING",
+    "legenda": "Pediu cachoeira e veio uma parede azul? 💦\n\nSalva os 3 pedidos:\n3. Crie um paredão de pedra com degraus, para a água cair em partes.\n2. Faça a água descer com riscos brancos em movimento, mais fina nas bordas.\n1. Coloque espuma e névoa onde a água bate, com um arco-íris na frente.\n\nQual cenário vem agora? Comenta uma palavra.\nMe segue e manda pra quem está fazendo um jogo.\n\n#jogos #gamedev #criacaodejogos #indiedev #ia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2027-01-03-reapro-cachoeira/reels.mp4"
+    ],
+    "publicar_em": "2027-01-03T17:00:00-03:00",
+    "status": "pendente"
   }
 ]
