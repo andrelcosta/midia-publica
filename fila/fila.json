@@ -1797,5 +1797,16 @@
     ],
     "publicar_em": "2027-01-02T21:30:00-03:00",
     "status": "aprovado"
+  },
+  {
+    "id": "2027-01-04-reel-curso",
+    "tipo": "REELS",
+    "estilo": "CURSO-INTERESSE",
+    "legenda": "Você pediu um jogo pra IA, e saiu essa coisa? 😅\n\nPara de pedir o jogo inteiro de uma vez: uma peça por vez e salvando cada etapa.\n\nEstamos preparando o curso pra te levar do chão vazio até o jogo pronto.\n\nOnde o seu travou? Comenta aqui, que a sua dúvida pode virar aula. Siga @andre_costa.ia\n\n#criarjogos #gamedev #ia",
+    "links": [
+      "https://raw.githubusercontent.com/andrelcosta/midia-publica/main/2027-01-04-reel-curso/reel-curso.mp4"
+    ],
+    "publicar_em": "2027-01-04T12:30:00-03:00",
+    "status": "aprovado"
   }
 ]
