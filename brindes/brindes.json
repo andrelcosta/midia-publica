@@ -55,6 +55,13 @@
   "ativo": false
  },
  {
+  "palavra": "EFEITOS",
+  "titulo": "guia dos 7 efeitos para o seu jogo ficar bonito",
+  "mensagem": "Oi! Obrigado por comentar. Aqui está o guia dos 7 efeitos para o seu jogo ficar bonito, com antes e depois e o pedido pronto para colar. Se testar, me conta!\n\n{link}",
+  "link": "https://n8n-termometro.duckdns.org/webhook/material?f=7-efeitos-jogo",
+  "ativo": true
+ },
+ {
   "palavra": "KIT",
   "titulo": "kit com 16 pacotes grátis para jogo 3D",
   "mensagem": "Oi! Obrigado por comentar. Aqui está o kit com os 16 pacotes grátis para o seu jogo 3D: link oficial de cada um, o que é de graça, o que é pago e os passos no Godot. Se montar o seu cenário, me manda um print!\n\n{link}",
